@@ -1,21 +1,21 @@
-# Awesome TGlook · TG看看精选
+# Awesome TGlook · TG看看
 
-> 精选收录、逐条核查的 Telegram 频道 / 群组 / 机器人清单。完整目录、搜索、排行、标签与每条的使用方法在官网 **[tglook.com](https://tglook.com)**（中文 https://tglook.com/zh/ · English https://tglook.com/en/）。
+> Telegram 频道 / 群组 / 机器人清单，收录前都会打开链接看一遍。完整目录、搜索、排行、标签与每条的使用方法在官网 **[tglook.com](https://tglook.com/)**。
+>
+> A list of Telegram channels, groups and bots — every link is opened and checked before listing. Full directory, search, rankings, tags and usage notes at **[tglook.com](https://tglook.com/)**.
 
-> A curated, individually checked list of Telegram channels, groups and bots. Full directory with search, rankings, tags and beginner usage notes at **[tglook.com](https://tglook.com)**.
+**2142 条收录** · 频道 1289 · 群组 421 · 机器人 432 · 最近一次全量链接检查 2026-12-16 · 本清单每天检查链接后同步
 
-**2142 条收录** · 频道 1289 · 群组 421 · 机器人 432 · 最近一次全量链接核查 2026-12-16 · 本清单随 TGlook 每日验活自动同步更新
+## 检查标准 How listings are checked
 
-## 核查标准 Verification standard
+「检查」在这里只指下面两件事，和 Telegram 官方认证不是一回事：
 
-「核查」在这里只指下面两件事，和 Telegram 官方认证不是一回事：
+1. **链接有效（link-checked）**：收录时和每天检查时打开 `t.me/<username>` 公开页，确认账号存在、可访问、近期有更新；订阅/成员数为检查时页面显示值。最近一次全量检查日期：2026-12-16。链接状态会随时间变化，死链会在检查后标记并下架。
+2. **内容把关**：TGlook 按干净站标准筛选——不收色情、赌博、诈骗、黑产与盗版资源；影视音乐只收合法免费；财经只收新闻数据、不收喊单带单；冒充官方的账号不收，非官方账号在名称或简介中标注。
 
-1. **链接有效（link-checked）**：收录时及每日验活时打开 `t.me/<username>` 公开页，确认账号存在、可访问、近期有更新；订阅/成员数为核查时页面显示值。最近一次全量核查日期：2026-12-16。链接状态会随时间变化，死链会在验活后标记并下架。
-2. **编辑审核（editor-reviewed）**：TGlook 按干净站标准筛选——不收色情、赌博、诈骗、黑产与盗版资源；影视音乐只收合法免费；财经只收新闻数据、不收喊单带单；冒充官方的账号不收，非官方账号在名称或简介中标注。
+**不包含 Telegram 官方认证背书**：本清单不声称任何条目获得 Telegram 官方认证（verified badge）。名称或简介里写「官方」的是我们根据其公开简介与官网链接作出的判断，未标注也不等于官方；加入或付费前请在 Telegram 内核对认证勾，并与品牌官网公布的 username 逐字比对，谨防仿冒。
 
-**不包含 Telegram 官方认证背书**：本清单不声称任何条目获得 Telegram 官方认证（verified badge）。名称或简介里写「官方」的是编辑根据其公开简介与官网链接作出的判断，未标注也不等于官方；加入或付费前请在 Telegram 内核对认证勾，并与品牌官网公布的 username 逐字比对，谨防仿冒。
-
-> "Checked" here means (1) the `t.me/<username>` link was opened and confirmed live and recently active (last full check: 2026-12-16), and (2) the listing passed TGlook's editorial clean-content review. It does **not** mean Telegram official verification. Always compare the exact username against the brand's own website before joining or paying.
+> "Checked" here means (1) the `t.me/<username>` link was opened and confirmed live and recently active (last full check: 2026-12-16), and (2) the listing passed TGlook's clean-content review. It does **not** mean Telegram official verification. Always compare the exact username against the brand's own website before joining or paying.
 
 ## 目录 Contents
 
@@ -30,7 +30,9 @@
 - [生活日常 Lifestyle](#life) (167) · [官网分类页](https://tglook.com/zh/category/life/)
 - [兴趣社群 Communities](#community) (231) · [官网分类页](https://tglook.com/zh/category/community/)
 
-提交收录 / Submit: https://tglook.com/zh/ 点「投稿收录」，或 Telegram 机器人 [@tglookcom_bot](https://t.me/tglookcom_bot)
+提交收录：打开 https://tglook.com/ 点「投稿收录」，或用 Telegram 机器人 [@tglookcom_bot](https://t.me/tglookcom_bot)
+
+Submit a listing: open https://tglook.com/ and use the Submit button, or message [@tglookcom_bot](https://t.me/tglookcom_bot) on Telegram.
 
 <a id="ai"></a>
 
@@ -2296,4 +2298,6 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 
 ---
 
-由 [TGlook](https://tglook.com) 维护，随每日验活同步。条目详情页地址长期稳定：`https://tglook.com/zh/listing/<username>/`。
+由 [TGlook](https://tglook.com/) 维护，每天检查链接后同步。
+
+Maintained by [TGlook](https://tglook.com/), synced after the daily link check. 条目详情页地址长期稳定：`https://tglook.com/zh/listing/<username>/`。
