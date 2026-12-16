@@ -1,8 +1,8 @@
 # Awesome TGlook · TG看看精选
 
-> 人工精选、逐条核查的 Telegram 频道 / 群组 / 机器人清单。完整目录、搜索、排行、标签与每条的使用方法在官网 **[tglook.com](https://tglook.com)**（中文 https://tglook.com/zh/ · English https://tglook.com/en/）。
+> 精选收录、逐条核查的 Telegram 频道 / 群组 / 机器人清单。完整目录、搜索、排行、标签与每条的使用方法在官网 **[tglook.com](https://tglook.com)**（中文 https://tglook.com/zh/ · English https://tglook.com/en/）。
 
-> A hand-picked, individually checked list of Telegram channels, groups and bots. Full directory with search, rankings, tags and beginner usage notes at **[tglook.com](https://tglook.com)**.
+> A curated, individually checked list of Telegram channels, groups and bots. Full directory with search, rankings, tags and beginner usage notes at **[tglook.com](https://tglook.com)**.
 
 **2143 条收录** · 频道 1290 · 群组 421 · 机器人 432 · 最近一次全量链接核查 2026-12-16 · 本清单随 TGlook 每日验活自动同步更新
 
@@ -11,7 +11,7 @@
 「核查」在这里只指下面两件事，和 Telegram 官方认证不是一回事：
 
 1. **链接有效（link-checked）**：收录时及每日验活时打开 `t.me/<username>` 公开页，确认账号存在、可访问、近期有更新；订阅/成员数为核查时页面显示值。最近一次全量核查日期：2026-12-16。链接状态会随时间变化，死链会在验活后标记并下架。
-2. **编辑审核（editor-reviewed）**：TGlook 人工按干净站标准筛选——不收色情、赌博、诈骗、黑产与盗版资源；影视音乐只收合法免费；财经只收新闻数据、不收喊单带单；冒充官方的账号不收，非官方账号在名称或简介中标注。
+2. **编辑审核（editor-reviewed）**：TGlook 按干净站标准筛选——不收色情、赌博、诈骗、黑产与盗版资源；影视音乐只收合法免费；财经只收新闻数据、不收喊单带单；冒充官方的账号不收，非官方账号在名称或简介中标注。
 
 **不包含 Telegram 官方认证背书**：本清单不声称任何条目获得 Telegram 官方认证（verified badge）。名称或简介里写「官方」的是编辑根据其公开简介与官网链接作出的判断，未标注也不等于官方；加入或付费前请在 Telegram 内核对认证勾，并与品牌官网公布的 username 逐字比对，谨防仿冒。
 
@@ -761,7 +761,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 - **[eesee（数字资产平台官方）](https://tglook.com/zh/listing/eesee_io/)** [@eesee_io](https://t.me/eesee_io) `频道 Channel · English` — 数字资产金融平台 eesee 官方频道
 - **[HTX Announcements（HTX 官方英文公告）](https://tglook.com/zh/listing/HTX_Announcements/)** [@HTX_Announcements](https://t.me/HTX_Announcements) `频道 Channel · English` — HTX 官方英文公告频道，上新与平台通知
 - **[MarketSignalX（非官方市场快讯）](https://tglook.com/zh/listing/newmarket_puls/)** [@newmarket_puls](https://t.me/newmarket_puls) `频道 Channel · English` — 非官方英文快讯，加密与财经市场动态
-- **[unfolded.](https://tglook.com/zh/listing/unfolded/)** [@unfolded](https://t.me/unfolded) `频道 Channel · English` — unfolded人工精选加密市场洞察，数据帖质量高
+- **[unfolded.](https://tglook.com/zh/listing/unfolded/)** [@unfolded](https://t.me/unfolded) `频道 Channel · English` — unfolded精选加密市场洞察，数据帖质量高
 - **[Coin Bureau](https://tglook.com/zh/listing/coinbureau/)** [@coinbureau](https://t.me/coinbureau) `频道 Channel · English` — Coin Bureau，宏观数据、AI动态与链上洞察
 - **[Investigations by ZachXBT](https://tglook.com/zh/listing/zachxbt/)** [@zachxbt](https://t.me/zachxbt) `频道 Channel · English` — ZachXBT链上调查报告：黑客攻击、诈骗项目与资金追踪
 - **[Incrypted](https://tglook.com/zh/listing/incrypted/)** [@incrypted](https://t.me/incrypted) `频道 Channel · 其他语言 Other` — 乌克兰加密媒体 Incrypted 频道，2017 年起做加密社区，推送行业新闻与活动（乌/俄语为主）。
@@ -1479,7 +1479,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 - **[In The Flux](https://tglook.com/zh/listing/intheflux/)** [@intheflux](https://t.me/intheflux) `频道 Channel · 中文` — 关于文化、艺术与技术的信息流，兼有文化观察与时评。
 - **[The Indian Rationalist](https://tglook.com/zh/listing/indianatheist/)** [@indianatheist](https://t.me/indianatheist) `频道 Channel · English` — 质疑伪科学、推广科学思维的印度理性主义频道。
 - **[Mysteries & Science Alert](https://tglook.com/zh/listing/sciencealert/)** [@sciencealert](https://t.me/sciencealert) `频道 Channel · English` — 英文科普频道，转发 ScienceAlert 等站点的科学发现与科技新闻，帖内带原文链接（非官方）
-- **[今日诗词（日期证据弱，待人工确认）](https://tglook.com/zh/listing/jinrishici/)** [@jinrishici](https://t.me/jinrishici) `频道 Channel · 中文` — 每日一首古典诗词
+- **[今日诗词](https://tglook.com/zh/listing/jinrishici/)** [@jinrishici](https://t.me/jinrishici) `频道 Channel · 中文` — 每日一首古典诗词
 - **[读•书](https://tglook.com/zh/listing/readingeventhosting/)** [@readingeventhosting](https://t.me/readingeventhosting) `频道 Channel · 中文` — 汇总线上读书活动的中文频道，可了解活动并交流感想
 - **[中國地震速報（≥4.5级）](https://tglook.com/zh/listing/dizhen/)** [@dizhen](https://t.me/dizhen) `频道 Channel · 中文` — 非官方聚合地震台网与 USGS，只报 ≥4.5 级，平时静默
 - **[⏱高考倒计时](https://tglook.com/zh/listing/gaokaocountdown/)** [@gaokaocountdown](https://t.me/gaokaocountdown) `频道 Channel · 中文` — 每天一条距高考天数提醒
@@ -1488,7 +1488,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 - **[wikipedia-zh patrol](https://tglook.com/zh/listing/wikipedia_zh_patrol/)** [@wikipedia_zh_patrol](https://t.me/wikipedia_zh_patrol) `频道 Channel · 中文` — 中文维基百科社群巡查频道，推送最新页面、首页栏目与官方动态。
 - **[WIEN 广州天气速报](https://tglook.com/zh/listing/cantonWeather/)** [@cantonWeather](https://t.me/cantonWeather) `频道 Channel · 中文` — 非官方广州晨间播报与雷雨台风提示
 - **[Français](https://tglook.com/zh/listing/frenchchat/)** [@frenchchat](https://t.me/frenchchat) `群组 Group · 其他语言 Other` — 法语学习与法语文化交流群，法语聊天为主，群规要求尊重他人、禁止侮辱言论
-- **[一任阶前点滴到天明（日期证据弱，待人工确认）](https://tglook.com/zh/listing/hearrain/)** [@hearrain](https://t.me/hearrain) `频道 Channel · 中文` — 个人读书、学语言与生活随笔
+- **[一任阶前点滴到天明](https://tglook.com/zh/listing/hearrain/)** [@hearrain](https://t.me/hearrain) `频道 Channel · 中文` — 个人读书、学语言与生活随笔
 - **[Feynman Lectures Reading Circle](https://tglook.com/zh/listing/feynmanrc/)** [@feynmanrc](https://t.me/feynmanrc) `频道 Channel · English` — 德黑兰大学共读《费曼物理学讲义》的读书圈频道。
 - **[Readers Library](https://tglook.com/zh/listing/readerscommunity/)** [@readerscommunity](https://t.me/readerscommunity) `群组 Group · English` — 读者交流群 Readers Library。
 - **[Math from Krach](https://tglook.com/zh/listing/mathfromkrach/)** [@mathfromkrach](https://t.me/mathfromkrach) `频道 Channel · English` — 普林斯顿博士后分享高等数学研究的个人频道。
@@ -1610,7 +1610,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 - **[КиноКот电影节](https://tglook.com/zh/listing/kinokotfest/)** [@kinokotfest](https://t.me/kinokotfest) `频道 Channel · English` — 俄罗斯「电影猫」国际电影节频道
 - **[OKandrew Opera & Ballet（非官方）](https://tglook.com/zh/listing/bolshoi_teatr/)** [@bolshoi_teatr](https://t.me/bolshoi_teatr) `频道 Channel · English` — 歌剧芭蕾爱好者频道，记录大剧院现场，非官方
 - **[胖客十袋](https://tglook.com/zh/listing/pankt/)** [@pankt](https://t.me/pankt) `频道 Channel · 中文` — 摇滚与重金属乐队乐手的音乐随笔和纪念文字。
-- **[音乐小本本（日期证据弱，待人工确认）](https://tglook.com/zh/listing/paulsnote/)** [@paulsnote](https://t.me/paulsnote) `频道 Channel · 中文` — 古典与现代音乐聆听笔记、演奏分享
+- **[音乐小本本](https://tglook.com/zh/listing/paulsnote/)** [@paulsnote](https://t.me/paulsnote) `频道 Channel · 中文` — 古典与现代音乐聆听笔记、演奏分享
 - **[Русский путь电影俱乐部](https://tglook.com/zh/listing/cinema_rp/)** [@cinema_rp](https://t.me/cinema_rp) `频道 Channel · English` — 俄罗斯电影俱乐部与「俄罗斯侨民」影展频道
 - **[Театр Ленком](https://tglook.com/zh/listing/lenkom/)** [@lenkom](https://t.me/lenkom) `频道 Channel · English` — 莫斯科列宁共青团剧院频道
 - **[Nelver](https://tglook.com/zh/listing/nelvermusic/)** [@nelvermusic](https://t.me/nelvermusic) `频道 Channel · English` — 俄罗斯 drum and bass 音乐人 Nelver 的官方频道，发布其电台节目动态
@@ -2057,7 +2057,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 
 ## 英文精选 · English Picks (243)
 
-英文频道精选：新闻、科技、学习与工具，适合练英文阅读。 Hand-picked English-language channels for news, tech and learning. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/english/)
+英文频道精选：新闻、科技、学习与工具，适合练英文阅读。 Curated English-language channels for news, tech and learning. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/english/)
 
 <details>
 <summary>展开 243 条 · Expand</summary>
@@ -2188,7 +2188,7 @@ AI 资讯、Agent 智能体、Skill 与提示词、AI 编程与绘图，避开�
 - **[English Chatting \| International group](https://tglook.com/zh/listing/chat_group_english/)** [@chat_group_english](https://t.me/chat_group_english) `群组 Group · English` — 两万人的国际英文聊天群，练口语交朋友。
 - **[IELTS Speaking Assistants](https://tglook.com/zh/listing/ielts_assistants/)** [@ielts_assistants](https://t.me/ielts_assistants) `频道 Channel · English` — IELTS Speaking Assistants，发雅思口语 Part 1-3 问题和参考答案。
 - **[English Fácil y Rápido 西语学英语](https://tglook.com/zh/listing/aprende_english/)** [@aprende_english](https://t.me/aprende_english) `频道 Channel · 其他语言 Other` — 用西班牙语教英语的频道，免费英语课推送。
-- **[EverythingScience](https://tglook.com/zh/listing/EverythingScience/)** [@EverythingScience](https://t.me/EverythingScience) `频道 Channel · English` — 人工精选的英文科学新闻与发现，图文并茂。
+- **[EverythingScience](https://tglook.com/zh/listing/EverythingScience/)** [@EverythingScience](https://t.me/EverythingScience) `频道 Channel · English` — 精选的英文科学新闻与发现，图文并茂。
 - **[IELTS X](https://tglook.com/zh/listing/ieltsxuz/)** [@ieltsxuz](https://t.me/ieltsxuz) `频道 Channel · English` — 机考雅思平台频道，含真题材料和全真模考信息。
 - **[Facts](https://tglook.com/zh/listing/facts/)** [@facts](https://t.me/facts) `频道 Channel · English` — 英文事实频道，短句冷知识。
 - **[Neurology Updates](https://tglook.com/zh/listing/neurology_updates/)** [@neurology_updates](https://t.me/neurology_updates) `频道 Channel · English` — 英文神经病学期刊文章与研究动态聚合。
