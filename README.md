@@ -4,18 +4,18 @@
 >
 > A list of Telegram channels, groups and bots — every link is opened and checked before listing. Full directory, search, rankings, tags and usage notes at **[tglook.com](https://tglook.com/)**.
 
-**2141 条收录** · 频道 1288 · 群组 421 · 机器人 432 · 链接最近检查日期 2026-12-19（最新一条）· 本清单在链接检查后同步
+**2598 条收录** · 频道 1712 · 群组 453 · 机器人 433 · 链接最近检查日期 2026-12-20（最新一条）· 本清单在链接检查后同步
 
 ## 检查标准 How listings are checked
 
 「检查」在这里只指下面两件事，和 Telegram 官方认证不是一回事：
 
-1. **链接有效（link-checked）**：收录时和定期检查时打开 `t.me/<username>` 公开页，确认账号存在、可访问、近期有更新；订阅/成员数为检查时页面显示值。最新一条的检查日期：2026-12-19（各条检查日期见官网详情页）。链接状态会随时间变化，死链会在检查后标记并下架。
+1. **链接有效（link-checked）**：收录时和定期检查时打开 `t.me/<username>` 公开页，确认账号存在、可访问、近期有更新；订阅/成员数为检查时页面显示值。最新一条的检查日期：2026-12-20（各条检查日期见官网详情页）。链接状态会随时间变化，死链会在检查后标记并下架。
 2. **内容把关**：TGlook 按干净站标准筛选——不收色情、赌博、诈骗、黑产与盗版资源；影视只收合法免费；财经只收新闻数据、不收喊单带单；冒充官方的账号不收，非官方账号在名称或简介中标注。
 
 **不包含 Telegram 官方认证背书**：本清单不声称任何条目获得 Telegram 官方认证（verified badge）。名称或简介里写「官方」的是我们根据其公开简介与官网链接作出的判断，未标注也不等于官方；加入或付费前请在 Telegram 内核对认证勾，并与品牌官网公布的 username 逐字比对，谨防仿冒。
 
-> "Checked" here means (1) the `t.me/<username>` link was opened and confirmed live and recently active (latest per-listing check date: 2026-12-19), and (2) the listing passed TGlook's clean-content review. It does **not** mean Telegram official verification. Always compare the exact username against the brand's own website before joining or paying.
+> "Checked" here means (1) the `t.me/<username>` link was opened and confirmed live and recently active (latest per-listing check date: 2026-12-20), and (2) the listing passed TGlook's clean-content review. It does **not** mean Telegram official verification. Always compare the exact username against the brand's own website before joining or paying.
 
 ## 目录 Contents
 
@@ -26,19 +26,19 @@
 - [软件与工具 Software & Tools](#software-tools) (240) · [官网分类页](https://tglook.com/zh/category/software-tools/)
 - [资讯 News](#news) (206) · [官网分类页](https://tglook.com/zh/category/news/)
 - [财经与加密 Finance & Crypto](#finance-crypto) (225) · [官网分类页](https://tglook.com/zh/category/finance-crypto/)
-- [商业与职场 Business & Work](#business-career) (17) · [官网分类页](https://tglook.com/zh/category/business-career/)
+- [商业与职场 Business & Work](#business-career) (74) · [官网分类页](https://tglook.com/zh/category/business-career/)
 - [学习教育 Education](#education) (132) · [官网分类页](https://tglook.com/zh/category/education/)
 - [语言与书籍 Languages & Books](#languages-books) (159) · [官网分类页](https://tglook.com/zh/category/languages-books/)
 - [影视音乐 Film & Music](#film-music) (134) · [官网分类页](https://tglook.com/zh/category/film-music/)
-- [游戏娱乐 Gaming](#gaming) (55) · [官网分类页](https://tglook.com/zh/category/gaming/)
-- [设计与素材 Design & Assets](#design-materials) (89) · [官网分类页](https://tglook.com/zh/category/design-materials/)
-- [生活 Lifestyle](#lifestyle) (82) · [官网分类页](https://tglook.com/zh/category/lifestyle/)
-- [旅行与美食 Travel & Food](#travel-food) (45) · [官网分类页](https://tglook.com/zh/category/travel-food/)
-- [兴趣社群 Interest Groups](#interest-communities) (73) · [官网分类页](https://tglook.com/zh/category/interest-communities/)
-- [体育与健康 Sports & Health](#sports-health) (29) · [官网分类页](https://tglook.com/zh/category/sports-health/)
-- [动漫与二次元 Anime](#anime) (10) · [官网分类页](https://tglook.com/zh/category/anime/)
-- [汽车与出行 Cars & Mobility](#cars-mobility) (9) · [官网分类页](https://tglook.com/zh/category/cars-mobility/)
-- [Telegram本体 Telegram](#telegram) (66) · [官网分类页](https://tglook.com/zh/category/telegram/)
+- [游戏娱乐 Gaming](#gaming) (111) · [官网分类页](https://tglook.com/zh/category/gaming/)
+- [设计与素材 Design & Assets](#design-materials) (134) · [官网分类页](https://tglook.com/zh/category/design-materials/)
+- [生活 Lifestyle](#lifestyle) (122) · [官网分类页](https://tglook.com/zh/category/lifestyle/)
+- [旅行与美食 Travel & Food](#travel-food) (103) · [官网分类页](https://tglook.com/zh/category/travel-food/)
+- [兴趣社群 Interest Groups](#interest-communities) (112) · [官网分类页](https://tglook.com/zh/category/interest-communities/)
+- [体育与健康 Sports & Health](#sports-health) (67) · [官网分类页](https://tglook.com/zh/category/sports-health/)
+- [动漫与二次元 Anime](#anime) (59) · [官网分类页](https://tglook.com/zh/category/anime/)
+- [汽车与出行 Cars & Mobility](#cars-mobility) (49) · [官网分类页](https://tglook.com/zh/category/cars-mobility/)
+- [Telegram本体 Telegram](#telegram) (101) · [官网分类页](https://tglook.com/zh/category/telegram/)
 
 提交收录：打开 https://tglook.com/ 点「投稿收录」，或用 Telegram 机器人 [@tglookcom_bot](https://t.me/tglookcom_bot)
 
@@ -1371,27 +1371,84 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="business-career"></a>
 
-## 商业与职场 · Business & Work (17)
+## 商业与职场 · Business & Work (74)
 
 创业与营销、招聘求职与职场成长。 Startups and marketing, jobs and hiring, and career growth. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/business-career/)
 
 <details>
-<summary>展开 17 条 · Expand</summary>
+<summary>展开 74 条 · Expand</summary>
 
 - **[Startups & Ventures](https://tglook.com/zh/listing/Technology/)** [@Technology](https://t.me/Technology) `频道 Channel · English · 创业与营销` — 英文创业生态新闻，面向创始人与投资人。
 - **[Venture Capital](https://tglook.com/zh/listing/venture/)** [@venture](https://t.me/venture) `频道 Channel · English · 创业与营销` — 英文创投与商业故事，融资并购与公司史。
+- **[бизнестрендс](https://tglook.com/zh/listing/business_trends/)** [@business_trends](https://t.me/business_trends) `频道 Channel · Русский · 创业与营销` — 俄语商业营销趋势大频道
+- **[Сегодня в тренде](https://tglook.com/zh/listing/trends/)** [@trends](https://t.me/trends) `频道 Channel · Русский · 创业与营销` — 俄语数字营销与互联网趋势大频道
+- **[ок, согласовано](https://tglook.com/zh/listing/notypicmarketing/)** [@notypicmarketing](https://t.me/notypicmarketing) `频道 Channel · Русский · 创业与营销` — 俄语营销与媒体案例频道，分享SMM行业故事
+- **[коллеги, не сутультесь](https://tglook.com/zh/listing/bardachko/)** [@bardachko](https://t.me/bardachko) `频道 Channel · Русский · 创业与营销` — 俄语营销广告行业观察频道
+- **[НеМаркетинг](https://tglook.com/zh/listing/not_marketing/)** [@not_marketing](https://t.me/not_marketing) `频道 Channel · Русский · 创业与营销` — 俄语营销频道，名字叫“非营销”
+- **[Передали коллегам](https://tglook.com/zh/listing/collegi/)** [@collegi](https://t.me/collegi) `频道 Channel · Русский · 创业与营销` — 俄语营销同行频道，以职场转发梗与行业内容为主
+- **[Freshershunt - Off Campus Drive Updates](https://tglook.com/zh/listing/freshershunt/)** [@freshershunt](https://t.me/freshershunt) `频道 Channel · English · 招聘求职` — 英文校招与IT入门职位频道
 - **[AI да маркетинг](https://tglook.com/zh/listing/marketing_da_ai/)** [@marketing_da_ai](https://t.me/marketing_da_ai) `频道 Channel · English · 创业与营销` — 俄语AI营销频道，工具新功能与案例拆解
+- **[Красный маркетинг Гиязова](https://tglook.com/zh/listing/aaaredmarketing/)** [@aaaredmarketing](https://t.me/aaaredmarketing) `频道 Channel · Русский · 创业与营销` — 俄语全球营销案例频道
+- **[Михаил Гребенюк](https://tglook.com/zh/listing/grebenukm/)** [@grebenukm](https://t.me/grebenukm) `频道 Channel · Русский · 创业与营销` — 俄语创业者个人频道
+- **[Молчанов о Психологии и Маркетинге](https://tglook.com/zh/listing/marketpsy/)** [@marketpsy](https://t.me/marketpsy) `频道 Channel · Русский · 创业与营销` — 营销心理学博客频道，作者为心理学副博士
+- **[Remote Jobs](https://tglook.com/zh/listing/remotejobss/)** [@remotejobss](https://t.me/remotejobss) `频道 Channel · English · 招聘求职` — 全球英文远程职位频道
+- **[HaHuJobs](https://tglook.com/zh/listing/hahujobs/)** [@hahujobs](https://t.me/hahujobs) `频道 Channel · English · 招聘求职` — HaHuJobs招聘平台频道，企业发岗求职者投递
+- **[Куй клиента, пока горячо&#33;](https://tglook.com/zh/listing/marketingqui/)** [@marketingqui](https://t.me/marketingqui) `频道 Channel · Русский · 创业与营销` — 俄语客户营销频道，讲策略与获客秘诀
+- **[A-Teams \| Карьера](https://tglook.com/zh/listing/huggabletalents/)** [@huggabletalents](https://t.me/huggabletalents) `频道 Channel · Русский · 职场成长` — 俄语职业频道，发布创意与科技行业优质职位
+- **[SG Part Time Jobs](https://tglook.com/zh/listing/sgparttimeagency/)** [@sgparttimeagency](https://t.me/sgparttimeagency) `频道 Channel · English · 招聘求职` — 新加坡兼职招聘频道，汇总本地兼职岗位信息
+- **[Jobs \| Internships \| Placement \| Interviews](https://tglook.com/zh/listing/getjobss/)** [@getjobss](https://t.me/getjobss) `频道 Channel · English · 招聘求职` — 英文求职实习与面试机会频道
+- **[vc.ru](https://tglook.com/zh/listing/vcnews/)** [@vcnews](https://t.me/vcnews) `频道 Channel · Русский · 创业与营销` — vc.ru俄语商业科技媒体频道
+- **[Mikhail Tokovinin](https://tglook.com/zh/listing/mtokovinin/)** [@mtokovinin](https://t.me/mtokovinin) `频道 Channel · Русский · 创业与营销` — CRM创业者频道，分享管理与销售实战经验
+- **[Vacancy For all](https://tglook.com/zh/listing/vacancyforallethio/)** [@vacancyforallethio](https://t.me/vacancyforallethio) `频道 Channel · Other · 招聘求职` — 埃塞俄比亚职位空缺频道
+- **[Data Analyst Jobs](https://tglook.com/zh/listing/jobs_sql/)** [@jobs_sql](https://t.me/jobs_sql) `频道 Channel · English · 招聘求职` — 数据分析、数据科学等岗位英文频道
+- **[The Marketing Alchemist\| Artificial intelligence \| Your focus on marketing gold](https://tglook.com/zh/listing/markhemist/)** [@markhemist](https://t.me/markhemist) `频道 Channel · English · 创业与营销` — 英文PR、营销与AI商业频道
+- **[Ethiopian vacancy](https://tglook.com/zh/listing/sera7/)** [@sera7](https://t.me/sera7) `频道 Channel · English · 招聘求职` — 埃塞俄比亚职位信息频道
+- **[Go Careers 🚀](https://tglook.com/zh/listing/gocareers/)** [@gocareers](https://t.me/gocareers) `频道 Channel · English · 招聘求职` — 英文实习与职位更新频道
 - **[MS Excel 数据分析](https://tglook.com/zh/listing/excel_analyst/)** [@excel_analyst](https://t.me/excel_analyst) `频道 Channel · English · 职场成长` — Excel 数据分析技巧频道，基础到进阶都有。
+- **[Singapore Jobs](https://tglook.com/zh/listing/singapore_jobs_sg/)** [@singapore_jobs_sg](https://t.me/singapore_jobs_sg) `频道 Channel · English · 招聘求职` — 新加坡职位发布频道
+- **[CryptoJobsList \| Web3 Jobs](https://tglook.com/zh/listing/cryptojobslist/)** [@cryptojobslist](https://t.me/cryptojobslist) `频道 Channel · English · 招聘求职` — Web3与加密行业职位社区
+- **[Web3 Jobs](https://tglook.com/zh/listing/web3hiring/)** [@web3hiring](https://t.me/web3hiring) `频道 Channel · English · 招聘求职` — 全球Web3职位日报频道
+- **[Maroset](https://tglook.com/zh/listing/maroset/)** [@maroset](https://t.me/maroset) `频道 Channel · English · 招聘求职` — 埃塞俄比亚远程工作平台频道，只发远程岗
+- **[Skills & Workforce Development Agency](https://tglook.com/zh/listing/skills_workforce_development/)** [@skills_workforce_development](https://t.me/skills_workforce_development) `频道 Channel · English · 招聘求职` — 新加坡技能与就业发展频道
+- **[LET'S GROW MORE.](https://tglook.com/zh/listing/letsgrowmorecom/)** [@letsgrowmorecom](https://t.me/letsgrowmorecom) `频道 Channel · English · 创业与营销` — 英文创业成长陪伴频道
 - **[Startup & Business Ideas](https://tglook.com/zh/listing/learn_startup/)** [@learn_startup](https://t.me/learn_startup) `频道 Channel · English · 创业与营销` — 英文创业点子与商业营销灵感频道。
+- **[DigitalHR (ДиджиталлЭйчАр): работа \| вакансии \| рекрутинг \| стартапы](https://tglook.com/zh/listing/digital_hr/)** [@digital_hr](https://t.me/digital_hr) `频道 Channel · Русский · 职场成长` — 俄语DigitalHR招聘机构频道，IT与数字职位
 - **[互联网从业者充电站](https://tglook.com/zh/listing/https1024/)** [@https1024](https://t.me/https1024) `频道 Channel · 中文 · 职场成长` — 面向互联网从业者的内容频道，涵盖技术、产品、设计与运营话题。
+- **[SG Full Time Jobs](https://tglook.com/zh/listing/sgfulltimeagency/)** [@sgfulltimeagency](https://t.me/sgfulltimeagency) `频道 Channel · English · 招聘求职` — 新加坡全职职位频道
+- **[Битрикс24 для бизнеса](https://tglook.com/zh/listing/bitrix24_ru/)** [@bitrix24_ru](https://t.me/bitrix24_ru) `频道 Channel · Русский · 创业与营销` — Bitrix24俄语商业知识频道
+- **[Dispatch Hunter \| Logistics Jobs](https://tglook.com/zh/listing/dispatchhunter/)** [@dispatchhunter](https://t.me/dispatchhunter) `频道 Channel · English · 招聘求职` — 乌兹别克斯坦物流调度高薪职位频道
+- **[IBAC](https://tglook.com/zh/listing/ibacglobal/)** [@ibacglobal](https://t.me/ibacglobal) `频道 Channel · English · 创业与营销` — IBAC公司频道，研究并落地支持创业者的商业项目
+- **[JavaScript Jobs — чат](https://tglook.com/zh/listing/javascript_jobs/)** [@javascript_jobs](https://t.me/javascript_jobs) `群组 Group · Русский · 招聘求职` — JavaScript求职与招人聊天群
+- **[JOBS IN USA & UK](https://tglook.com/zh/listing/jobs_in_us/)** [@jobs_in_us](https://t.me/jobs_in_us) `群组 Group · English · 招聘求职` — 美国与英国职位分享群组，成员可发布招聘信息
+- **[Работа ищет аналитиков // Вакансии](https://tglook.com/zh/listing/analysts_hunter/)** [@analysts_hunter](https://t.me/analysts_hunter) `群组 Group · Русский · 招聘求职` — 俄语分析师职位交流群
+- **[Singapore Careers and Job Opportunities - sgCareers](https://tglook.com/zh/listing/sgcareers/)** [@sgcareers](https://t.me/sgcareers) `频道 Channel · English · 招聘求职` — 新加坡职业机会频道
+- **[DevOps Jobs - работа и аналитика](https://tglook.com/zh/listing/devops_jobs/)** [@devops_jobs](https://t.me/devops_jobs) `群组 Group · Русский · 招聘求职` — DevOps与SRE职位交流群
+- **[Products Jobs — вакансии и аналитика](https://tglook.com/zh/listing/products_jobs/)** [@products_jobs](https://t.me/products_jobs) `群组 Group · Русский · 招聘求职` — 俄语产品经理职位与分析交流群
+- **[Mobile Dev Jobs — вакансии и резюме](https://tglook.com/zh/listing/mobile_jobs/)** [@mobile_jobs](https://t.me/mobile_jobs) `群组 Group · Русский · 招聘求职` — 移动开发职位与简历群组，覆盖iOS与Android
 - **[Skill Unlock](https://tglook.com/zh/listing/SkillsUnlock/)** [@SkillsUnlock](https://t.me/SkillsUnlock) `频道 Channel · English · 职场成长` — 英文职业学习频道，汇总免费课程、学习材料、项目与 AI 工具。
+- **[Web3 Jobs by Unicast AI](https://tglook.com/zh/listing/unicastjobs/)** [@unicastjobs](https://t.me/unicastjobs) `频道 Channel · English · 招聘求职` — Unicast Web3职位板频道
+- **[🔥 Remote IT jobs 🔥](https://tglook.com/zh/listing/remoters/)** [@remoters](https://t.me/remoters) `频道 Channel · English · 招聘求职` — 远程IT职位频道
+- **[Projects Jobs — вакансии и аналитика](https://tglook.com/zh/listing/projects_jobs/)** [@projects_jobs](https://t.me/projects_jobs) `群组 Group · Русский · 招聘求职` — 俄语项目管理职位与分析群
 - **[中年人生存报告](https://tglook.com/zh/listing/dogdairy/)** [@dogdairy](https://t.me/dogdairy) `频道 Channel · 中文 · 职场成长` — 「中年人生存报告」，职场、创业、30+、失业与夫妻关系等中年生活话题投稿
 - **[Business Insights](https://tglook.com/zh/listing/bussines_tip/)** [@bussines_tip](https://t.me/bussines_tip) `频道 Channel · English · 创业与营销` — 英文创业与营销洞察，每周商业点子讨论。
+- **[pro.JVM Jobs](https://tglook.com/zh/listing/jvmjobs/)** [@jvmjobs](https://t.me/jvmjobs) `频道 Channel · Русский · 招聘求职` — JVM开发者职位频道
 - **[AIMoLdin Jobs (DSML.KZ)](https://tglook.com/zh/listing/ml_jobs_kz/)** [@ml_jobs_kz](https://t.me/ml_jobs_kz) `频道 Channel · English · 招聘求职` — DSML.KZ 的 AI 与数据岗位频道，附投递与发布说明。
 - **[Remote AI/ML/Data Science Jobs](https://tglook.com/zh/listing/remote_ai_jobs/)** [@remote_ai_jobs](https://t.me/remote_ai_jobs) `频道 Channel · English · 招聘求职` — 推送远程 AI、机器学习与数据科学岗位信息。
+- **[The Hire](https://tglook.com/zh/listing/thehire/)** [@thehire](https://t.me/thehire) `频道 Channel · English · 招聘求职` — Telegram上的职位发布板，附投稿表单与社区
+- **[Business Tip™](https://tglook.com/zh/listing/bussiness_tipss/)** [@bussiness_tipss](https://t.me/bussiness_tipss) `频道 Channel · English · 创业与营销` — 英文创业与营销自动化技巧频道
+- **[Python — вакансии и аналитика](https://tglook.com/zh/listing/python_jobs/)** [@python_jobs](https://t.me/python_jobs) `群组 Group · Русский · 招聘求职` — Python职位与行情交流群
+- **[Node.js Jobs. Stop the war&#33;](https://tglook.com/zh/listing/nodejs_jobs/)** [@nodejs_jobs](https://t.me/nodejs_jobs) `群组 Group · Русский · 招聘求职` — Node.js后端开发者职位与求职俄语群
+- **[Temporary Jobs - One Hire](https://tglook.com/zh/listing/temporaryjobs/)** [@temporaryjobs](https://t.me/temporaryjobs) `频道 Channel · English · 招聘求职` — 临时工与自由职业招聘频道
+- **[Go Get A Job](https://tglook.com/zh/listing/gogetajob/)** [@gogetajob](https://t.me/gogetajob) `群组 Group · Русский · 招聘求职` — Go语言职位发布群组，附闲聊群与无讨论频道
 - **[Тебя не заменят](https://tglook.com/zh/listing/vladilen_ai/)** [@vladilen_ai](https://t.me/vladilen_ai) `频道 Channel · Русский · 职场成长` — 俄语频道「你不会被取代」，讲 AI 在商业、IT、管理与内容创作中的实际应用，以及如何保持职场竞争力。
+- **[BCN Startup Club](https://tglook.com/zh/listing/startups/)** [@startups](https://t.me/startups) `频道 Channel · English · 创业与营销` — 巴塞罗那创业活动频道
+- **[Ruby & Elixir Job \| Jooby.dev](https://tglook.com/zh/listing/rubyjob/)** [@rubyjob](https://t.me/rubyjob) `频道 Channel · English · 招聘求职` — Ruby与Elixir开发者职位频道
+- **[Alex: SEO, Domains & Growth](https://tglook.com/zh/listing/aleksisworking/)** [@aleksisworking](https://t.me/aleksisworking) `频道 Channel · English · 创业与营销` — SEO、域名与增长实操频道，英文分享
 - **[Finance Feeds](https://tglook.com/zh/listing/financefeeds/)** [@financefeeds](https://t.me/financefeeds) `频道 Channel · English · 创业与营销` — 英文金融科技与交易行业新闻，偏行业动态。
 - **[PKM - 个人知识管理频道](https://tglook.com/zh/listing/pkm_channel/)** [@pkm_channel](https://t.me/pkm_channel) `频道 Channel · 中文 · 职场成长` — 个人知识管理、笔记工具与信息输入方法分享
+- **[In-App: Global Mobile Marketing Blog](https://tglook.com/zh/listing/inappglobal/)** [@inappglobal](https://t.me/inappglobal) `频道 Channel · English · 创业与营销` — 全球移动营销资讯频道
+- **[Domain investing](https://tglook.com/zh/listing/domainingto/)** [@domainingto](https://t.me/domainingto) `频道 Channel · English · 创业与营销` — 英文域名投资学习频道
+- **[Developer Jobs (EN)](https://tglook.com/zh/listing/developer_jobs/)** [@developer_jobs](https://t.me/developer_jobs) `群组 Group · English · 招聘求职` — 全球开发者职位英文交流群，用标签发帖
 - **[Поддержка: помощь по работе в кофейне](https://tglook.com/zh/listing/baristachat/)** [@baristachat](https://t.me/baristachat) `群组 Group · Русский · 职场成长` — 俄语咖啡师互助群，咖啡馆工作问题快速求助。
 - **[AI Jobs](https://tglook.com/zh/listing/ai_jobs/)** [@ai_jobs](https://t.me/ai_jobs) `群组 Group · English · 招聘求职` — AI Jobs 小群，面向 AI 相关求职与招聘信息的交流。
 - **[Jobs Bot](https://tglook.com/zh/listing/jobs_bot/)** [@jobs_bot](https://t.me/jobs_bot) `机器人 Bot · English · 招聘求职` — Telegram 官方招聘机器人，列职位并收申请。
@@ -1861,25 +1918,80 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="gaming"></a>
 
-## 游戏娱乐 · Gaming (55)
+## 游戏娱乐 · Gaming (111)
 
 游戏资讯、游戏社群、Mini Apps 游戏与电竞。 Gaming news, gaming communities, Mini App games and esports. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/gaming/)
 
 <details>
-<summary>展开 55 条 · Expand</summary>
+<summary>展开 111 条 · Expand</summary>
 
+- **[Hamster Kombat Announcement](https://tglook.com/zh/listing/hamster_kombat/)** [@hamster_kombat](https://t.me/hamster_kombat) `频道 Channel · English · Mini Apps游戏` — Hamster Kombat官方公告频道，附游戏机器人
+- **[tapswap community](https://tglook.com/zh/listing/tapswapai/)** [@tapswapai](https://t.me/tapswapai) `频道 Channel · English · Mini Apps游戏` — TapSwap点击游戏官方社区频道
+- **[Notcoin Community](https://tglook.com/zh/listing/notcoin/)** [@notcoin](https://t.me/notcoin) `频道 Channel · English · Mini Apps游戏` — Notcoin官方社区频道
+- **[SEED Updates](https://tglook.com/zh/listing/seedupdates/)** [@seedupdates](https://t.me/seedupdates) `频道 Channel · English · Mini Apps游戏` — SEED Mini App官方更新频道
+- **[Clayton](https://tglook.com/zh/listing/tonclayton/)** [@tonclayton](https://t.me/tonclayton) `频道 Channel · English · Mini Apps游戏` — Clayton小游戏官方频道
+- **[Dotcoin Community](https://tglook.com/zh/listing/dotcoincommunity/)** [@dotcoincommunity](https://t.me/dotcoincommunity) `频道 Channel · English · Mini Apps游戏` — Dotcoin官方社区频道，附游戏与对战入口
+- **[Catizen Announcement](https://tglook.com/zh/listing/catizenann/)** [@catizenann](https://t.me/catizenann) `频道 Channel · English · Mini Apps游戏` — Catizen猫主题Mini App官方公告频道
+- **[Pixelverse.xyz News Channel](https://tglook.com/zh/listing/pixelverse_xyz/)** [@pixelverse_xyz](https://t.me/pixelverse_xyz) `频道 Channel · English · Mini Apps游戏` — Pixelverse官方新闻频道，附游戏机器人
+- **[TON Station](https://tglook.com/zh/listing/tonstationgames/)** [@tonstationgames](https://t.me/tonstationgames) `频道 Channel · English · Mini Apps游戏` — TON Station游戏平台官方频道，Web3游戏分发
+- **[TOK Kombat Official ⚔️](https://tglook.com/zh/listing/tonkombatofficial/)** [@tonkombatofficial](https://t.me/tonkombatofficial) `频道 Channel · English · Mini Apps游戏` — TOK Kombat官方频道
+- **[Dogiators Community](https://tglook.com/zh/listing/dogiators/)** [@dogiators](https://t.me/dogiators) `频道 Channel · English · 游戏社群` — Dogiators游戏官方频道
+- **[Standoff 2](https://tglook.com/zh/listing/play_standoff2/)** [@play_standoff2](https://t.me/play_standoff2) `频道 Channel · Русский · 游戏资讯` — Standoff 2俄语游戏频道
+- **[GAMEE Community](https://tglook.com/zh/listing/gameechannel/)** [@gameechannel](https://t.me/gameechannel) `频道 Channel · English · 游戏社群` — GAMEE游戏社区频道
+- **[City Holder Official 🏠](https://tglook.com/zh/listing/city_holder/)** [@city_holder](https://t.me/city_holder) `频道 Channel · English · Mini Apps游戏` — City Holder官方频道，建造赚取类小游戏
+- **[Lost Dogs Co Eng](https://tglook.com/zh/listing/lostdogscoeng/)** [@lostdogscoeng](https://t.me/lostdogscoeng) `频道 Channel · English · Mini Apps游戏` — Lost Dogs英文频道，附游戏入口与NFT收藏链接
+- **[RoOLZ Gods & Mortals 📣](https://tglook.com/zh/listing/roolzgods/)** [@roolzgods](https://t.me/roolzgods) `频道 Channel · English · Mini Apps游戏` — RoOLZ官方频道，NFT、动漫与Telegram游戏项目
+- **[Captain Tsubasa -RIVALS- on TG Announcement](https://tglook.com/zh/listing/tsubasarivalsannounce/)** [@tsubasarivalsannounce](https://t.me/tsubasarivalsannounce) `频道 Channel · English · Mini Apps游戏` — Captain Tsubasa Rivals公告频道
+- **[G-AGENTS AI 🤖 \| News](https://tglook.com/zh/listing/gametynews/)** [@gametynews](https://t.me/gametynews) `频道 Channel · English · 游戏资讯` — G-AGENTS AI游戏资讯频道
+- **[Mobile Legends: Bang Bang](https://tglook.com/zh/listing/mlbbcis/)** [@mlbbcis](https://t.me/mlbbcis) `频道 Channel · Русский · 游戏资讯` — Mobile Legends俄语官方社区频道
+- **[WONTON Announcement](https://tglook.com/zh/listing/wontonorg/)** [@wontonorg](https://t.me/wontonorg) `频道 Channel · English · Mini Apps游戏` — WONTON官方公告频道，TON小游戏合集入口
+- **[Car Parking Multiplayer](https://tglook.com/zh/listing/olzhass_games_tg/)** [@olzhass_games_tg](https://t.me/olzhass_games_tg) `频道 Channel · English · 游戏资讯` — Car Parking Multiplayer游戏频道
+- **[Bunny Community](https://tglook.com/zh/listing/bunnyapp/)** [@bunnyapp](https://t.me/bunnyapp) `频道 Channel · English · Mini Apps游戏` — Bunny小游戏官方社区频道
 - **[GameDev News](https://tglook.com/zh/listing/gamedevnewz/)** [@gamedevnewz](https://t.me/gamedevnewz) `频道 Channel · English · 游戏资讯` — 游戏开发资讯频道，引擎更新、开发工具、行业动态和新作消息混发，订阅量很大。
+- **[Tap Sport Global](https://tglook.com/zh/listing/tap_sport_official/)** [@tap_sport_official](https://t.me/tap_sport_official) `频道 Channel · English · Mini Apps游戏` — Tap Sport官方公告频道，附游戏机器人
+- **[Chick Coop Announcement](https://tglook.com/zh/listing/chickcoop_announcement/)** [@chickcoop_announcement](https://t.me/chickcoop_announcement) `频道 Channel · English · Mini Apps游戏` — Chick Coop官方公告，TON链上农场小游戏
+- **[Blink Game AI](https://tglook.com/zh/listing/blink_en/)** [@blink_en](https://t.me/blink_en) `频道 Channel · English · Mini Apps游戏` — Blink Game AI官方英文频道，附游戏机器人入口
+- **[Tanks Blitz](https://tglook.com/zh/listing/tanks_blitz_official/)** [@tanks_blitz_official](https://t.me/tanks_blitz_official) `频道 Channel · Русский · 游戏资讯` — Tanks Blitz官方俄语频道
+- **[NAREK 🏆 CLASH ROYALE](https://tglook.com/zh/listing/narek_cr/)** [@narek_cr](https://t.me/narek_cr) `频道 Channel · Русский · 游戏资讯` — Clash Royale游戏频道
 - **[Dota 2](https://tglook.com/zh/listing/dota2/)** [@dota2](https://t.me/dota2) `频道 Channel · Русский · 游戏资讯` — 俄语 Dota 2 大频道，推送新闻、攻略、比赛赛程和抽奖。
+- **[Smash Quest Community](https://tglook.com/zh/listing/smashquest/)** [@smashquest](https://t.me/smashquest) `频道 Channel · English · 游戏社群` — Smash Quest游戏社区频道
+- **[Pirate Clash Official Channel](https://tglook.com/zh/listing/pirateclashchannel/)** [@pirateclashchannel](https://t.me/pirateclashchannel) `频道 Channel · English · 游戏社群` — Pirate Clash官方频道，附社区与任务平台链接
+- **[Киберспорт \| Mobile Legends: Bang Bang](https://tglook.com/zh/listing/mlbbesports/)** [@mlbbesports](https://t.me/mlbbesports) `频道 Channel · Русский · 电竞` — Mobile Legends电竞官方频道
+- **[Ретейк](https://tglook.com/zh/listing/retakenews/)** [@retakenews](https://t.me/retakenews) `频道 Channel · Русский · 游戏社群` — 俄语CS2电竞媒体频道，发布赛事与战队资讯
 - **[Gamee](https://tglook.com/zh/listing/Gamee/)** [@Gamee](https://t.me/Gamee) `机器人 Bot · English · Mini Apps游戏` — Telegram上最大的游戏平台之一，内含大量小游戏和社区活动。
+- **[CYBERSHOKE](https://tglook.com/zh/listing/cybershoke/)** [@cybershoke](https://t.me/cybershoke) `频道 Channel · Русский · 游戏社群` — 俄语CS2服务器社区频道
+- **[Pengu Clash 🐧](https://tglook.com/zh/listing/penguclash/)** [@penguclash](https://t.me/penguclash) `频道 Channel · English · Mini Apps游戏` — Pengu Clash企鹅对战小游戏频道
+- **[Standoff 2 Esports](https://tglook.com/zh/listing/so2esp/)** [@so2esp](https://t.me/so2esp) `频道 Channel · Русский · 电竞` — Standoff 2电竞官方频道
+- **[Aurora CS2](https://tglook.com/zh/listing/AuroraTeam/)** [@AuroraTeam](https://t.me/AuroraTeam) `频道 Channel · Русский · 电竞` — Aurora CS2战队俄语官方频道
+- **[PlayDeck EN](https://tglook.com/zh/listing/playdeck_en/)** [@playdeck_en](https://t.me/playdeck_en) `频道 Channel · English · 游戏社群` — PlayDeck官方频道，Telegram游戏目录与推荐
+- **[Crazy Camels News](https://tglook.com/zh/listing/crazy_camels/)** [@crazy_camels](https://t.me/crazy_camels) `频道 Channel · English · 游戏社群` — Crazy Camels官方游戏频道
+- **[CATIZEN Chat](https://tglook.com/zh/listing/catizenai/)** [@catizenai](https://t.me/catizenai) `群组 Group · English · 游戏社群` — Catizen官方社群聊天群
+- **[Genshin Media](https://tglook.com/zh/listing/genshinmedia/)** [@genshinmedia](https://t.me/genshinmedia) `频道 Channel · Русский · 游戏资讯` — 俄语原神资讯频道
+- **[Mobile Legends: Bang Bang](https://tglook.com/zh/listing/mobilelegendsgameofficial/)** [@mobilelegendsgameofficial](https://t.me/mobilelegendsgameofficial) `频道 Channel · English · 游戏资讯` — Mobile Legends英文官方频道
+- **[Guypro Gaming](https://tglook.com/zh/listing/guypro_gaming/)** [@guypro_gaming](https://t.me/guypro_gaming) `频道 Channel · English · 游戏资讯` — 英文游戏频道附应用下载
+- **[Ванильная Зона \| Zenless Zone Zero](https://tglook.com/zh/listing/vanizone/)** [@vanizone](https://t.me/vanizone) `频道 Channel · Русский · 游戏资讯` — 俄语绝区零资讯频道，主打爆料与新闻
+- **[PS ELITE](https://tglook.com/zh/listing/playstation_elite/)** [@playstation_elite](https://t.me/playstation_elite) `频道 Channel · Русский · 游戏资讯` — 俄语PlayStation资讯频道，关联GamesMafia视频号
 - **[G-AGENTS AI \| Official](https://tglook.com/zh/listing/gametyio/)** [@gametyio](https://t.me/gametyio) `群组 Group · English · Mini Apps游戏` — G-AGENTS AI 官方群，游戏化 AI 平台的社区讨论区，公告在 @gametynews，Mini App 为 @Game…
+- **[Ветерок Мондштадта \| Genshin Impact 🍃](https://tglook.com/zh/listing/impact_genshin/)** [@impact_genshin](https://t.me/impact_genshin) `频道 Channel · Русский · 游戏资讯` — 俄语原神资讯频道
+- **[Warface](https://tglook.com/zh/listing/warface_official/)** [@warface_official](https://t.me/warface_official) `频道 Channel · Русский · 游戏资讯` — Warface官方俄语频道，免费在线射击游戏资讯
+- **[Гайды от Банбу \| Zenless Zone Zero](https://tglook.com/zh/listing/Bangboo_Guides/)** [@Bangboo_Guides](https://t.me/Bangboo_Guides) `频道 Channel · Русский · 游戏资讯` — 俄语绝区零攻略频道
+- **[Team Spirit MLBB](https://tglook.com/zh/listing/TSpiritMLBB/)** [@TSpiritMLBB](https://t.me/TSpiritMLBB) `频道 Channel · Русский · 电竞` — Team Spirit MLBB分部俄语频道
 - **[Pokemon GO Friends](https://tglook.com/zh/listing/PokemonGoFriends/)** [@PokemonGoFriends](https://t.me/PokemonGoFriends) `群组 Group · English · 游戏社群` — 宝可梦 GO 国际好友群，互加好友送礼物。
+- **[Natus Vincere](https://tglook.com/zh/listing/natus_vincere_official/)** [@natus_vincere_official](https://t.me/natus_vincere_official) `频道 Channel · Other · 电竞` — NAVI电竞俱乐部官方频道
 - **[Werewolf Moderator 狼人杀主持](https://tglook.com/zh/listing/werewolfbot/)** [@werewolfbot](https://t.me/werewolfbot) `机器人 Bot · English · 游戏社群` — 自动主持群内狼人杀，私聊发身份
+- **[SaiNts](https://tglook.com/zh/listing/officialSaiNts/)** [@officialSaiNts](https://t.me/officialSaiNts) `频道 Channel · Русский · 电竞` — SaiNts电竞战队官方频道
+- **[HLTV \| Counter-Strike News](https://tglook.com/zh/listing/hltvtelegram/)** [@hltvtelegram](https://t.me/hltvtelegram) `频道 Channel · English · 电竞` — HLTV反恐精英电竞新闻频道
+- **[gpk](https://tglook.com/zh/listing/gpk_dota2/)** [@gpk_dota2](https://t.me/gpk_dota2) `频道 Channel · Русский · 电竞` — gpk Dota2选手个人频道
+- **[Warface: Турниры](https://tglook.com/zh/listing/warface_esports/)** [@warface_esports](https://t.me/warface_esports) `频道 Channel · Русский · 电竞` — Warface电竞官方频道，发布锦标赛相关动态
 - **[你有一个打折需要了解](https://tglook.com/zh/listing/SteamNy/)** [@SteamNy](https://t.me/SteamNy) `频道 Channel · 中文 · 游戏资讯` — 中文游戏资讯频道，汇总折扣、发售与颁奖等消息，附带跳转标记方便查阅。
 - **[Steam快讯](https://tglook.com/zh/listing/steamsteam/)** [@steamsteam](https://t.me/steamsteam) `频道 Channel · 中文 · 游戏资讯` — 推送 Steam 平台游戏上新、折扣、Epic 免费游戏等资讯的中文频道
+- **[9Pandas CS2](https://tglook.com/zh/listing/ninepandascs/)** [@ninepandascs](https://t.me/ninepandascs) `频道 Channel · Русский · 电竞` — 9Pandas CS2战队频道
 - **[瞎玩菌 #SFW](https://tglook.com/zh/listing/blindgamer/)** [@blindgamer](https://t.me/blindgamer) `频道 Channel · 中文 · 游戏资讯` — 瞎玩菌频道，聚焦 PC 与主机游戏见闻。
 - **[原神 \| Genshin Impact CN](https://tglook.com/zh/listing/yuanshen/)** [@yuanshen](https://t.me/yuanshen) `频道 Channel · 中文 · 游戏资讯` — 原神中文频道，半自动推送官方活动、公告和宣传视频。
+- **[Zenless Zone Zero EN](https://tglook.com/zh/listing/zzz_official/)** [@zzz_official](https://t.me/zzz_official) `频道 Channel · English · 游戏资讯` — 英文绝区零资讯频道
 - **[NS新闻转报（任天堂资讯转报）](https://tglook.com/zh/listing/SwitchNewCN/)** [@SwitchNewCN](https://t.me/SwitchNewCN) `频道 Channel · 中文 · 游戏资讯` — 转报任天堂 Switch 游戏、主机与直面会消息的中文资讯频道
 - **[Medieval Empires](https://tglook.com/zh/listing/medievalempireschat/)** [@medievalempireschat](https://t.me/medievalempireschat) `群组 Group · English · 游戏社群` — 中世纪帝国策略游戏玩家群。
+- **[Free Games and Giveaways](https://tglook.com/zh/listing/freegamesnews/)** [@freegamesnews](https://t.me/freegamesnews) `频道 Channel · English · 游戏资讯` — 英文免费游戏与赠送活动资讯频道
 - **[原神 · 提瓦特大陆](https://tglook.com/zh/listing/genshinimpact/)** [@genshinimpact](https://t.me/genshinimpact) `群组 Group · 中文 · 游戏社群` — 原神玩家中文群，聊版本活动、配队与探索心得。
 - **[Pocket Monsters Updates](https://tglook.com/zh/listing/pokemon/)** [@pokemon](https://t.me/pokemon) `频道 Channel · English · 游戏资讯` — 宝可梦资讯汇总频道，聚合多方新闻。
 - **[Ingress 中文](https://tglook.com/zh/listing/IngressChinese/)** [@IngressChinese](https://t.me/IngressChinese) `频道 Channel · 中文 · 游戏社群` — Ingress 中文频道，发布 Mission Day 等线下活动信息与玩家社区动态。
@@ -1893,6 +2005,7 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 - **[Epic 每周白嫖资讯](https://tglook.com/zh/listing/weeklyfreeepicgames/)** [@weeklyfreeepicgames](https://t.me/weeklyfreeepicgames) `频道 Channel · 中文 · 游戏资讯` — Epic 每周免费游戏提醒频道，推送 PC 与移动端限免领取信息和截止时间。
 - **[Minecraft 中文群組 (Chinese only)](https://tglook.com/zh/listing/Minecraft_Chinese/)** [@Minecraft_Chinese](https://t.me/Minecraft_Chinese) `群组 Group · 中文 · 游戏社群` — Minecraft 中文交流群，聊建筑、红石与服务器。
 - **[Retro Games](https://tglook.com/zh/listing/retrogames/)** [@retrogames](https://t.me/retrogames) `频道 Channel · English · 游戏资讯` — 复古游戏频道，分享老游戏讨论、图片和怀旧内容。
+- **[StarLadder CS2](https://tglook.com/zh/listing/starladder_cs/)** [@starladder_cs](https://t.me/starladder_cs) `频道 Channel · English · 电竞` — StarLadder CS2赛事官方频道，英文赛事动态
 - **[iGame 游戏交流群](https://tglook.com/zh/listing/gamecn/)** [@gamecn](https://t.me/gamecn) `群组 Group · 中文 · 游戏社群` — iGame 游戏交流群，限聊 PC(Steam)、主机掌机和核心向独立游戏，禁盗版。
 - **[Stardew Valley Community](https://tglook.com/zh/listing/stardewvalley/)** [@stardewvalley](https://t.me/stardewvalley) `群组 Group · English · 游戏社群` — 星露谷物语玩家社区群，聊农场布局、攻略和联机。
 - **[碧蓝航线-Azur Lane](https://tglook.com/zh/listing/azurlane/)** [@azurlane](https://t.me/azurlane) `群组 Group · 中文 · 游戏社群` — 碧蓝航线玩家群，交流大建捞船与关卡心得。
@@ -1928,38 +2041,83 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="design-materials"></a>
 
-## 设计与素材 · Design & Assets (89)
+## 设计与素材 · Design & Assets (134)
 
 设计、摄影、壁纸与素材、字体与图标。 Design, photography, wallpapers and assets, fonts and icons. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/design-materials/)
 
 <details>
-<summary>展开 89 条 · Expand</summary>
+<summary>展开 134 条 · Expand</summary>
 
 - **[Красивые шрифты ✒️](https://tglook.com/zh/listing/textpro_bot/)** [@textpro_bot](https://t.me/textpro_bot) `机器人 Bot · Русский · 字体与图标` — 把英文和俄文转成多种创意字体的文字素材机器人
+- **[movies & series 🍿](https://tglook.com/zh/listing/images/)** [@images](https://t.me/images) `频道 Channel · English · 摄影` — 电影剧集新闻图片频道
 - **[Template Canva Gratis](https://tglook.com/zh/listing/designtekek/)** [@designtekek](https://t.me/designtekek) `频道 Channel · Bahasa Indonesia · 壁纸与素材` — 免费分享Canva设计模板的模板素材频道，含贴纸与社媒图模板
+- **[Cyber Cat Studio](https://tglook.com/zh/listing/cybercatstudio/)** [@cybercatstudio](https://t.me/cybercatstudio) `频道 Channel · Русский · 摄影` — 俄语视觉工作室频道
+- **[Android Themes Channel](https://tglook.com/zh/listing/androidthemes/)** [@androidthemes](https://t.me/androidthemes) `频道 Channel · English · 壁纸与素材` — Android主题分享频道
 - **[CutCap \| Templates](https://tglook.com/zh/listing/capcut/)** [@capcut](https://t.me/capcut) `频道 Channel · English · 壁纸与素材` — CapCut 模板与功能更新频道，非官方。
+- **[Clockology Official](https://tglook.com/zh/listing/clockologyofficial/)** [@clockologyofficial](https://t.me/clockologyofficial) `频道 Channel · English · 设计` — Clockology官方频道，Apple Watch表盘设计分享
+- **[doodleverse 🌈](https://tglook.com/zh/listing/doodleverse/)** [@doodleverse](https://t.me/doodleverse) `频道 Channel · English · 设计` — 英文涂鸦插画频道，口号是动手做点什么
 - **[Wallpapers](https://tglook.com/zh/listing/wallpapers/)** [@wallpapers](https://t.me/wallpapers) `频道 Channel · English · 壁纸与素材` — 手机和电脑高清壁纸素材频道，带主题标签，附原图文件下载。
 - **[Wallpapers](https://tglook.com/zh/listing/wallpapers_phone_hd_4k_3d_mobile/)** [@wallpapers_phone_hd_4k_3d_mobile](https://t.me/wallpapers_phone_hd_4k_3d_mobile) `频道 Channel · English · 壁纸与素材` — 手机高清壁纸素材大频道，8K冬景夜景等主题图
 - **[Public Group \| BSG MGC GCAM](https://tglook.com/zh/listing/publicgroup_mgc_bsg/)** [@publicgroup_mgc_bsg](https://t.me/publicgroup_mgc_bsg) `群组 Group · English · 摄影` — BSG 谷歌相机移植版讨论大群，十一万成员。
 - **[文案素材大全](https://tglook.com/zh/listing/uisi1s/)** [@uisi1s](https://t.me/uisi1s) `频道 Channel · 中文 · 壁纸与素材` — 文案、头像和背景图素材大频道，短句配图，更新频繁。
+- **[Кисти Procreate](https://tglook.com/zh/listing/free_brushes/)** [@free_brushes](https://t.me/free_brushes) `频道 Channel · Русский · 壁纸与素材` — Procreate免费笔刷频道
 - **[Canvas hues](https://tglook.com/zh/listing/oilcanvas7/)** [@oilcanvas7](https://t.me/oilcanvas7) `频道 Channel · English · 设计` — 油画名作欣赏频道，分享大师画布作品。
+- **[Wallpapers Arena™🦹🏽‍♀️❤️](https://tglook.com/zh/listing/wallpapersarena/)** [@wallpapersarena](https://t.me/wallpapersarena) `频道 Channel · English · 壁纸与素材` — 英文壁纸分享频道
+- **[Seed Photo](https://tglook.com/zh/listing/seedphoto/)** [@seedphoto](https://t.me/seedphoto) `频道 Channel · English · 摄影` — Seed Photo摄影频道
+- **[WallPapers \| Profile Pictures](https://tglook.com/zh/listing/pinterestwallpapershd/)** [@pinterestwallpapershd](https://t.me/pinterestwallpapershd) `频道 Channel · English · 壁纸与素材` — 壁纸与头像图片频道
+- **[Figma \| Дизайн](https://tglook.com/zh/listing/figma_photoshop/)** [@figma_photoshop](https://t.me/figma_photoshop) `频道 Channel · Русский · 设计` — 俄语Figma设计非官方社区
 - **[Photoshop Tutorial](https://tglook.com/zh/listing/photoshop/)** [@photoshop](https://t.me/photoshop) `频道 Channel · English · 设计` — Photoshop 教程频道，分享修图技巧。
+- **[☾ ৎ ☽ Moodboard FREE @Snopzee. 🗝️🌿](https://tglook.com/zh/listing/snopzee/)** [@snopzee](https://t.me/snopzee) `频道 Channel · English · 壁纸与素材` — 英文Moodboard情绪板免费素材频道
+- **[Papers Wallpapers](https://tglook.com/zh/listing/androidwalls/)** [@androidwalls](https://t.me/androidwalls) `频道 Channel · English · 壁纸与素材` — Papers壁纸应用官方频道，分享手机壁纸
 - **[🧸心情文案吧｜素材｜壁纸｜头像](https://tglook.com/zh/listing/WenAnBa/)** [@WenAnBa](https://t.me/WenAnBa) `频道 Channel · 中文 · 壁纸与素材` — 心情文案吧，每日更新文案壁纸头像。
+- **[🧸心情文案吧｜素材｜壁纸｜头像](https://tglook.com/zh/listing/sucai939/)** [@sucai939](https://t.me/sucai939) `频道 Channel · 中文 · 壁纸与素材` — 中文心情文案、素材壁纸头像频道
+- **[Free MockUp](https://tglook.com/zh/listing/freemock_up/)** [@freemock_up](https://t.me/freemock_up) `频道 Channel · English · 壁纸与素材` — 免费设计样机素材频道
 - **[4K Wallpapers](https://tglook.com/zh/listing/pc_mobile_wallpapers/)** [@pc_mobile_wallpapers](https://t.me/pc_mobile_wallpapers) `频道 Channel · English · 壁纸与素材` — 免费HD与4K壁纸素材，兼顾电脑桌面和手机背景
+- **[World Architecture](https://tglook.com/zh/listing/architecture_world/)** [@architecture_world](https://t.me/architecture_world) `频道 Channel · English · 设计` — 世界建筑图片频道
 - **[Meming Bot](https://tglook.com/zh/listing/memingbot/)** [@memingbot](https://t.me/memingbot) `机器人 Bot · English · 壁纸与素材` — 英文表情包生成机器人，套模板做梗图。
 - **[Bright Bits](https://tglook.com/zh/listing/minispark2/)** [@minispark2](https://t.me/minispark2) `频道 Channel · English · 设计` — Bright Bits 设计与艺术频道，分享极简标志、绘画作品与创作灵感，英文。
+- **[Graphic Designer \| AI Design Prompts](https://tglook.com/zh/listing/graphics_designerr/)** [@graphics_designerr](https://t.me/graphics_designerr) `频道 Channel · English · 设计` — AI设计提示词频道，可复制生成落地页等
+- **[MOCKUPS & FONTS](https://tglook.com/zh/listing/you_are_designer/)** [@you_are_designer](https://t.me/you_are_designer) `频道 Channel · English · 字体与图标` — 设计师资源频道，分享样机与字体等素材
 - **[Private Art](https://tglook.com/zh/listing/privateart/)** [@privateart](https://t.me/privateart) `频道 Channel · English · 设计` — Private Art 艺术频道，每日精选视觉作品。
+- **[Здесь про Figma](https://tglook.com/zh/listing/Figma_dsgn/)** [@Figma_dsgn](https://t.me/Figma_dsgn) `频道 Channel · Русский · 设计` — 俄语Figma资源频道，每日免费素材与文件
+- **[Wallandia · 4K](https://tglook.com/zh/listing/Wallandiamobile/)** [@Wallandiamobile](https://t.me/Wallandiamobile) `频道 Channel · English · 壁纸与素材` — 4K手机壁纸数字艺术频道
 - **[The Art Vault](https://tglook.com/zh/listing/painting/)** [@painting](https://t.me/painting) `频道 Channel · English · 设计` — The Art Vault 艺术频道，每天分享名画和背后的故事，像一座虚拟美术馆。
 - **[SomeACG \| 每日少女壁纸 🎄](https://tglook.com/zh/listing/someacg/)** [@someacg](https://t.me/someacg) `频道 Channel · 中文 · 壁纸与素材` — 精选 Pixiv 少女插画 PC 壁纸素材频道，每天佛系更新。
+- **[all 4 designer \| a4d](https://tglook.com/zh/listing/all4designer/)** [@all4designer](https://t.me/all4designer) `频道 Channel · Русский · 设计` — 设计师资源聚合频道
+- **[Best UI/UX Ideas (Web, Mobile)](https://tglook.com/zh/listing/best_ui_ux_designs/)** [@best_ui_ux_designs](https://t.me/best_ui_ux_designs) `频道 Channel · English · 设计` — UI/UX设计灵感频道，每日精选界面案例与技巧
+- **[Graphic Design Fonts](https://tglook.com/zh/listing/gdfonts/)** [@gdfonts](https://t.me/gdfonts) `频道 Channel · English · 字体与图标` — 平面设计字体分享频道
+- **[WALLPAPER @Bestwallpapes](https://tglook.com/zh/listing/Bestwallpapes/)** [@Bestwallpapes](https://t.me/Bestwallpapes) `频道 Channel · English · 壁纸与素材` — 高清壁纸分享频道
+- **[DSGN PRO](https://tglook.com/zh/listing/dsgn_pro/)** [@dsgn_pro](https://t.me/dsgn_pro) `频道 Channel · English · 设计` — 专业设计资源频道
+- **[Jianoliu Wallpapers](https://tglook.com/zh/listing/jianoliuwallpapers/)** [@jianoliuwallpapers](https://t.me/jianoliuwallpapers) `频道 Channel · English · 壁纸与素材` — 壁纸设计师Jianoliu个人频道，分享原创壁纸
 - **[Planet Earth](https://tglook.com/zh/listing/planet_earth/)** [@planet_earth](https://t.me/planet_earth) `频道 Channel · English · 摄影` — 每日一张世界风光照片，标注地点和摄影师。
 - **[绝对萌域](https://tglook.com/zh/listing/moeisland/)** [@moeisland](https://t.me/moeisland) `频道 Channel · 中文 · 壁纸与素材` — 每日更新的二次元萌图插画频道，AI 作图会标注，可作壁纸头像素材。
+- **[LIGHTROOM PRESETS & Ai Prompts](https://tglook.com/zh/listing/lightroompresetsdng/)** [@lightroompresetsdng](https://t.me/lightroompresetsdng) `频道 Channel · English · 摄影` — Lightroom预设与AI提示词频道
 - **[The Unique Wallpaper](https://tglook.com/zh/listing/theuniquewallpaper/)** [@theuniquewallpaper](https://t.me/theuniquewallpaper) `频道 Channel · English · 壁纸与素材` — 英文壁纸素材频道，主打眼前一亮的手机背景图
+- **[Мувмент — Дизайн Ресурс \| Movement — Design Source](https://tglook.com/zh/listing/movementsource/)** [@movementsource](https://t.me/movementsource) `频道 Channel · Русский · 设计` — Movement设计资源每日更新频道
+- **[UX/UI — UPROCK AWARDS](https://tglook.com/zh/listing/uprockdesign/)** [@uprockdesign](https://t.me/uprockdesign) `频道 Channel · Русский · 设计` — UX/UI技巧工具与案例频道
+- **[Creative Motion](https://tglook.com/zh/listing/creativemotion/)** [@creativemotion](https://t.me/creativemotion) `频道 Channel · Русский · 设计` — 动态图形设计频道，看让静态图动起来的案例
+- **[ProCreate Brushes](https://tglook.com/zh/listing/brush_procreate/)** [@brush_procreate](https://t.me/brush_procreate) `频道 Channel · English · 壁纸与素材` — Procreate笔刷资源频道
+- **[САНСАРА](https://tglook.com/zh/listing/sansara_channel/)** [@sansara_channel](https://t.me/sansara_channel) `频道 Channel · Русский · 摄影` — 俄语视觉艺术频道，YouTube同名节目官方号
+- **[UI_UX inspiration](https://tglook.com/zh/listing/uiux_design/)** [@uiux_design](https://t.me/uiux_design) `频道 Channel · Русский · 设计` — UI/UX设计灵感频道
+- **[photography](https://tglook.com/zh/listing/photography/)** [@photography](https://t.me/photography) `频道 Channel · English · 摄影` — 英文独立摄影媒体与社区频道
+- **[MOCKUP WORLD \| ВСЁ ДЛЯ ДИЗАЙНА](https://tglook.com/zh/listing/mockupworld_tg/)** [@mockupworld_tg](https://t.me/mockupworld_tg) `频道 Channel · Русский · 设计` — 样机字体图标等设计素材聚合
+- **[mariinavo](https://tglook.com/zh/listing/mariinavodesign/)** [@mariinavodesign](https://t.me/mariinavodesign) `频道 Channel · Русский · 设计` — 设计素材平台频道
+- **[Design Goodies](https://tglook.com/zh/listing/DesignGoodies/)** [@DesignGoodies](https://t.me/DesignGoodies) `频道 Channel · Русский · 设计` — 设计资源频道，汇集全球设计师的优质作品
+- **[Fonts: free for all](https://tglook.com/zh/listing/FreeFontsForAll/)** [@FreeFontsForAll](https://t.me/FreeFontsForAll) `频道 Channel · Русский · 字体与图标` — 免费可商用字体频道
+- **[Людочка, дизайн&#33;](https://tglook.com/zh/listing/ludochka_design/)** [@ludochka_design](https://t.me/ludochka_design) `频道 Channel · Русский · 设计` — 俄语免费设计服务与素材频道
+- **[mimesis](https://tglook.com/zh/listing/mimesis/)** [@mimesis](https://t.me/mimesis) `频道 Channel · Русский · 设计` — 设计与视觉频道mimesis，俄英双语内容
+- **[FREE DNG PRESET LIGTROOM](https://tglook.com/zh/listing/dngtutorial/)** [@dngtutorial](https://t.me/dngtutorial) `频道 Channel · English · 摄影` — 免费DNG预设与修图教程频道
 - **[Фигма-чат](https://tglook.com/zh/listing/figmachat/)** [@figmachat](https://t.me/figmachat) `群组 Group · Русский · 设计` — 俄语 Figma 非官方聊天群，讨论编辑器疑难问题，含 AI 设计工具话题，群规严格、禁广告。
+- **[Architecure design 🙂](https://tglook.com/zh/listing/architecturecentre/)** [@architecturecentre](https://t.me/architecturecentre) `频道 Channel · English · 设计` — 建筑与景观设计灵感频道
 - **[小画家诗诗的美术课堂](https://tglook.com/zh/listing/shishihaofan/)** [@shishihaofan](https://t.me/shishihaofan) `群组 Group · 中文 · 设计` — 小画家诗诗的美术课堂群，分享绘画作品与课堂动态。
+- **[Fonts Everyday](https://tglook.com/zh/listing/fonts_everyday/)** [@fonts_everyday](https://t.me/fonts_everyday) `频道 Channel · English · 字体与图标` — 每日字体分享频道，附设计资源关联频道
+- **[\[Pixiv\]wallpaper\| 高质量插画壁纸](https://tglook.com/zh/listing/pixivshare/)** [@pixivshare](https://t.me/pixivshare) `频道 Channel · 中文 · 壁纸与素材` — Pixiv插画壁纸分享频道，精选高质量二次元图
 - **[wallpaper \| والپیپر \| prompt](https://tglook.com/zh/listing/wallpaperr_2k/)** [@wallpaperr_2k](https://t.me/wallpaperr_2k) `频道 Channel · فارسی · 壁纸与素材` — 4K与AMOLED壁纸素材，汽车与游戏主题每日更新适配双平台
 - **[Красивые шрифты 📝 \| Бот шрифтов](https://tglook.com/zh/listing/textsmakebot/)** [@textsmakebot](https://t.me/textsmakebot) `机器人 Bot · Русский · 字体与图标` — 一键美化文字生成创意字体的昵称素材机器人
 - **[Wallpapers HD \| 4K iPhone & Android](https://tglook.com/zh/listing/wallssmart/)** [@wallssmart](https://t.me/wallssmart) `频道 Channel · English · 壁纸与素材` — iPhone与Android的4K壁纸素材，AMOLED、自然、汽车、动漫都有
 - **[Poco F5 \| Photography](https://tglook.com/zh/listing/pocof5photography/)** [@pocof5photography](https://t.me/pocof5photography) `群组 Group · English · 摄影` — POCO F5 摄影群，只发本机样张英文交流。
+- **[Architecture](https://tglook.com/zh/listing/architectureanddesigns/)** [@architectureanddesigns](https://t.me/architectureanddesigns) `频道 Channel · English · 设计` — 建筑与设计平台频道，面向专业人士与学生
+- **[✧\* design-archive](https://tglook.com/zh/listing/designarchiv/)** [@designarchiv](https://t.me/designarchiv) `频道 Channel · English · 设计` — 设计档案频道，素材包纹理字体模板合集
 - **[Inspired Home & Architecture](https://tglook.com/zh/listing/inspiredhome/)** [@inspiredhome](https://t.me/inspiredhome) `频道 Channel · English · 设计` — 家居与建筑灵感频道，现代室内、楼梯光影等图片精选。
 - **[Cyunreiの插画收藏夹](https://tglook.com/zh/listing/cyunreicollection/)** [@cyunreicollection](https://t.me/cyunreicollection) `频道 Channel · 中文 · 壁纸与素材` — Pixiv 插画收藏频道，标注作品名、作者和标签，可作壁纸素材。
 - **[Dark Space](https://tglook.com/zh/listing/darkspace/)** [@darkspace](https://t.me/darkspace) `频道 Channel · English · 壁纸与素材` — Dark Space 太空图片频道，分享宇宙美图。
@@ -2029,60 +2187,100 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="lifestyle"></a>
 
-## 生活 · Lifestyle (82)
+## 生活 · Lifestyle (122)
 
 优惠购物、地区生活、家居与日常、宠物自然。 Deals and shopping, local life, home and daily life, pets and nature. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/lifestyle/)
 
 <details>
-<summary>展开 82 条 · Expand</summary>
+<summary>展开 122 条 · Expand</summary>
 
+- **[Offerzone](https://tglook.com/zh/listing/offerzone_deals/)** [@offerzone_deals](https://t.me/offerzone_deals) `频道 Channel · English · 优惠购物` — 印度在线优惠折扣频道
+- **[Собакен](https://tglook.com/zh/listing/sobaki_pesik_sobaka/)** [@sobaki_pesik_sobaka](https://t.me/sobaki_pesik_sobaka) `频道 Channel · Русский · 宠物自然` — 俄语狗狗治愈频道
+- **[Dealdost](https://tglook.com/zh/listing/dealdost_deal_dost/)** [@dealdost_deal_dost](https://t.me/dealdost_deal_dost) `频道 Channel · English · 优惠购物` — 印度优惠频道，推送亚马逊热门折扣与优惠券
+- **[Quick Savers](https://tglook.com/zh/listing/quicksavers/)** [@quicksavers](https://t.me/quicksavers) `频道 Channel · English · 优惠购物` — 印度网购优惠与羊毛频道
+- **[‼️ERRORI DI PREZZO e Super Offerte](https://tglook.com/zh/listing/scontierrati/)** [@scontierrati](https://t.me/scontierrati) `频道 Channel · Italiano · 优惠购物` — 意大利价格错误与超级优惠频道
+- **[Ofertones México](https://tglook.com/zh/listing/ofertonesmexico/)** [@ofertonesmexico](https://t.me/ofertonesmexico) `频道 Channel · Español · 优惠购物` — 墨西哥商店促销优惠频道
+- **[Котейка](https://tglook.com/zh/listing/kot_koshki_cat/)** [@kot_koshki_cat](https://t.me/kot_koshki_cat) `频道 Channel · Русский · 宠物自然` — 俄语猫咪图片分享频道
+- **[шерстяные проказники • коты](https://tglook.com/zh/listing/koshkii_kotiki/)** [@koshkii_kotiki](https://t.me/koshkii_kotiki) `频道 Channel · Русский · 宠物自然` — 俄语猫咪日常频道
+- **[Loot Deals ( Only Loot )](https://tglook.com/zh/listing/onlinebiglootdeals/)** [@onlinebiglootdeals](https://t.me/onlinebiglootdeals) `频道 Channel · English · 优惠购物` — 印度在线优惠频道，主打已核实折扣
+- **[Nation Geographic](https://tglook.com/zh/listing/nationgeographic/)** [@nationgeographic](https://t.me/nationgeographic) `频道 Channel · Русский · 宠物自然` — 俄语自然地理图片频道
 - **[GoodLobang👍](https://tglook.com/zh/listing/goodlobang/)** [@goodlobang](https://t.me/goodlobang) `频道 Channel · English · 优惠购物` — GoodLobang 新加坡好康频道，餐饮低价优惠更新极快。
+- **[RACUN BELANJA SHOPEE](https://tglook.com/zh/listing/iniracunsyopi/)** [@iniracunsyopi](https://t.me/iniracunsyopi) `频道 Channel · Other · 优惠购物` — Shopee购物折扣与优惠券频道
+- **[GrowDealz - Shopping Deals & Offers](https://tglook.com/zh/listing/growdealz/)** [@growdealz](https://t.me/growdealz) `频道 Channel · English · 优惠购物` — 购物优惠折扣频道
+- **[‼️ULTIMA OFFERTA💰- Migliori Offerte e Codici Sconto 💣](https://tglook.com/zh/listing/ultimaofferta/)** [@ultimaofferta](https://t.me/ultimaofferta) `频道 Channel · Italiano · 优惠购物` — 意大利优惠与折扣码频道，含价格错误信息
+- **[Котяра](https://tglook.com/zh/listing/kotya/)** [@kotya](https://t.me/kotya) `频道 Channel · Русский · 宠物自然` — 俄语搞笑猫咪频道
+- **[Tech24 Deals 💥](https://tglook.com/zh/listing/tech24deals/)** [@tech24deals](https://t.me/tech24deals) `频道 Channel · English · 优惠购物` — 数码优惠快讯频道，推送网购折扣与捡漏信息
+- **[The Freebie Guy](https://tglook.com/zh/listing/thefreebieguy/)** [@thefreebieguy](https://t.me/thefreebieguy) `频道 Channel · English · 优惠购物` — 英文免费好物与优惠赠送频道
 - **[SG Kiasu Foodies \[Discounts/Promos\]](https://tglook.com/zh/listing/kiasufoodies/)** [@kiasufoodies](https://t.me/kiasufoodies) `频道 Channel · English · 优惠购物` — SG Kiasu Foodies 餐饮优惠大户，买一送一信息极勤。
+- **[Московский зоопарк](https://tglook.com/zh/listing/Moscowzoo_official/)** [@Moscowzoo_official](https://t.me/Moscowzoo_official) `频道 Channel · Русский · 宠物自然` — 莫斯科动物园官方频道，发布开放时间与动态
 - **[SG Food Deals](https://tglook.com/zh/listing/sgfooddeals/)** [@sgfooddeals](https://t.me/sgfooddeals) `频道 Channel · English · 优惠购物` — 新加坡餐饮促销频道，买一送一、自助餐和限时套餐更新勤。
+- **[Aesthetic Dwelling](https://tglook.com/zh/listing/chicnova9/)** [@chicnova9](https://t.me/chicnova9) `频道 Channel · English · 家居与日常` — 英文美学住宅频道，室内设计灵感图
+- **[Design Bloom](https://tglook.com/zh/listing/designabc3/)** [@designabc3](https://t.me/designabc3) `频道 Channel · English · 家居与日常` — 室内设计灵感频道Design Bloom，分享家居美学
+- **[Magixdeals 3.0](https://tglook.com/zh/listing/magixdeals/)** [@magixdeals](https://t.me/magixdeals) `频道 Channel · English · 优惠购物` — 全品类购物优惠频道
+- **[не вешай носик котёночек](https://tglook.com/zh/listing/meow_meow_cute/)** [@meow_meow_cute](https://t.me/meow_meow_cute) `频道 Channel · Русский · 宠物自然` — 俄语可爱猫咪频道，分享猫图与萌宠内容
+- **[ReCraftory](https://tglook.com/zh/listing/craftrevamp/)** [@craftrevamp](https://t.me/craftrevamp) `频道 Channel · English · 家居与日常` — 旧物改造DIY手工频道
 - **[SG Weekend Plans](https://tglook.com/zh/listing/sgweekend/)** [@sgweekend](https://t.me/sgweekend) `频道 Channel · English · 地区生活` — 新加坡周末活动清单，展览、市集和快闪活动更新及时。
 - **[Dubai](https://tglook.com/zh/listing/dubai/)** [@dubai](https://t.me/dubai) `频道 Channel · English · 地区生活` — 迪拜城市生活频道，豪华酒店、地产与城市创新等英文报道
+- **[Бляцкие коты](https://tglook.com/zh/listing/cats_cats/)** [@cats_cats](https://t.me/cats_cats) `频道 Channel · Русский · 宠物自然` — 俄语猫咪梗图频道
+- **[CraftSchematics](https://tglook.com/zh/listing/diyblueprints/)** [@diyblueprints](https://t.me/diyblueprints) `频道 Channel · English · 家居与日常` — DIY分步图纸频道，动手做项目找蓝图
 - **[ConfirmGood 🇸🇬](https://tglook.com/zh/listing/confirmgood/)** [@confirmgood](https://t.me/confirmgood) `频道 Channel · English · 地区生活` — ConfirmGood 新加坡生活资讯与优惠，吃喝玩乐都覆盖。
 - **[Nature 🌎](https://tglook.com/zh/listing/nature/)** [@nature](https://t.me/nature) `频道 Channel · English · 宠物自然` — 自然风光图集频道，湖泊、极地、山村等世界各地自然照片与短视频
 - **[Бали Чат \| Балифорум](https://tglook.com/zh/listing/BaliChat/)** [@BaliChat](https://t.me/BaliChat) `群组 Group · Русский · 地区生活` — 俄语巴厘岛大群，巴厘岛生活、旅游、租房和办事信息集散地，在线人数很多。
+- **[Дизайн интерьера](https://tglook.com/zh/listing/idei_decora_doma/)** [@idei_decora_doma](https://t.me/idei_decora_doma) `频道 Channel · Русский · 家居与日常` — 俄语室内设计频道，公寓布置想法与技巧
 - **[Funny Cats Hub](https://tglook.com/zh/listing/LENCHOMUSICCENTER/)** [@LENCHOMUSICCENTER](https://t.me/LENCHOMUSICCENTER) `频道 Channel · English · 宠物自然` — Funny Cats Hub 猫咪搞笑视频频道，每日更新。
 - **[北京](https://tglook.com/zh/listing/beijingz/)** [@beijingz](https://t.me/beijingz) `群组 Group · 中文 · 地区生活` — 北京城市交流群，群规禁谣言、广告、黑灰产与色情内容
 - **[SG Student Promos](https://tglook.com/zh/listing/sgstudentpromos/)** [@sgstudentpromos](https://t.me/sgstudentpromos) `频道 Channel · English · 优惠购物` — 新加坡学生专属优惠，学生餐、活动和预算玩法汇总。
 - **[SG Cab Promos \| Retail Perks](https://tglook.com/zh/listing/sgcabcodes/)** [@sgcabcodes](https://t.me/sgcabcodes) `频道 Channel · English · 优惠购物` — 新加坡打车优惠码与零售促销，经测试的码会标注。
 - **[HDB](https://tglook.com/zh/listing/SingaporeHDB/)** [@SingaporeHDB](https://t.me/SingaporeHDB) `频道 Channel · English · 地区生活` — 新加坡建屋发展局官方频道，组屋政策与申请提醒。
+- **[Farmer Lucy 👩‍🌾](https://tglook.com/zh/listing/Farmer_Lucy/)** [@Farmer_Lucy](https://t.me/Farmer_Lucy) `频道 Channel · English · 家居与日常` — 家居园艺DIY技巧频道
 - **[SG Budget Babes](https://tglook.com/zh/listing/budgetbabes/)** [@budgetbabes](https://t.me/budgetbabes) `频道 Channel · English · 优惠购物` — 新加坡美妆时尚促销，护肤、礼盒和品牌活动更新多。
 - **[TheSmartLocal](https://tglook.com/zh/listing/TSLmedia/)** [@TSLmedia](https://t.me/TSLmedia) `频道 Channel · English · 地区生活` — TheSmartLocal 新加坡生活资讯，吃喝玩乐和优惠周报。
+- **[SGCODE](https://tglook.com/zh/listing/sgcode/)** [@sgcode](https://t.me/sgcode) `频道 Channel · English · 优惠购物` — 新加坡优惠码快讯频道，汇总本地促销代码
 - **[SINGPromos.com - Singapore Promotions](https://tglook.com/zh/listing/singpromos/)** [@singpromos](https://t.me/singpromos) `频道 Channel · English · 优惠购物` — SINGPromos 新加坡促销汇总站频道，餐饮零售都覆盖。
 - **[Great Deals Singapore](https://tglook.com/zh/listing/greatdealssg/)** [@greatdealssg](https://t.me/greatdealssg) `频道 Channel · English · 优惠购物` — Great Deals Singapore 购物与餐饮优惠，闪购和新店信息多。
+- **[PixelPulse](https://tglook.com/zh/listing/designbeats/)** [@designbeats](https://t.me/designbeats) `频道 Channel · English · 家居与日常` — 室内设计灵感频道
 - **[Cute and Fun Videos 🥰](https://tglook.com/zh/listing/cuteandfunvideos/)** [@cuteandfunvideos](https://t.me/cuteandfunvideos) `频道 Channel · English · 宠物自然` — 猫狗与小动物搞笑治愈视频合集，更新量大。
 - **[SG New Movies & Shows](https://tglook.com/zh/listing/sgnewmovies/)** [@sgnewmovies](https://t.me/sgnewmovies) `频道 Channel · English · 地区生活` — 新加坡新片上映与演出资讯，按本地档期整理。
 - **[Daily Life Hacks](https://tglook.com/zh/listing/RealDailyLifeHacks/)** [@RealDailyLifeHacks](https://t.me/RealDailyLifeHacks) `频道 Channel · English · 家居与日常` — 每日生活小窍门文字频道，学习、洗衣、文件整理都涉及。
+- **[USEFUL TIPS \| LIFEHACKS💡](https://tglook.com/zh/listing/Useful_Tips_Lifehacks/)** [@Useful_Tips_Lifehacks](https://t.me/Useful_Tips_Lifehacks) `频道 Channel · English · 家居与日常` — 生活技巧频道，分享让日常更轻松的小窍门
+- **[divedeals.sg \[Deals/Promos\]](https://tglook.com/zh/listing/sgdivedeals/)** [@sgdivedeals](https://t.me/sgdivedeals) `频道 Channel · English · 地区生活` — 新加坡美食购物优惠频道
 - **[Cute Cats](https://tglook.com/zh/listing/cutecats/)** [@cutecats](https://t.me/cutecats) `频道 Channel · English · 宠物自然` — 每日猫咪搞笑图片与视频，评论区还能晒自家猫。
 - **[🇸🇬💸 SG Cheapo - Singapore Promo Codes](https://tglook.com/zh/listing/sgCheapo/)** [@sgCheapo](https://t.me/sgCheapo) `频道 Channel · English · 优惠购物` — 新加坡优惠码频道，餐饮买一送一和套餐折扣天天更新。
 - **[Real Nature](https://tglook.com/zh/listing/tgrealnature/)** [@tgrealnature](https://t.me/tgrealnature) `频道 Channel · English · 宠物自然` — Real Nature 频道，分享野生动物、环境和地球生物的照片视频。
 - **[小红书一瞥（搬运）](https://tglook.com/zh/listing/xhsyp/)** [@xhsyp](https://t.me/xhsyp) `频道 Channel · 中文 · 家居与日常` — 搬运小红书热门生活帖，帖内带原文链接
+- **[🎏「 彼岸情报🔎！」🎏薅羊毛情报（网站/资源/软件/限免APP）见闻社](https://tglook.com/zh/listing/BaccanoSoul/)** [@BaccanoSoul](https://t.me/BaccanoSoul) `频道 Channel · 中文 · 优惠购物` — 中文薅羊毛情报频道，限免应用与资源推送
+- **[🌱Gardener's Secrets🌱](https://tglook.com/zh/listing/gardeningsecrets/)** [@gardeningsecrets](https://t.me/gardeningsecrets) `频道 Channel · English · 家居与日常` — 园艺与生活DIY技巧频道
+- **[GrabOn India Official - Offers & Loot Deals](https://tglook.com/zh/listing/GrabOnIndiaOfficial/)** [@GrabOnIndiaOfficial](https://t.me/GrabOnIndiaOfficial) `频道 Channel · English · 优惠购物` — GrabOn印度优惠券官方频道
+- **[🐾 ScontiPet • Offerte Cani e Gatti 🐶😺](https://tglook.com/zh/listing/scontipet/)** [@scontipet](https://t.me/scontipet) `频道 Channel · Italiano · 宠物自然` — 意大利宠物用品优惠频道
 - **[Tips&Tricks👌](https://tglook.com/zh/listing/tipsforgood/)** [@tipsforgood](https://t.me/tipsforgood) `频道 Channel · English · 家居与日常` — 短视频生活窍门频道，切菜、缝纫、收纳等小技巧天天更新。
 - **[每日无数猫](https://tglook.com/zh/listing/miaowu/)** [@miaowu](https://t.me/miaowu) `频道 Channel · 中文 · 宠物自然` — 读者投稿的猫咪图片与趣事
 - **[Dogs Rescue](https://tglook.com/zh/listing/dogs_rescue_chat/)** [@dogs_rescue_chat](https://t.me/dogs_rescue_chat) `群组 Group · English · 宠物自然` — 狗狗救助群，分享救援与领养信息。
 - **[SG Parent Things](https://tglook.com/zh/listing/sgparenthings/)** [@sgparenthings](https://t.me/sgparenthings) `频道 Channel · English · 地区生活` — 新加坡亲子活动与儿童课程资讯，免费活动也常发。
+- **[Tiger House / Дом Тигра](https://tglook.com/zh/listing/tigerhousespb/)** [@tigerhousespb](https://t.me/tigerhousespb) `频道 Channel · Русский · 宠物自然` — 大型猫科动物救助中心频道
 - **[Stacked Homes](https://tglook.com/zh/listing/stackedhomes/)** [@stackedhomes](https://t.me/stackedhomes) `频道 Channel · English · 家居与日常` — Stacked Homes 新加坡房产资讯，组屋与公寓案例分析。
 - **[Lovet Fam🤩](https://tglook.com/zh/listing/lovetsgfans/)** [@lovetsgfans](https://t.me/lovetsgfans) `群组 Group · English · 优惠购物` — 新加坡女装品牌 Lovet 粉丝大群，可转卖、求购和分享穿搭。
 - **[Cute Happy Stuffs](https://tglook.com/zh/listing/cutehappystuffs/)** [@cutehappystuffs](https://t.me/cutehappystuffs) `频道 Channel · English · 宠物自然` — 治愈系可爱图片频道，心情不好时来逛逛。
 - **[Wildlife（非官方）](https://tglook.com/zh/listing/wildlifen/)** [@wildlifen](https://t.me/wildlifen) `频道 Channel · English · 宠物自然` — 探索荒野、分享自然风景
+- **[❤️‍🔥Blazen Animals❤️‍🔥](https://tglook.com/zh/listing/blazenanimals/)** [@blazenanimals](https://t.me/blazenanimals) `频道 Channel · English · 宠物自然` — 英文动物视频频道，看可爱动物日常
+- **[How to make \| Design&Decor](https://tglook.com/zh/listing/goodtipsnow/)** [@goodtipsnow](https://t.me/goodtipsnow) `频道 Channel · English · 家居与日常` — 家居DIY技巧频道，分享装修与设计生活窍门
 - **[SgWhereTo](https://tglook.com/zh/listing/sgWhereTo/)** [@sgWhereTo](https://t.me/sgWhereTo) `频道 Channel · English · 地区生活` — SgWhereTo 新加坡去处推荐，每周活动清单整理好。
 - **[Exotic pets](https://tglook.com/zh/listing/sgexoticpet/)** [@sgexoticpet](https://t.me/sgexoticpet) `群组 Group · English · 宠物自然` — 新加坡异宠交流大群，聊爬宠、鸟类等异宠饲养知识，只谈宠物话题。
 - **[Пхукет](https://tglook.com/zh/listing/phuket/)** [@phuket](https://t.me/phuket) `群组 Group · Русский · 地区生活` — 俄语普吉岛聊天群，聊旅游、过冬、移民和搬家到普吉的生活信息。
 - **[Funny Animals](https://tglook.com/zh/listing/funnyanimals/)** [@funnyanimals](https://t.me/funnyanimals) `频道 Channel · English · 宠物自然` — 搞笑动物频道，推送猫狗等动物的有趣可爱瞬间。
 - **[BERLIN](https://tglook.com/zh/listing/berlin/)** [@berlin](https://t.me/berlin) `频道 Channel · Deutsch · 地区生活` — 德语柏林频道，推送柏林本地趣闻和城市动态。
+- **[Design simple & luxurious](https://tglook.com/zh/listing/design_simple_lux/)** [@design_simple_lux](https://t.me/design_simple_lux) `频道 Channel · English · 家居与日常` — 简约奢华家居设计频道
 - **[NParks Buzz](https://tglook.com/zh/listing/NParksBuzz/)** [@NParksBuzz](https://t.me/NParksBuzz) `频道 Channel · English · 地区生活` — 新加坡国家公园局动态，植物园活动和社区动物资讯。
 - **[Nature 🌄](https://tglook.com/zh/listing/naturus/)** [@naturus](https://t.me/naturus) `频道 Channel · English · 宠物自然` — Nature 频道，精选世界各地的自然风光照片并标注地点。
 - **[广州](https://tglook.com/zh/listing/guangzhouz/)** [@guangzhouz](https://t.me/guangzhouz) `群组 Group · 中文 · 地区生活` — 广州城市交流群，本地吃喝玩乐与生活互助
 - **[JB Weekend Plans](https://tglook.com/zh/listing/JBweekendplans/)** [@JBweekendplans](https://t.me/JBweekendplans) `频道 Channel · English · 地区生活` — 新山周末玩法清单，手作、骑马等小众活动介绍多。
+- **[SG PAssion Deals](https://tglook.com/zh/listing/SGPAssionDeals/)** [@SGPAssionDeals](https://t.me/SGPAssionDeals) `频道 Channel · English · 地区生活` — 新加坡PAssion卡优惠频道
 - **[上海](https://tglook.com/zh/listing/shanghaiz/)** [@shanghaiz](https://t.me/shanghaiz) `群组 Group · 中文 · 地区生活` — 上海城市交流群，与北京、广州、深圳等城市群同属一个索引体系
 - **[KL Weekend Plans](https://tglook.com/zh/listing/klweekend/)** [@klweekend](https://t.me/klweekend) `频道 Channel · English · 地区生活` — 吉隆坡周末去处清单，商场装饰、展览和新活动为主。
 - **[Honeycombers](https://tglook.com/zh/listing/honeycombers/)** [@honeycombers](https://t.me/honeycombers) `频道 Channel · English · 地区生活` — Honeycombers 新加坡生活指南，吃喝、活动与美容资讯。
 - **[Minimalism Life](https://tglook.com/zh/listing/minimalism/)** [@minimalism](https://t.me/minimalism) `频道 Channel · English · 家居与日常` — 极简生活频道，分享极简主义随笔和生活方式思考，关联其通讯。
 - **[Ideas for your home](https://tglook.com/zh/listing/ideasforhome/)** [@ideasforhome](https://t.me/ideasforhome) `频道 Channel · English · 家居与日常` — 家居灵感频道，分享家装与布置想法。
 - **[Wildlife 🐅](https://tglook.com/zh/listing/wildlife/)** [@wildlife](https://t.me/wildlife) `频道 Channel · English · 宠物自然` — 野生动物摄影频道，猴群等动物照片配英文习性介绍
+- **[Easy Interior Design](https://tglook.com/zh/listing/easyinteriordesign/)** [@easyinteriordesign](https://t.me/easyinteriordesign) `频道 Channel · English · 家居与日常` — 英文现代室内设计频道
 - **[Kitten and Cat Singapore](https://tglook.com/zh/listing/SgCatAdoption/)** [@SgCatAdoption](https://t.me/SgCatAdoption) `频道 Channel · English · 宠物自然` — 新加坡猫咪领养频道，发布待领养猫咪的年龄、品种和联系方式。
 - **[MY Food Promos](https://tglook.com/zh/listing/myfoodpromos/)** [@myfoodpromos](https://t.me/myfoodpromos) `频道 Channel · English · 优惠购物` — 马来西亚餐饮促销频道，自助餐和连锁品牌优惠为主。
 - **[浮生东京](https://tglook.com/zh/listing/LifeJapan/)** [@LifeJapan](https://t.me/LifeJapan) `频道 Channel · 中文 · 地区生活` — 在东京的日常、美食、潮流与城市见闻
@@ -2123,33 +2321,83 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="travel-food"></a>
 
-## 旅行与美食 · Travel & Food (45)
+## 旅行与美食 · Travel & Food (103)
 
 旅行攻略、美食探店、酒店机票优惠。 Travel guides, food spots, and hotel and flight deals. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/travel-food/)
 
 <details>
-<summary>展开 45 条 · Expand</summary>
+<summary>展开 103 条 · Expand</summary>
 
 - **[Foursquare](https://tglook.com/zh/listing/foursquare/)** [@foursquare](https://t.me/foursquare) `机器人 Bot · English · 美食探店` — Foursquare地点搜索机器人，帮你找附近的餐厅和场所并把地址发给朋友。
+- **[Кулинария \| Вкусные Рецепты🧑‍🍳](https://tglook.com/zh/listing/kulinariya_retsept/)** [@kulinariya_retsept](https://t.me/kulinariya_retsept) `频道 Channel · Русский · 美食探店` — 俄语美味食谱频道
+- **[Amazing World and Travel](https://tglook.com/zh/listing/amazingworldtravel/)** [@amazingworldtravel](https://t.me/amazingworldtravel) `频道 Channel · English · 旅行攻略` — 英文世界旅行见闻频道
+- **[АЭРОФЛОТ](https://tglook.com/zh/listing/aeroflot_official/)** [@aeroflot_official](https://t.me/aeroflot_official) `频道 Channel · Русский · 酒店机票优惠` — 俄罗斯航空官方频道
+- **[Яндекс Путешествия](https://tglook.com/zh/listing/yandex_travel/)** [@yandex_travel](https://t.me/yandex_travel) `频道 Channel · Русский · 酒店机票优惠` — Yandex旅行俄语官方频道
+- **[Ozon Travel](https://tglook.com/zh/listing/ozontravel_official/)** [@ozontravel_official](https://t.me/ozontravel_official) `频道 Channel · Русский · 酒店机票优惠` — Ozon Travel俄语官方频道，酒店票务与旅游
+- **[Рецепты Zuma](https://tglook.com/zh/listing/recipe_zuma/)** [@recipe_zuma](https://t.me/recipe_zuma) `频道 Channel · Русский · 美食探店` — 俄语食谱频道，分享家常菜、无麸质与家庭饮食
+- **[DADA points \| Кругосветка](https://tglook.com/zh/listing/travel_dada/)** [@travel_dada](https://t.me/travel_dada) `频道 Channel · Русский · 旅行攻略` — 俄语环球旅行频道，盘点地球上的震撼目的地
+- **[Авиасейлс](https://tglook.com/zh/listing/aviasales/)** [@aviasales](https://t.me/aviasales) `频道 Channel · Русский · 酒店机票优惠` — Aviasales低价机票平台频道
+- **[S7 Airlines](https://tglook.com/zh/listing/s7airlines/)** [@s7airlines](https://t.me/s7airlines) `频道 Channel · Русский · 酒店机票优惠` — S7航空俄语官方频道
+- **[Рецепты Каждый День](https://tglook.com/zh/listing/topretsept/)** [@topretsept](https://t.me/topretsept) `频道 Channel · Русский · 美食探店` — 俄语每日食谱频道，每天更新三道菜谱
+- **[99 евро экономные туры](https://tglook.com/zh/listing/eur99/)** [@eur99](https://t.me/eur99) `频道 Channel · Русский · 酒店机票优惠` — 俄语低价旅游团频道，主打特价团与省钱游
+- **[PISHIR-KUYDIR 🍟](https://tglook.com/zh/listing/pishirdi_kuydirdi/)** [@pishirdi_kuydirdi](https://t.me/pishirdi_kuydirdi) `频道 Channel · O‘zbek · 美食探店` — 乌兹别克语食谱大频道
+- **[Суточно.ру](https://tglook.com/zh/listing/sutochnoru/)** [@sutochnoru](https://t.me/sutochnoru) `频道 Channel · Русский · 酒店机票优惠` — 俄语住宿预订平台Суточно.ру的官方服务频道
+- **[Туры от Vandrouki](https://tglook.com/zh/listing/vandroukitours/)** [@vandroukitours](https://t.me/vandroukitours) `频道 Channel · Русский · 酒店机票优惠` — 俄语低价旅游团与优惠频道
+- **[Трэвел Клик: горящие туры и билеты](https://tglook.com/zh/listing/trvlclick/)** [@trvlclick](https://t.me/trvlclick) `频道 Channel · Русский · 酒店机票优惠` — 俄语特价团与机票频道
+- **[Vkusno_by_Seva](https://tglook.com/zh/listing/seva_vkusno/)** [@seva_vkusno](https://t.me/seva_vkusno) `频道 Channel · Русский · 美食探店` — 俄语食谱频道，分享作者亲测并改良的菜谱
+- **[Самокатус](https://tglook.com/zh/listing/samokatus/)** [@samokatus](https://t.me/samokatus) `频道 Channel · Русский · 酒店机票优惠` — 俄语旅行优惠与机酒搜索频道
+- **[Моя страна - Россия&#33; \| Путешествия](https://tglook.com/zh/listing/moyarossia/)** [@moyarossia](https://t.me/moyarossia) `频道 Channel · Русский · 旅行攻略` — 俄语俄罗斯旅行与文化频道
+- **[Путешествуй дешево Piratesru](https://tglook.com/zh/listing/piratesru/)** [@piratesru](https://t.me/piratesru) `频道 Channel · Русский · 酒店机票优惠` — 俄语低价旅行频道，分享廉价机票与自助游信息
+- **[Необычные путешествия](https://tglook.com/zh/listing/mikearoundtheworld/)** [@mikearoundtheworld](https://t.me/mikearoundtheworld) `频道 Channel · Русский · 旅行攻略` — 俄语非常规环球旅行频道
+- **[Travelata](https://tglook.com/zh/listing/travelata/)** [@travelata](https://t.me/travelata) `频道 Channel · Русский · 酒店机票优惠` — Travelata俄语旅游预订官方频道
+- **[Pemburu Tiket Murah ✈️](https://tglook.com/zh/listing/pemburutiketmurah/)** [@pemburutiketmurah](https://t.me/pemburutiketmurah) `频道 Channel · Other · 酒店机票优惠` — 廉价机票与旅行优惠提醒频道
+- **[Geo_wonders](https://tglook.com/zh/listing/ecowonderschannel/)** [@ecowonderschannel](https://t.me/ecowonderschannel) `频道 Channel · English · 旅行攻略` — 英文自然奇观与目的地频道
+- **[GlobeMates](https://tglook.com/zh/listing/globemates/)** [@globemates](https://t.me/globemates) `频道 Channel · English · 旅行攻略` — 英文旅行社区频道
+- **[OneTwoTrip&#33;](https://tglook.com/zh/listing/onetwotrip/)** [@onetwotrip](https://t.me/onetwotrip) `频道 Channel · Русский · 酒店机票优惠` — OneTwoTrip旅行平台俄语官方频道
+- **[МИР ПОЛОН ПУТЕШЕСТВИЙ ✈️](https://tglook.com/zh/listing/natusya_travel/)** [@natusya_travel](https://t.me/natusya_travel) `频道 Channel · Русский · 旅行攻略` — 俄语环球旅行与生活频道
+- **[РестоМАН \| Москва](https://tglook.com/zh/listing/restomano/)** [@restomano](https://t.me/restomano) `频道 Channel · Русский · 美食探店` — 莫斯科餐厅酒吧与美食频道
+- **[Tass_cooking ⚜️](https://tglook.com/zh/listing/tass_cookingbynodira/)** [@tass_cookingbynodira](https://t.me/tass_cookingbynodira) `频道 Channel · O‘zbek · 美食探店` — 乌兹别克语烹饪频道，跟博主学做菜
+- **[Sheger Gebeta](https://tglook.com/zh/listing/shegergebeta/)** [@shegergebeta](https://t.me/shegergebeta) `频道 Channel · English · 美食探店` — 亚的斯亚贝巴美食指南频道，英文探店推荐
 - **[Good To Fly ✈️](https://tglook.com/zh/listing/goodtofly/)** [@goodtofly](https://t.me/goodtofly) `频道 Channel · English · 酒店机票优惠` — 更新旅行和度假新闻与优惠
+- **[Семейные путешествия.Мир нашими глазами](https://tglook.com/zh/listing/natalia_family_travel/)** [@natalia_family_travel](https://t.me/natalia_family_travel) `频道 Channel · Русский · 旅行攻略` — 俄语亲子家庭旅行频道
+- **[RECEITAS BR ®](https://tglook.com/zh/listing/receitas_br/)** [@receitas_br](https://t.me/receitas_br) `频道 Channel · Português · 美食探店` — 葡语食谱频道，家常与精致菜谱加烹饪技巧
+- **[🫕Só Receitas🥘](https://tglook.com/zh/listing/soreceitas1/)** [@soreceitas1](https://t.me/soreceitas1) `频道 Channel · Português · 美食探店` — 葡萄牙语食谱频道，主打简单实用又便宜的菜谱
 - **[SG Travel Promos](https://tglook.com/zh/listing/sgtravelpromos/)** [@sgtravelpromos](https://t.me/sgtravelpromos) `频道 Channel · English · 酒店机票优惠` — 新加坡出发的机票、酒店和旅行活动促销汇总。
 - **[Travelgram \| Путешествия](https://tglook.com/zh/listing/travelgram/)** [@travelgram](https://t.me/travelgram) `频道 Channel · Русский · 旅行攻略` — 俄语旅行频道，分享旅行攻略、旅游新闻和便宜机票信息。
 - **[Ведущий Фуд-блогер](https://tglook.com/zh/listing/foodblogger/)** [@foodblogger](https://t.me/foodblogger) `频道 Channel · Русский · 美食探店` — 俄语美食博主频道，探店新餐厅、聊美食热点。
 - **[Eatbook](https://tglook.com/zh/listing/eatbooksg/)** [@eatbooksg](https://t.me/eatbooksg) `频道 Channel · English · 美食探店` — Eatbook 新加坡美食频道，餐厅评测推荐。
+- **[PiratinViaggio](https://tglook.com/zh/listing/piratinviaggioit/)** [@piratinviaggioit](https://t.me/piratinviaggioit) `频道 Channel · Italiano · 酒店机票优惠` — 意大利语低价旅行优惠频道
+- **[AirTrack: Flights, Price Alerts & Predictions](https://tglook.com/zh/listing/airtrack_bot/)** [@airtrack_bot](https://t.me/airtrack_bot) `机器人 Bot · English · 酒店机票优惠` — 机票搜索、价格提醒与预测英文机器人
 - **[Trip Talks SG ✔](https://tglook.com/zh/listing/triptalkssg/)** [@triptalkssg](https://t.me/triptalkssg) `群组 Group · English · 旅行攻略` — 新加坡旅行社群，分享酒店航班与旅行故事。
+- **[𝙍𝙀𝙏𝙎𝙀𝙋𝙏.𝙐𝙕](https://tglook.com/zh/listing/pishiriqlarr_salatlar_pazandalik/)** [@pishiriqlarr_salatlar_pazandalik](https://t.me/pishiriqlarr_salatlar_pazandalik) `频道 Channel · O‘zbek · 美食探店` — 乌兹别克民族菜与世界美食食谱
 - **[International Geographic（非官方）](https://tglook.com/zh/listing/internationalgeographic/)** [@internationalgeographic](https://t.me/internationalgeographic) `频道 Channel · English · 旅行攻略` — 分享世界各地美丽地方的旅行图片内容
 - **[AROUND THE WORLD](https://tglook.com/zh/listing/discovery_video1/)** [@discovery_video1](https://t.me/discovery_video1) `频道 Channel · English · 旅行攻略` — 环游世界频道，分享世界各地的美丽城市、城堡和自然景观。
 - **[SG Travel+Lifestyle Hacks](https://tglook.com/zh/listing/youtripsg/)** [@youtripsg](https://t.me/youtripsg) `频道 Channel · English · 旅行攻略` — YouTrip 旅行与生活省钱攻略，目的地指南和优惠码为主。
+- **[Travel Destinations (TimeBucks.com)](https://tglook.com/zh/listing/traveldestinationsofficial/)** [@traveldestinationsofficial](https://t.me/traveldestinationsofficial) `频道 Channel · English · 旅行攻略` — 英文旅行目的地与酒店频道
 - **[Klook SG Deals & Travel Tips](https://tglook.com/zh/listing/klooktravelsg/)** [@klooktravelsg](https://t.me/klooktravelsg) `频道 Channel · English · 酒店机票优惠` — Klook 新加坡官方频道，景点门票和旅行活动促销。
 - **[Travel & Lifestyle Deals by Changi! ✈️](https://tglook.com/zh/listing/changiairport/)** [@changiairport](https://t.me/changiairport) `频道 Channel · English · 酒店机票优惠` — 樟宜机场官方旅行与购物优惠，航司促销也常发。
+- **[Incredible India 🇮🇳](https://tglook.com/zh/listing/indian/)** [@indian](https://t.me/indian) `频道 Channel · English · 旅行攻略` — 英文印度探索频道，附多语种聊天室
 - **[Earth Curated 🌎](https://tglook.com/zh/listing/earthcurated/)** [@earthcurated](https://t.me/earthcurated) `频道 Channel · English · 旅行攻略` — 地球精选频道，汇集世界各地摄影师拍的绝美目的地照片。
+- **[HURB](https://tglook.com/zh/listing/hurbnews/)** [@hurbnews](https://t.me/hurbnews) `频道 Channel · Português · 旅行攻略` — HURB葡萄牙语旅行官方频道
+- **[Destinasi Percutian](https://tglook.com/zh/listing/destinasipercutian/)** [@destinasipercutian](https://t.me/destinasipercutian) `频道 Channel · Bahasa Melayu · 旅行攻略` — 马来语度假目的地频道，附旅行套餐网站
 - **[Airfare Promotions - sgAirfarePromos](https://tglook.com/zh/listing/sgAirfarePromos/)** [@sgAirfarePromos](https://t.me/sgAirfarePromos) `频道 Channel · English · 酒店机票优惠` — 新加坡出发机票促销，欧洲和亚洲航线价格整理清楚。
+- **[@tourism](https://tglook.com/zh/listing/tourism/)** [@tourism](https://t.me/tourism) `频道 Channel · English · 旅行攻略` — 英文真实旅行见闻频道
+- **[FoodbyJuliaRok](https://tglook.com/zh/listing/foodby_juliarok/)** [@foodby_juliarok](https://t.me/foodby_juliarok) `频道 Channel · Русский · 美食探店` — 俄语美食博主频道
+- **[✈️ Sconti Travel • Offerte su articoli da Viaggio‼️](https://tglook.com/zh/listing/scontitravel/)** [@scontitravel](https://t.me/scontitravel) `频道 Channel · Italiano · 酒店机票优惠` — 意大利语旅行用品优惠频道
+- **[Vacation Stays & Travel ✈️](https://tglook.com/zh/listing/vacation/)** [@vacation](https://t.me/vacation) `频道 Channel · English · 旅行攻略` — 英文度假旅行频道，推荐特色住宿与目的地
 - **[sgFoodies](https://tglook.com/zh/listing/sgfoodies/)** [@sgfoodies](https://t.me/sgfoodies) `频道 Channel · English · 美食探店` — 新加坡美食频道，分享值得吃的店与优惠。
 - **[SethLui.com](https://tglook.com/zh/listing/sethlui/)** [@sethlui](https://t.me/sethlui) `频道 Channel · English · 美食探店` — 新加坡美食与城市生活资讯，探店、榜单和节日去处一并更新。
+- **[Ricette GialloZafferano](https://tglook.com/zh/listing/giallozafferanochannel/)** [@giallozafferanochannel](https://t.me/giallozafferanochannel) `频道 Channel · Other · 美食探店` — 意大利GialloZafferano食谱频道
 - **[Travel the World 🌴 Nature, Places & Adventure](https://tglook.com/zh/listing/travelsfotod/)** [@travelsfotod](https://t.me/travelsfotod) `频道 Channel · English · 旅行攻略` — 世界各地旅行照片与视频频道，风景治愈、更新频繁。
+- **[Trip.com SG](https://tglook.com/zh/listing/tripcomsg/)** [@tripcomsg](https://t.me/tripcomsg) `频道 Channel · English · 酒店机票优惠` — Trip.com新加坡机酒优惠频道
 - **[All About Food & Cooking](https://tglook.com/zh/listing/culinaryD/)** [@culinaryD](https://t.me/culinaryD) `频道 Channel · English · 美食探店` — 英文菜谱频道，班尼迪克蛋、蛋糕等做法附食材用量。
 - **[DanielFoodDiary](https://tglook.com/zh/listing/danielfooddiary/)** [@danielfooddiary](https://t.me/danielfooddiary) `频道 Channel · English · 美食探店` — DanielFoodDiary 新店开业、咖啡馆和招牌菜榜单更新快。
+- **[🍒 SEM GLÚTEN E FELIZ \| RECEITAS](https://tglook.com/zh/listing/semglutenefeliz/)** [@semglutenefeliz](https://t.me/semglutenefeliz) `频道 Channel · Português · 美食探店` — 葡语无麸质家常食谱频道
+- **[Traveller](https://tglook.com/zh/listing/yourtraveller/)** [@yourtraveller](https://t.me/yourtraveller) `频道 Channel · English · 旅行攻略` — 英文旅行主题频道
+- **[Yemek Tarifleri](https://tglook.com/zh/listing/yemekleri/)** [@yemekleri](https://t.me/yemekleri) `频道 Channel · Türkçe · 美食探店` — 土耳其语视频食谱频道
+- **[Love of Food](https://tglook.com/zh/listing/onlyfood/)** [@onlyfood](https://t.me/onlyfood) `频道 Channel · English · 美食探店` — 英文美食分享频道
 - **[Miss Tam Chiak](https://tglook.com/zh/listing/misstamchiak/)** [@misstamchiak](https://t.me/misstamchiak) `频道 Channel · English · 美食探店` — Miss Tam Chiak 介绍新加坡地道美食，小贩摊位和甜点榜单多。
+- **[Dishes.Cooking.Food](https://tglook.com/zh/listing/cookingdish/)** [@cookingdish](https://t.me/cookingdish) `频道 Channel · English · 美食探店` — 英文菜谱社区频道，分享每日实用美味食谱
 - **[Cooking and Cooking](https://tglook.com/zh/listing/cookingandcooking/)** [@cookingandcooking](https://t.me/cookingandcooking) `频道 Channel · English · 美食探店` — 分享食谱，简介附其食谱网站、Instagram 和 YouTube
 - **[Singapore - Korea Travel Group](https://tglook.com/zh/listing/SGKRVTL/)** [@SGKRVTL](https://t.me/SGKRVTL) `群组 Group · English · 旅行攻略` — 新加坡与韩国旅行群，成员分享入境要求、航班和旅行经验，先读置顶。
 - **[vibes by 8world](https://tglook.com/zh/listing/vibesby8world/)** [@vibesby8world](https://t.me/vibesby8world) `频道 Channel · English · 美食探店` — 新加坡及周边饮食、娱乐与旅行生活报道
@@ -2158,16 +2406,24 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 - **[The Travel Intern](https://tglook.com/zh/listing/thetravelintern/)** [@thetravelintern](https://t.me/thetravelintern) `频道 Channel · English · 旅行攻略` — 发布旅行内容和优惠，简介附其旅行网站
 - **[TravelChat ✈️ Путешествия и туризм: отзывы, лайфхаки, визы, иностранные карты и счета](https://tglook.com/zh/listing/TravelChat/)** [@TravelChat](https://t.me/TravelChat) `群组 Group · Русский · 旅行攻略` — 俄语旅行社区群，聊行程、度假、签证、机票和自由行攻略。
 - **[Ladyironchef](https://tglook.com/zh/listing/ladyironchef/)** [@ladyironchef](https://t.me/ladyironchef) `频道 Channel · English · 美食探店` — Ladyironchef 美食与旅行内容，新店消息和城市攻略兼有。
+- **[Video recipes healthy food](https://tglook.com/zh/listing/thevideorecipes/)** [@thevideorecipes](https://t.me/thevideorecipes) `频道 Channel · English · 美食探店` — 英文健康视频食谱频道
+- **[Restaurant food](https://tglook.com/zh/listing/restaurantfood/)** [@restaurantfood](https://t.me/restaurantfood) `频道 Channel · English · 美食探店` — 英文餐厅美食频道
 - **[台灣行李箱 by 8cat](https://tglook.com/zh/listing/lifeintaiwan/)** [@lifeintaiwan](https://t.me/lifeintaiwan) `机器人 Bot · 中文 · 旅行攻略` — 专门讨论台湾小吃与观光景点，适合去台湾前找吃喝和行程灵感
 - **[SG Travel Insider](https://tglook.com/zh/listing/sgtravelinsider/)** [@sgtravelinsider](https://t.me/sgtravelinsider) `群组 Group · English · 旅行攻略` — 新加坡旅行者社区，分享探索乐趣。
+- **[Belgian Pastry](https://tglook.com/zh/listing/belgianpastry/)** [@belgianpastry](https://t.me/belgianpastry) `频道 Channel · English · 美食探店` — 比利时糕点烘焙巧克力频道
 - **[Burpple](https://tglook.com/zh/listing/burpple/)** [@burpple](https://t.me/burpple) `频道 Channel · English · 美食探店` — Burpple 餐厅指南与 Beyond 会员买一送一优惠资讯。
 - **[泰国旅游探店攻略](https://tglook.com/zh/listing/thailand778tt/)** [@thailand778tt](https://t.me/thailand778tt) `频道 Channel · 中文 · 旅行攻略` — 泰国旅游探店攻略中文频道，夜市、市场和景点实操建议。
 - **[四季中餐厅-胡志明九郡](https://tglook.com/zh/listing/meishiqun/)** [@meishiqun](https://t.me/meishiqun) `群组 Group · 中文 · 美食探店` — 胡志明市四季中餐厅的群，营业信息和订餐交流，人在越南想吃中餐可问。
 - **[SG Food Recco Community](https://tglook.com/zh/listing/sgfoodrecco/)** [@sgfoodrecco](https://t.me/sgfoodrecco) `群组 Group · English · 美食探店` — 新加坡美食推荐社区，本地人分享好吃的。
+- **[Nefis Yemek Tarifleri](https://tglook.com/zh/listing/nefisyemektarifleriniz/)** [@nefisyemektarifleriniz](https://t.me/nefisyemektarifleriniz) `频道 Channel · Türkçe · 美食探店` — 土耳其语美味实用食谱频道，每日新菜谱
+- **[汇流东南亚美食生活🥗](https://tglook.com/zh/listing/meishijidi01/)** [@meishijidi01](https://t.me/meishijidi01) `频道 Channel · 中文 · 美食探店` — 东南亚美食与生活方式频道
+- **[Popular recipes](https://tglook.com/zh/listing/recipes_eng/)** [@recipes_eng](https://t.me/recipes_eng) `频道 Channel · English · 美食探店` — 英文热门食谱频道，分享简单美味的各式菜谱
+- **[Recipe of the Day](https://tglook.com/zh/listing/daily_recipe/)** [@daily_recipe](https://t.me/daily_recipe) `频道 Channel · English · 美食探店` — 英文每日食谱频道
 - **[#推特食堂](https://tglook.com/zh/listing/aiqing/)** [@aiqing](https://t.me/aiqing) `频道 Channel · 中文 · 美食探店` — 搬运推特中文菜谱，家常菜步骤细（转载）
 - **[知日讀者群](https://tglook.com/zh/listing/zhijapan/)** [@zhijapan](https://t.me/zhijapan) `群组 Group · 中文 · 旅行攻略` — 知日读者群，聊日本文化、旅行与生活见闻。
 - **[SG - Germany/Austria Travels](https://tglook.com/zh/listing/sggermanyvtl/)** [@sggermanyvtl](https://t.me/sggermanyvtl) `群组 Group · English · 旅行攻略` — 新加坡与德国奥地利旅行群，分享入境要求和旅行信息。
 - **[SG - Italy Travels](https://tglook.com/zh/listing/sgitalyvtl/)** [@sgitalyvtl](https://t.me/sgitalyvtl) `群组 Group · English · 旅行攻略` — 新加坡与意大利旅行群，分享入境要求和意大利旅行经验。
+- **[懶人廚房 Lazy Cook's Recipe](https://tglook.com/zh/listing/lazycooksrecipes/)** [@lazycooksrecipes](https://t.me/lazycooksrecipes) `频道 Channel · 中文 · 美食探店` — 懒人厨房中文食谱频道，每日新煮意
 - **[迪拜美食交流群](https://tglook.com/zh/listing/meal123456/)** [@meal123456](https://t.me/meal123456) `机器人 Bot · 中文 · 美食探店` — 规模较小的迪拜美食与生活交流群，适合在迪拜或计划去迪拜的中文用户找餐馆和生活信息
 - **[Backpacker International](https://tglook.com/zh/listing/backpacker/)** [@backpacker](https://t.me/backpacker) `群组 Group · English · 旅行攻略` — 国际背包客社区群，只用英文或印尼语，聊路线和住宿。
 - **[瑞秋今天朴素一餐什么](https://tglook.com/zh/listing/RachelMeal/)** [@RachelMeal](https://t.me/RachelMeal) `频道 Channel · 中文 · 美食探店` — 记录每一餐的美食频道，咖啡、寿司、特调酒都有。
@@ -2180,19 +2436,22 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="interest-communities"></a>
 
-## 兴趣社群 · Interest Groups (73)
+## 兴趣社群 · Interest Groups (112)
 
 闲聊交友、兴趣爱好、地区华人、博客与个人频道。 Casual chat, hobbies, regional Chinese communities, blogs and personal channels. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/interest-communities/)
 
 <details>
-<summary>展开 73 条 · Expand</summary>
+<summary>展开 112 条 · Expand</summary>
 
 - **[每日沙雕墙](https://tglook.com/zh/listing/woshadiao/)** [@woshadiao](https://t.me/woshadiao) `频道 Channel · 中文 · 兴趣爱好` — 读者投稿的搞笑梗图与沙雕日常，更新很勤，适合碎片时间放松
 - **[Programmer Jokes](https://tglook.com/zh/listing/programmerjokes/)** [@programmerjokes](https://t.me/programmerjokes) `频道 Channel · English · 兴趣爱好` — 每天发程序员笑话和梗图的英文频道，内容以开发日常的自嘲为主，适合摸鱼时翻两条。
 - **[Memes](https://tglook.com/zh/listing/bestmemes/)** [@bestmemes](https://t.me/bestmemes) `频道 Channel · English · 兴趣爱好` — Memes 梗图频道，每日新鲜搞笑图。
 - **[Funny Videos: Viral Hot Memes](https://tglook.com/zh/listing/funnyvideos/)** [@funnyvideos](https://t.me/funnyvideos) `频道 Channel · English · 兴趣爱好` — 英文搞笑短视频频道，病毒式梗视频更新勤。
+- **[树洞🌳群友问❓有点意思🗳](https://tglook.com/zh/listing/ShortcutsCN/)** [@ShortcutsCN](https://t.me/ShortcutsCN) `频道 Channel · 中文 · 闲聊交友` — 树洞匿名提问投稿频道
 - **[树洞🌳群友问❓有点意思🗳](https://tglook.com/zh/listing/qunyouwen/)** [@qunyouwen](https://t.me/qunyouwen) `频道 Channel · 中文 · 闲聊交友` — 树洞「群友问」投稿频道，网友匿名提问求助，耳机、头皮屑、入职焦虑什么都有
+- **[UNIVERSAL FRIENDSHIP FORUM](https://tglook.com/zh/listing/universalfriendshipforum/)** [@universalfriendshipforum](https://t.me/universalfriendshipforum) `群组 Group · English · 闲聊交友` — 国际交友论坛英文大群，欢迎新人加入
 - **[Sarcasm](https://tglook.com/zh/listing/sarcasm9/)** [@sarcasm9](https://t.me/sarcasm9) `频道 Channel · English · 兴趣爱好` — Sarcasm 频道，分享讽刺幽默图片。
+- **[Photography Tamizha](https://tglook.com/zh/listing/photography_tamizha/)** [@photography_tamizha](https://t.me/photography_tamizha) `频道 Channel · English · 兴趣爱好` — 手机摄影编辑频道，关联泰米尔语教学视频号
 - **[3D Printing Miniatures & Terrain](https://tglook.com/zh/listing/printing3dminiaturesterrain/)** [@printing3dminiaturesterrain](https://t.me/printing3dminiaturesterrain) `群组 Group · English · 兴趣爱好` — 3D 打印微缩模型与地形群，四万成员。
 - **[如何与沙雕相处](https://tglook.com/zh/listing/ruheyushadiaoxiangchu/)** [@ruheyushadiaoxiangchu](https://t.me/ruheyushadiaoxiangchu) `频道 Channel · 中文 · 兴趣爱好` — 读者投稿的沙雕日常频道「如何与沙雕相处」，梗图与趣事
 - **[每天趣事](https://tglook.com/zh/listing/meitian/)** [@meitian](https://t.me/meitian) `频道 Channel · 中文 · 兴趣爱好` — 「每天趣事」搞笑频道，沙雕冷笑话与稀奇事，更新勤
@@ -2201,53 +2460,89 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 - **[GIF 群聚地](https://tglook.com/zh/listing/GIFgroupTW/)** [@GIFgroupTW](https://t.me/GIFgroupTW) `群组 Group · 中文 · 兴趣爱好` — GIF 动图分享群，禁血腥、R-18 和简体内容，动图属性由管理群判定。
 - **[上班划水之无聊图](https://tglook.com/zh/listing/goworkbitch/)** [@goworkbitch](https://t.me/goworkbitch) `频道 Channel · 中文 · 兴趣爱好` — 上班划水专用无聊图频道，梗图短平快。
 - **[精选中文播客🎧](https://tglook.com/zh/listing/chinapodcast/)** [@chinapodcast](https://t.me/chinapodcast) `频道 Channel · 中文 · 兴趣爱好` — 实时推送热门中文播客节目的精选频道。
+- **[扫地僧º笔记](https://tglook.com/zh/listing/lover_links/)** [@lover_links](https://t.me/lover_links) `频道 Channel · 中文 · 博客与个人频道` — 扫地僧简洁观点笔记频道
+- **[悟空的日常TG频道](https://tglook.com/zh/listing/daily5kong/)** [@daily5kong](https://t.me/daily5kong) `频道 Channel · 中文 · 博客与个人频道` — 悟空日常博客频道
 - **[不求甚解](https://tglook.com/zh/listing/fakeye/)** [@fakeye](https://t.me/fakeye) `频道 Channel · 中文 · 博客与个人频道` — 不求甚解频道，分享日常所见所思。
 - **[🤠 Funcology \| Memes jokes Funny videos](https://tglook.com/zh/listing/funcology/)** [@funcology](https://t.me/funcology) `频道 Channel · English · 兴趣爱好` — Funcology 英文梗图与搞笑视频频道，更新较勤。
 - **[YearProgress](https://tglook.com/zh/listing/yearprogress/)** [@yearprogress](https://t.me/yearprogress) `频道 Channel · English · 兴趣爱好` — 年份进度条频道，每天显示今年已过百分比。
 - **[zrj766的频道](https://tglook.com/zh/listing/zrj96/)** [@zrj96](https://t.me/zrj96) `频道 Channel · 中文 · 博客与个人频道` — 个人兴趣频道，分享手机数码、服务器体验与热点资讯。
+- **[Foolish TraceWind](https://tglook.com/zh/listing/FoolishTraceWind/)** [@FoolishTraceWind](https://t.me/FoolishTraceWind) `频道 Channel · 中文 · 博客与个人频道` — 个人沙雕图趣味频道
+- **[hayami's blog｜日常人间观察](https://tglook.com/zh/listing/hayami_kiraa/)** [@hayami_kiraa](https://t.me/hayami_kiraa) `频道 Channel · 中文 · 博客与个人频道` — 日常人间观察个人博客频道
+- **[Merlion🇸🇬Singapore SG Scene](https://tglook.com/zh/listing/merlionsg/)** [@merlionsg](https://t.me/merlionsg) `群组 Group · English · 地区华人` — 新加坡本地生活英文社区大群
 - **[Find Blog👁发现博客](https://tglook.com/zh/listing/findblog/)** [@findblog](https://t.me/findblog) `频道 Channel · 中文 · 博客与个人频道` — 发现优秀中文独立博客与创作者，筛选推荐博客文章，覆盖生活、代码、设计、写作
 - **[404 KIDS SEE GHOSTS（生产力之王版）](https://tglook.com/zh/listing/isaiahsystem/)** [@isaiahsystem](https://t.me/isaiahsystem) `频道 Channel · 中文 · 博客与个人频道` — 科技、社科哲、泛文化与艺术的个人思考频道。
 - **[caoz的梦呓](https://tglook.com/zh/listing/caozsay/)** [@caozsay](https://t.me/caozsay) `频道 Channel · 中文 · 博客与个人频道` — caoz 的个人频道，互联网与社会观察随笔，短帖为主
 - **[〄FW](https://tglook.com/zh/listing/JISFW/)** [@JISFW](https://t.me/JISFW) `频道 Channel · 中文 · 兴趣爱好` — For Work 系列梗频道，中文梗图与推特热帖精选。
+- **[拾趣](https://tglook.com/zh/listing/peekfun/)** [@peekfun](https://t.me/peekfun) `频道 Channel · 中文 · 闲聊交友` — 拾趣频道，分享有趣见闻与有用小东西
+- **[不存在的世界](https://tglook.com/zh/listing/illusory_world/)** [@illusory_world](https://t.me/illusory_world) `频道 Channel · 中文 · 博客与个人频道` — 不存在的世界个人频道
 - **[Virtual Dj 2026 & Djay Pro Ai & Rekordbox](https://tglook.com/zh/listing/virtualdj2025/)** [@virtualdj2025](https://t.me/virtualdj2025) `群组 Group · English · 兴趣爱好` — DJ 软件交流群，聊 Virtual DJ 与 Rekordbox。
 - **[LetITFly News](https://tglook.com/zh/listing/letitflyw/)** [@letitflyw](https://t.me/letitflyw) `频道 Channel · 中文 · 博客与个人频道` — 个人科技频道，聊 Android、Windows、Web 与消费电子话题。
 - **[rvalue的生草日常](https://tglook.com/zh/listing/rvalue_daily/)** [@rvalue_daily](https://t.me/rvalue_daily) `频道 Channel · 中文 · 兴趣爱好` — rvalue 的生草日常，迷惑图片与沙雕日常中文频道。
 - **[𝐌𝐮𝐬𝐢𝐜 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐇𝐞𝐥𝐩 𝐆𝐫𝐨𝐮𝐩](https://tglook.com/zh/listing/flstudiomusicproductionhelp/)** [@flstudiomusicproductionhelp](https://t.me/flstudiomusicproductionhelp) `群组 Group · English · 兴趣爱好` — 音乐制作互助群，FL Studio 问题答疑。
+- **[维生素E\|经济学哲学知识分享播客](https://tglook.com/zh/listing/vitamineEpodcast/)** [@vitamineEpodcast](https://t.me/vitamineEpodcast) `频道 Channel · 中文 · 兴趣爱好` — 免费知识播客维生素E，分享经济学与哲学
+- **[笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻](https://tglook.com/zh/listing/LinsBookA/)** [@LinsBookA](https://t.me/LinsBookA) `频道 Channel · 中文 · 博客与个人频道` — Lin的文字世界个人频道
 - **[今天abc看了啥🤔](https://tglook.com/zh/listing/abcthoughts/)** [@abcthoughts](https://t.me/abcthoughts) `频道 Channel · 中文 · 博客与个人频道` — 个人综合资讯频道，科技、社会、AI 动态混着发。
 - **[时间的切片](https://tglook.com/zh/listing/mactalk/)** [@mactalk](https://t.me/mactalk) `频道 Channel · 中文 · 博客与个人频道` — 记录墨问等产品开发过程与发布消息的个人频道。
+- **[每日摄影观察](https://tglook.com/zh/listing/cnphotog_collect/)** [@cnphotog_collect](https://t.me/cnphotog_collect) `频道 Channel · 中文 · 兴趣爱好` — 每日摄影观察频道
 - **[不周的生活观察](https://tglook.com/zh/listing/buzhouxiansheng/)** [@buzhouxiansheng](https://t.me/buzhouxiansheng) `频道 Channel · 中文 · 博客与个人频道` — 中文个人随笔频道，记录生活观察与思考。
+- **[秋水逸冰](https://tglook.com/zh/listing/qiushuiyibing/)** [@qiushuiyibing](https://t.me/qiushuiyibing) `频道 Channel · 中文 · 博客与个人频道` — 秋水逸冰个人作品频道
 - **[搞笑视频](https://tglook.com/zh/listing/MoiFunVideo/)** [@MoiFunVideo](https://t.me/MoiFunVideo) `频道 Channel · 中文 · 兴趣爱好` — 个人收藏的搞笑短视频频道，中文配文点评。
 - **[《一天世界》博客](https://tglook.com/zh/listing/yitianshijie/)** [@yitianshijie](https://t.me/yitianshijie) `频道 Channel · 中文 · 博客与个人频道` — 博客新文推送，聊语言、阅读与文化观察
 - **[为也行](https://tglook.com/zh/listing/weiyexing/)** [@weiyexing](https://t.me/weiyexing) `频道 Channel · 中文 · 博客与个人频道` — 人文与科技频道，书籍、电影、数码产品约四成，热点存档与摸鱼图穿插
 - **[臺灣群＊](https://tglook.com/zh/listing/formosataiwan/)** [@formosataiwan](https://t.me/formosataiwan) `群组 Group · 中文 · 地区华人` — 台湾自由聊天室，美食、旅游、生活到 3C 都聊，广告链接会被机器人拦截
+- **[Photography Club 📷](https://tglook.com/zh/listing/dslrONstreet/)** [@dslrONstreet](https://t.me/dslrONstreet) `频道 Channel · English · 兴趣爱好` — 英文摄影俱乐部频道，每日技巧与修图教程
 - **[树洞](https://tglook.com/zh/listing/atreehole/)** [@atreehole](https://t.me/atreehole) `频道 Channel · 中文 · 闲聊交友` — 匿名树洞频道，通过机器人投稿分享秘密与心事，管理员删政治与脏话帖
 - **[电书摊](https://tglook.com/zh/listing/telebookstall/)** [@telebookstall](https://t.me/telebookstall) `频道 Channel · 中文 · 博客与个人频道` — 个人写作频道「电书摊」，生活随笔与写作心得，如烧柴火灶、做频道的纠结
+- **[易学 论道 \| 科学 变化 \| 思哲 认知](https://tglook.com/zh/listing/Yiology/)** [@Yiology](https://t.me/Yiology) `群组 Group · 中文 · 闲聊交友` — 易学论道与思哲认知讨论群
 - **[Soha 的日常](https://tglook.com/zh/listing/sohadays/)** [@sohadays](https://t.me/sohadays) `频道 Channel · 中文 · 博客与个人频道` — 技术人的日常频道，路由器、洗衣机和云服务吐槽。
 - **[沙雕微博收集](https://tglook.com/zh/listing/funnyweibo/)** [@funnyweibo](https://t.me/funnyweibo) `频道 Channel · 中文 · 兴趣爱好` — 沙雕微博收集，中文网络笑话与梗图搬运精选。
+- **[&'a ::rynco::UntitledChannel](https://tglook.com/zh/listing/rynif/)** [@rynif](https://t.me/rynif) `频道 Channel · 中文 · 博客与个人频道` — rynco个人日常兴趣频道
 - **[啰哩啰嗦分享频道](https://tglook.com/zh/listing/notonlyshare/)** [@notonlyshare](https://t.me/notonlyshare) `频道 Channel · 中文 · 博客与个人频道` — 克制理性的分享频道，互联网科技与人文，也谈美食和电影，荐物带出处
+- **[搜中文·TG频道资源检索](https://tglook.com/zh/listing/tushujiao/)** [@tushujiao](https://t.me/tushujiao) `群组 Group · 中文 · 兴趣爱好` — 中文TG频道资源检索群组，兼书籍讨论
+- **[一起偷偷观察 DIYgod](https://tglook.com/zh/listing/awesomeDIYgod/)** [@awesomeDIYgod](https://t.me/awesomeDIYgod) `频道 Channel · 中文 · 博客与个人频道` — DIYgod个人动态聚合频道，RSS驱动更新
+- **[疯狂星期四文案收集姬](https://tglook.com/zh/listing/crazythu/)** [@crazythu](https://t.me/crazythu) `频道 Channel · 中文 · 闲聊交友` — 疯狂星期四文案收集频道，专收搞笑段子文案
 - **[Casual 𝖭̶𝗂̶𝗁̶𝗂̶𝗅̶𝗂̶𝗌̶𝗆̶](https://tglook.com/zh/listing/casualnihilism/)** [@casualnihilism](https://t.me/casualnihilism) `频道 Channel · English · 兴趣爱好` — Casual Nihilism 频道，自嘲式幽默吐槽。
 - **[Chinese全球华人 官方交流群](https://tglook.com/zh/listing/chinese/)** [@chinese](https://t.me/chinese) `群组 Group · 中文 · 地区华人` — 全球华人官方交流群，聊东南亚热点、国际新闻和海外生活，每日更新。
 - **[Milkice's 生而喵喵](https://tglook.com/zh/listing/milkice_portal/)** [@milkice_portal](https://t.me/milkice_portal) `频道 Channel · 中文 · 博客与个人频道` — Milkice 个人频道，音游科技与日常分享。
+- **[Laoself 🫈](https://tglook.com/zh/listing/laoself/)** [@laoself](https://t.me/laoself) `频道 Channel · 中文 · 博客与个人频道` — Laoself个人想法动态频道
 - **[Friendzone's Something New✨](https://tglook.com/zh/listing/friendzonesg/)** [@friendzonesg](https://t.me/friendzonesg) `频道 Channel · English · 闲聊交友` — Friendzone 新加坡青年社交活动，交友活动与暖心内容。
+- **[今日份的豆酱](https://tglook.com/zh/listing/today_bean/)** [@today_bean](https://t.me/today_bean) `频道 Channel · 中文 · 闲聊交友` — 今日份豆酱个人趣味频道
+- **[Geeks Chat](https://tglook.com/zh/listing/geekschat/)** [@geekschat](https://t.me/geekschat) `群组 Group · English · 闲聊交友` — 英文极客闲聊群
+- **[南国微雪 \| 一切，都很美丽。](https://tglook.com/zh/listing/TinySnow4Yi/)** [@TinySnow4Yi](https://t.me/TinySnow4Yi) `频道 Channel · 中文 · 博客与个人频道` — 南国微雪中文个人随笔频道，随心情更新
 - **[lichess.org](https://tglook.com/zh/listing/lichessdotorg/)** [@lichessdotorg](https://t.me/lichessdotorg) `频道 Channel · English · 兴趣爱好` — 免费开源国际象棋平台 Lichess 的官方频道。
 - **[無逸齋隨筆](https://tglook.com/zh/listing/todayread/)** [@todayread](https://t.me/todayread) `频道 Channel · 中文 · 博客与个人频道` — 个人读书生活随笔，漫画小说日常观察
+- **[灯塔国 \| 美国攻略](https://tglook.com/zh/listing/dengtaguo/)** [@dengtaguo](https://t.me/dengtaguo) `频道 Channel · 中文 · 地区华人` — 美国华人生活攻略频道
 - **[Screenprinting /// Шелкография](https://tglook.com/zh/listing/screenprinting/)** [@screenprinting](https://t.me/screenprinting) `群组 Group · Русский · 兴趣爱好` — 俄语丝网印刷开放群，分享印花工艺、设备和作品。
+- **[🐱MiaoTony's Box \| 困困困 zzz](https://tglook.com/zh/listing/MiaoTonyChannel/)** [@MiaoTonyChannel](https://t.me/MiaoTonyChannel) `频道 Channel · 中文 · 博客与个人频道` — MiaoTony个人博客频道
 - **[中文独立博客](https://tglook.com/zh/listing/indieblogs/)** [@indieblogs](https://t.me/indieblogs) `群组 Group · 中文 · 博客与个人频道` — 中文独立博客交流群，博客作者与读者聚集地
+- **[一休兒之學習動態](https://tglook.com/zh/listing/yixiuer/)** [@yixiuer](https://t.me/yixiuer) `频道 Channel · 中文 · 博客与个人频道` — 一休儿中文学习动态频道，倡导读经典
+- **[糗事百科](https://tglook.com/zh/listing/qiushibaike/)** [@qiushibaike](https://t.me/qiushibaike) `频道 Channel · 中文 · 闲聊交友` — 糗事百科中文笑话社区频道
 - **[In The Flux](https://tglook.com/zh/listing/intheflux/)** [@intheflux](https://t.me/intheflux) `频道 Channel · 中文 · 博客与个人频道` — 关于文化、艺术与技术的信息流，兼有文化观察与时评。
 - **[电影爱好者交流](https://tglook.com/zh/listing/Moviemarket_group/)** [@Moviemarket_group](https://t.me/Moviemarket_group) `群组 Group · 中文 · 兴趣爱好` — 电影爱好者交流群，关联电影爱好者频道，聊电影和影评。
+- **[浅影随想](https://tglook.com/zh/listing/lightFantasy/)** [@lightFantasy](https://t.me/lightFantasy) `频道 Channel · 中文 · 博客与个人频道` — 浅影随想研究生日常频道
 - **[StrangerChess](https://tglook.com/zh/listing/strangerchess/)** [@strangerchess](https://t.me/strangerchess) `群组 Group · English · 兴趣爱好` — 柏林 StrangerChess 社群，每晚线下对弈。
+- **[蜘蛛巢穴](https://tglook.com/zh/listing/ChineseNest/)** [@ChineseNest](https://t.me/ChineseNest) `频道 Channel · 中文 · 博客与个人频道` — 蜘蛛巢穴个人学习思考频道
+- **[新加坡聚集地🇸🇬聊天群](https://tglook.com/zh/listing/singaporeuupchat/)** [@singaporeuupchat](https://t.me/singaporeuupchat) `群组 Group · 中文 · 地区华人` — 新加坡华人聚集聊天群
 - **[Philosophy and Literature 🧖‍♂️](https://tglook.com/zh/listing/corgitoreaders/)** [@corgitoreaders](https://t.me/corgitoreaders) `群组 Group · English · 兴趣爱好` — 哲学与文学讨论群，思辨氛围浓。
 - **[全球音樂鑒賞🎶](https://tglook.com/zh/listing/qqyyjs/)** [@qqyyjs](https://t.me/qqyyjs) `群组 Group · 中文 · 兴趣爱好` — 音乐鉴赏交流群，成员互相分享和点评喜欢的歌曲与演奏。
+- **[一方天地](https://tglook.com/zh/listing/world2us/)** [@world2us](https://t.me/world2us) `频道 Channel · 中文 · 博客与个人频道` — 一方天地个人分享频道
 - **[Sewing workshop chat 💬](https://tglook.com/zh/listing/sewingworkshop_chat/)** [@sewingworkshop_chat](https://t.me/sewingworkshop_chat) `群组 Group · English · 兴趣爱好` — 缝纫工坊聊天群，交流裁剪与缝制技巧。
 - **[Spotify Addict Group](https://tglook.com/zh/listing/spotifyaddict/)** [@spotifyaddict](https://t.me/spotifyaddict) `群组 Group · 中文 · 兴趣爱好` — Spotify 爱好者群，分享歌单和 Spotify 资讯，关联资讯频道。
 - **[太冷了东京 Chat](https://tglook.com/zh/listing/JapanChats/)** [@JapanChats](https://t.me/JapanChats) `群组 Group · 中文 · 地区华人` — 以东京生活话题为主的中文聊天群，强调理性讨论、平等尊重，禁止低质量争论。
+- **[Never\|mind](https://tglook.com/zh/listing/ButNothingHappened/)** [@ButNothingHappened](https://t.me/ButNothingHappened) `频道 Channel · 中文 · 博客与个人频道` — Never个人博客动态频道，联动Mastodon
 - **[agou 的胡言乱语](https://tglook.com/zh/listing/bakadog/)** [@bakadog](https://t.me/bakadog) `频道 Channel · 中文 · 博客与个人频道` — 个人数码体验频道，记录苹果系统测试、产品设计观察和开发者随笔。
 - **[IT人的生活日常 清新版](https://tglook.com/zh/listing/it_normal_life_new/)** [@it_normal_life_new](https://t.me/it_normal_life_new) `群组 Group · 中文 · 闲聊交友` — 台湾 IT 从业者生活闲聊群，群规禁招聘、广告、成人内容与引战
+- **[台南熊蓋讚](https://tglook.com/zh/listing/tainanfood/)** [@tainanfood](https://t.me/tainanfood) `频道 Channel · 中文 · 地区华人` — 台南美食景点在地频道
+- **[坐和放宽的碎碎念](https://tglook.com/zh/listing/SitandRelaxW/)** [@SitandRelaxW](https://t.me/SitandRelaxW) `频道 Channel · 中文 · 博客与个人频道` — 坐和放宽生活随笔频道
+- **[屏浅隐狱（何究）](https://tglook.com/zh/listing/peopleofscreen/)** [@peopleofscreen](https://t.me/peopleofscreen) `频道 Channel · 中文 · 博客与个人频道` — 屏浅隐狱中文哲学随笔频道，谈媒介与语言
 - **[弘扬中国传统文化](https://tglook.com/zh/listing/zgcswh/)** [@zgcswh](https://t.me/zgcswh) `频道 Channel · 中文 · 兴趣爱好` — 弘扬中国传统文化频道，诗词书法历史非遗。
+- **[广西聊天交友群【频道】](https://tglook.com/zh/listing/NanNingTG/)** [@NanNingTG](https://t.me/NanNingTG) `频道 Channel · 中文 · 地区华人` — 广西聊天交友群入口频道
 - **[KAIX.IN](https://tglook.com/zh/listing/kaix_in/)** [@kaix_in](https://t.me/kaix_in) `频道 Channel · 中文 · 博客与个人频道` — 思考碎片与博客更新频道，聊森林、旋转圆环与 AI。
 - **[豆瓣小组](https://tglook.com/zh/listing/doubanners/)** [@doubanners](https://t.me/doubanners) `群组 Group · 中文 · 兴趣爱好` — 非官方豆瓣式讨论群，聊电影文学哲学与音乐。
+- **[武术推手 交(闲)流(聊)群(水)](https://tglook.com/zh/listing/martialArtX/)** [@martialArtX](https://t.me/martialArtX) `群组 Group · 中文 · 兴趣爱好` — 武术推手交流群，练功闲聊与功法讨论
 - **[YouTube油管订阅群组](https://tglook.com/zh/listing/youtube_zh/)** [@youtube_zh](https://t.me/youtube_zh) `群组 Group · 中文 · 兴趣爱好` — YouTube 油管订阅群组，分享值得订阅的中文频道和视频。
 - **[一任阶前点滴到天明](https://tglook.com/zh/listing/hearrain/)** [@hearrain](https://t.me/hearrain) `频道 Channel · 中文 · 博客与个人频道` — 个人读书、学语言与生活随笔
+- **[娃成长升学职业展望养老群](https://tglook.com/zh/listing/kidsschoolcareer/)** [@kidsschoolcareer](https://t.me/kidsschoolcareer) `群组 Group · 中文 · 地区华人` — 美国华人养娃升学家长群
 - **[沙雕体验馆](https://tglook.com/zh/listing/moyush_pics/)** [@moyush_pics](https://t.me/moyush_pics) `频道 Channel · 中文 · 兴趣爱好` — 沙雕体验馆，中文梗图与推特搞笑帖精选，量大。
 - **[书法练字交流群](https://tglook.com/zh/listing/lianshufa/)** [@lianshufa](https://t.me/lianshufa) `群组 Group · 中文 · 兴趣爱好` — 每日打卡、书写经验与字帖交流
 - **[GOT7 Brasil Chat](https://tglook.com/zh/listing/GOT7Chat/)** [@GOT7Chat](https://t.me/GOT7Chat) `群组 Group · Português · 兴趣爱好` — 巴西 GOT7 粉丝聊天群，葡萄牙语交流应援和回归消息。
@@ -2265,19 +2560,57 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="sports-health"></a>
 
-## 体育与健康 · Sports & Health (29)
+## 体育与健康 · Sports & Health (67)
 
 体育赛事、健身运动与健康养生。 Sports events, fitness and exercise, and health and wellness. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/sports-health/)
 
 <details>
-<summary>展开 29 条 · Expand</summary>
+<summary>展开 67 条 · Expand</summary>
 
+- **[Leagues of the World](https://tglook.com/zh/listing/league/)** [@league](https://t.me/league) `频道 Channel · English · 体育赛事` — 英超西甲NBA等综合联赛频道
+- **[UFC Eurasia](https://tglook.com/zh/listing/ufceurasia/)** [@ufceurasia](https://t.me/ufceurasia) `频道 Channel · Русский · 体育赛事` — UFC欧亚地区频道，发布赛事相关动态
+- **[Official Fabrizio Romano](https://tglook.com/zh/listing/FabrizioRomanoTG/)** [@FabrizioRomanoTG](https://t.me/FabrizioRomanoTG) `频道 Channel · English · 体育赛事` — Fabrizio Romano官方转会频道
+- **[CPRC Kementerian Kesihatan Malaysia](https://tglook.com/zh/listing/cprckkm/)** [@cprckkm](https://t.me/cprckkm) `频道 Channel · Bahasa Melayu · 健康养生` — 马来西亚卫生部危机应对中心频道
+- **[DREAM SPORT ™](https://tglook.com/zh/listing/dream_sport/)** [@dream_sport](https://t.me/dream_sport) `频道 Channel · Other · 体育赛事` — 阿姆哈拉语足球体育资讯频道
+- **[DDX Fitness](https://tglook.com/zh/listing/ddxfitness_official/)** [@ddxfitness_official](https://t.me/ddxfitness_official) `频道 Channel · Русский · 健身运动` — 俄罗斯DDX连锁健身房频道
+- **[Khabib Nurmagomedov](https://tglook.com/zh/listing/khabib_nurmagomedov/)** [@khabib_nurmagomedov](https://t.me/khabib_nurmagomedov) `频道 Channel · English · 体育赛事` — UFC冠军Khabib官方英文频道
+- **[SPORT HUB](https://tglook.com/zh/listing/sportehub/)** [@sportehub](https://t.me/sportehub) `频道 Channel · English · 体育赛事` — 英文体育资讯频道SPORT HUB，汇总体育内容
+- **[Premier League](https://tglook.com/zh/listing/premier/)** [@premier](https://t.me/premier) `频道 Channel · English · 体育赛事` — 英文英超联赛资讯频道
+- **[UEFA CHAMPIONS LEAGUE](https://tglook.com/zh/listing/uefa_champion_leaguee/)** [@uefa_champion_leaguee](https://t.me/uefa_champion_leaguee) `频道 Channel · English · 体育赛事` — 欧冠主题英文大频道
+- **[Troll Football](https://tglook.com/zh/listing/troll_football_telegram/)** [@troll_football_telegram](https://t.me/troll_football_telegram) `频道 Channel · English · 体育赛事` — 英文足球梗频道，调侃各俱乐部与球员
+- **[Arsenal](https://tglook.com/zh/listing/arsenal_london/)** [@arsenal_london](https://t.me/arsenal_london) `频道 Channel · English · 体育赛事` — 阿森纳球迷频道，发布球队动态与比赛内容
+- **[Ministerio de Sanidad](https://tglook.com/zh/listing/sanidadgob/)** [@sanidadgob](https://t.me/sanidadgob) `频道 Channel · Other · 健康养生` — 西班牙卫生部官方频道
+- **[Spirit. Fitness](https://tglook.com/zh/listing/spiritfitness_official/)** [@spiritfitness_official](https://t.me/spiritfitness_official) `频道 Channel · Русский · 健身运动` — Spirit健身连锁官方频道，按月付费健身房资讯
+- **[VETLAND SPORTS](https://tglook.com/zh/listing/vetland_sports_football1/)** [@vetland_sports_football1](https://t.me/vetland_sports_football1) `频道 Channel · English · 体育赛事` — 独立足球资讯统计频道
+- **[Infosport Football 🚨 ⚽️](https://tglook.com/zh/listing/mondedufootball/)** [@mondedufootball](https://t.me/mondedufootball) `频道 Channel · Français · 体育赛事` — 法语足球资讯频道，新闻转会与直播动态
 - **[MANCHESTER UNITED 🔴](https://tglook.com/zh/listing/manchesterunited/)** [@manchesterunited](https://t.me/manchesterunited) `频道 Channel · English · 体育赛事` — 曼联球迷频道，非官方，推送新闻、转会传闻和比赛结果，更新很勤。
+- **[Newcastle United](https://tglook.com/zh/listing/newcastle/)** [@newcastle](https://t.me/newcastle) `频道 Channel · English · 体育赛事` — 纽卡斯尔联球迷页频道，发布球队相关内容
+- **[Just Football](https://tglook.com/zh/listing/jfball/)** [@jfball](https://t.me/jfball) `频道 Channel · English · 体育赛事` — Just Football英文足球频道
+- **[SPORTS.uz](https://tglook.com/zh/listing/sports_uz/)** [@sports_uz](https://t.me/sports_uz) `频道 Channel · O‘zbek · 体育赛事` — SPORTS.uz体育媒体官方频道
+- **[Chelsi](https://tglook.com/zh/listing/chelsea_london_uz/)** [@chelsea_london_uz](https://t.me/chelsea_london_uz) `频道 Channel · O‘zbek · 体育赛事` — 切尔西乌兹别克语球迷频道
+- **[CANAL DU FOOT ⚽](https://tglook.com/zh/listing/canalplussportinfos/)** [@canalplussportinfos](https://t.me/canalplussportinfos) `频道 Channel · Français · 体育赛事` — 法语足球直播资讯频道
+- **[🎄⚽️Actu-Foot Zone fR 🇫🇷🎄](https://tglook.com/zh/listing/actufootzonefr/)** [@actufootzonefr](https://t.me/actufootzonefr) `频道 Channel · Français · 体育赛事` — 法语足球实时资讯频道
+- **[Growing Football](https://tglook.com/zh/listing/growingfoot/)** [@growingfoot](https://t.me/growingfoot) `频道 Channel · English · 体育赛事` — 英文足球分析与观点频道
+- **[Sky Sports Football](https://tglook.com/zh/listing/sky_sportz_football/)** [@sky_sportz_football](https://t.me/sky_sportz_football) `频道 Channel · English · 体育赛事` — Sky体育足球非官方汇总频道
 - **[ESPN FC](https://tglook.com/zh/listing/footballnews/)** [@footballnews](https://t.me/footballnews) `频道 Channel · English · 体育赛事` — ESPN FC 足球频道，覆盖全球足球新闻和数据趣闻。
 - **[ESPN FC](https://tglook.com/zh/listing/espnfc_news/)** [@espnfc_news](https://t.me/espnfc_news) `频道 Channel · English · 体育赛事` — ESPN FC 足球资讯频道，覆盖全球足球。
+- **[Nigeria Centre for Disease Control (NCDC)](https://tglook.com/zh/listing/ncdcgov/)** [@ncdcgov](https://t.me/ncdcgov) `频道 Channel · English · 健康养生` — 尼日利亚疾控中心官方频道
+- **[Health Tips🍀](https://tglook.com/zh/listing/health_tips_usa/)** [@health_tips_usa](https://t.me/health_tips_usa) `频道 Channel · English · 健康养生` — 英文健康技巧频道，分享日常保健知识
+- **[Health Time💚](https://tglook.com/zh/listing/health_time_us/)** [@health_time_us](https://t.me/health_time_us) `频道 Channel · English · 健康养生` — 英文健康知识博客频道
 - **[Formula1](https://tglook.com/zh/listing/formula1/)** [@formula1](https://t.me/formula1) `频道 Channel · English · 体育赛事` — F1 资讯频道，推送分站赛动态、颁奖和车手消息。
 - **[MotoGP](https://tglook.com/zh/listing/MotoGP/)** [@MotoGP](https://t.me/MotoGP) `频道 Channel · English · 体育赛事` — MotoGP 官方频道，推送冲刺赛、正赛和车手动态。
+- **[Московский спорт](https://tglook.com/zh/listing/MoscowSportOfficial/)** [@MoscowSportOfficial](https://t.me/MoscowSportOfficial) `频道 Channel · Русский · 健身运动` — 莫斯科市体育局官方频道，发布赛事与活动预告
+- **[Ayurveda Yoga Meditation आयुर्वेद](https://tglook.com/zh/listing/Ayurveda_Yoga_Meditation/)** [@Ayurveda_Yoga_Meditation](https://t.me/Ayurveda_Yoga_Meditation) `频道 Channel · English · 健康养生` — 阿育吠陀瑜伽与冥想频道
+- **[SECRETS OF HEALTH](https://tglook.com/zh/listing/secret_health1/)** [@secret_health1](https://t.me/secret_health1) `频道 Channel · English · 健康养生` — 医生作者的健康博客频道
+- **[International Up-to-date Clinical Channel, IUCC](https://tglook.com/zh/listing/medical_doctors/)** [@medical_doctors](https://t.me/medical_doctors) `频道 Channel · English · 健康养生` — 全球医生分享临床病例与医学资讯频道
+- **[FMC Sport ፋና ስፖርት](https://tglook.com/zh/listing/fmcsport/)** [@fmcsport](https://t.me/fmcsport) `频道 Channel · English · 体育赛事` — Fana媒体官方体育频道
+- **[Ministerio de Salud Pública de Cuba](https://tglook.com/zh/listing/minsapcuba/)** [@minsapcuba](https://t.me/minsapcuba) `频道 Channel · Other · 健康养生` — 古巴公共卫生部官方频道
+- **[Health & Doctor](https://tglook.com/zh/listing/health/)** [@health](https://t.me/health) `频道 Channel · English · 健康养生` — 健康与医生主题频道，倡导健康意识与福祉
+- **[Fantasy Premier League](https://tglook.com/zh/listing/fantasy_epl/)** [@fantasy_epl](https://t.me/fantasy_epl) `频道 Channel · English · 体育赛事` — 梦幻英超非官方资讯频道
+- **[PREMIER LEAGUE ACTU](https://tglook.com/zh/listing/plfrance/)** [@plfrance](https://t.me/plfrance) `频道 Channel · Français · 体育赛事` — 法语英超资讯频道
+- **[Supersport CBS](https://tglook.com/zh/listing/supersportcbs/)** [@supersportcbs](https://t.me/supersportcbs) `频道 Channel · English · 体育赛事` — SuperSport与CBS体育汇总频道
 - **[SG Fitness & Health](https://tglook.com/zh/listing/sgfitnesshealth/)** [@sgfitnesshealth](https://t.me/sgfitnesshealth) `频道 Channel · English · 健身运动` — 新加坡健身活动与运动优惠，免费课程和跑步活动常发。
+- **[THE FOOTBALL HUB ⚽️⚡️](https://tglook.com/zh/listing/thefootball_hub/)** [@thefootball_hub](https://t.me/thefootball_hub) `频道 Channel · English · 体育赛事` — 英文足球中心频道，聚焦欧洲顶级联赛
 - **[Fabrizio Romano（足球转会新闻）](https://tglook.com/zh/listing/fabrizioromano/)** [@fabrizioromano](https://t.me/fabrizioromano) `频道 Channel · English · 体育赛事` — 足球记者罗马诺的转会新闻频道，Here We Go 独家与官宣快讯
 - **[Basketballverse Official](https://tglook.com/zh/listing/basketballverse_official/)** [@basketballverse_official](https://t.me/basketballverse_official) `群组 Group · English · 体育赛事` — Basketballverse 篮球社群，聊赛事与球星动态。
 - **[PILATES \| Пилатес](https://tglook.com/zh/listing/pilates/)** [@pilates](https://t.me/pilates) `频道 Channel · Русский · 健身运动` — 俄语普拉提频道，推送晨间练习和体态训练内容。
@@ -2306,21 +2639,70 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="anime"></a>
 
-## 动漫与二次元 · Anime (10)
+## 动漫与二次元 · Anime (59)
 
 动漫资讯、漫画与二次元社群。 Anime news, manga and anime communities. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/anime/)
 
 <details>
-<summary>展开 10 条 · Expand</summary>
+<summary>展开 59 条 · Expand</summary>
 
+- **[ETY Anime](https://tglook.com/zh/listing/ETY_Anime_G/)** [@ETY_Anime_G](https://t.me/ETY_Anime_G) `频道 Channel · English · 动漫资讯` — 英文动漫新闻、预告与推荐频道
+- **[𝐀𝐧𝐢𝐦𝐞 𝐃𝐨𝐫𝐦](https://tglook.com/zh/listing/animedorm/)** [@animedorm](https://t.me/animedorm) `频道 Channel · English · 动漫资讯` — 英文动漫社区频道，发布动漫动态并汇聚同好
+- **[Honkai: Star Rail RU](https://tglook.com/zh/listing/honkaistarrailofficial/)** [@honkaistarrailofficial](https://t.me/honkaistarrailofficial) `频道 Channel · Русский · 二次元社群` — 崩坏星穹铁道俄语官方频道
+- **[Anime News](https://tglook.com/zh/listing/Animes_Newss/)** [@Animes_Newss](https://t.me/Animes_Newss) `频道 Channel · English · 动漫资讯` — 英文动漫新闻频道
+- **[Новости Genshin Impact \| GI News](https://tglook.com/zh/listing/genshina_impact/)** [@genshina_impact](https://t.me/genshina_impact) `频道 Channel · Русский · 二次元社群` — 俄语原神新闻与公告频道
+- **[Anime Crunch](https://tglook.com/zh/listing/animecrunch/)** [@animecrunch](https://t.me/animecrunch) `频道 Channel · English · 动漫资讯` — 英文动漫新闻评论与梗图频道
+- **[Stable Waifu \| BLOG](https://tglook.com/zh/listing/StableWaifu/)** [@StableWaifu](https://t.me/StableWaifu) `频道 Channel · Русский · 二次元社群` — AI动漫图生成机器人官方博客
+- **[花海AI语音配音原神vtuber动漫定制](https://tglook.com/zh/listing/HuahaiYLPD/)** [@HuahaiYLPD](https://t.me/HuahaiYLPD) `频道 Channel · 中文 · 二次元社群` — 中文AI配音与动漫定制频道
+- **[凡人修仙传【影视/国产动漫】韩立-南宫婉](https://tglook.com/zh/listing/FanRenXiuXianZhuan_TRJ/)** [@FanRenXiuXianZhuan_TRJ](https://t.me/FanRenXiuXianZhuan_TRJ) `频道 Channel · 中文 · 动漫资讯` — 凡人修仙传国漫粉丝频道，围绕韩立等角色
+- **[Anime Discussions](https://tglook.com/zh/listing/Anime_Discussions/)** [@Anime_Discussions](https://t.me/Anime_Discussions) `频道 Channel · English · 二次元社群` — 英文动漫讨论群的占位频道，附入群规则与链接
+- **[🍐小黎画师分享（二代目）](https://tglook.com/zh/listing/xiaoli202505/)** [@xiaoli202505](https://t.me/xiaoli202505) `频道 Channel · 中文 · 二次元社群` — 小黎画师作品分享频道
+- **[Anime Wallpapers](https://tglook.com/zh/listing/AnimeLibrary_Wallpapers/)** [@AnimeLibrary_Wallpapers](https://t.me/AnimeLibrary_Wallpapers) `频道 Channel · English · 二次元社群` — 精选SFW动漫桌面壁纸频道
+- **[Nekofied English Chat](https://tglook.com/zh/listing/otakuzdream/)** [@otakuzdream](https://t.me/otakuzdream) `群组 Group · English · 二次元社群` — 英文动漫聊天群
+- **[Pokémon Go - Raid Italia](https://tglook.com/zh/listing/PokemonGoRaidItalia/)** [@PokemonGoRaidItalia](https://t.me/PokemonGoRaidItalia) `频道 Channel · Italiano · 二次元社群` — 意大利Pokémon GO突袭战社群频道
+- **[Win_Winry_Cosplay official](https://tglook.com/zh/listing/win_winry_cosplay/)** [@win_winry_cosplay](https://t.me/win_winry_cosplay) `频道 Channel · English · 二次元社群` — Cosplayer Win Winry官方频道，分享无粉丝服务作品
+- **[Anime & News](https://tglook.com/zh/listing/anime_news/)** [@anime_news](https://t.me/anime_news) `频道 Channel · English · 动漫资讯` — 英文动漫新作资讯频道
+- **[2.5次元日常 🍉](https://tglook.com/zh/listing/acgdaily/)** [@acgdaily](https://t.me/acgdaily) `频道 Channel · 中文 · 动漫资讯` — 2.5次元梗图新闻与锐评频道
+- **[不涩&#33;超美丽二次元插画](https://tglook.com/zh/listing/BuseChannels/)** [@BuseChannels](https://t.me/BuseChannels) `频道 Channel · 中文 · 二次元社群` — 全年龄二次元插画频道
+- **[Anime News \| Dynasty 👁‍🗨](https://tglook.com/zh/listing/animenews_update/)** [@animenews_update](https://t.me/animenews_update) `频道 Channel · English · 动漫资讯` — 英文动漫漫画游戏资讯频道
+- **[Anime Sticker Pack](https://tglook.com/zh/listing/StickerAnimePack/)** [@StickerAnimePack](https://t.me/StickerAnimePack) `频道 Channel · English · 二次元社群` — 动漫贴纸包分享频道
+- **[Anime Discussion Cafe](https://tglook.com/zh/listing/anime_discussion_cafe/)** [@anime_discussion_cafe](https://t.me/anime_discussion_cafe) `频道 Channel · English · 二次元社群` — 英文动漫讨论频道
+- **[Weeb Central • Anime and Manga News](https://tglook.com/zh/listing/Anime_news_latest/)** [@Anime_news_latest](https://t.me/Anime_news_latest) `频道 Channel · English · 动漫资讯` — Weeb Central动漫漫画新闻频道，英文速递更新
 - **[Cosplay & Static Figure Group](https://tglook.com/zh/listing/cosplaygroup/)** [@cosplaygroup](https://t.me/cosplaygroup) `群组 Group · English · 二次元社群` — Cosplay 与静态手办英文群，交流制作与收藏。
+- **[#JustWeebThings](https://tglook.com/zh/listing/weebthings/)** [@weebthings](https://t.me/weebthings) `频道 Channel · English · 二次元社群` — 英文动漫梗图与同人文化频道
+- **[Danbooru \[SFW\]](https://tglook.com/zh/listing/danbooru_sfw/)** [@danbooru_sfw](https://t.me/danbooru_sfw) `频道 Channel · English · 二次元社群` — Danbooru安全评级二次元插画频道
+- **[AnimeWallpapers](https://tglook.com/zh/listing/AnimeWallpapers/)** [@AnimeWallpapers](https://t.me/AnimeWallpapers) `频道 Channel · English · 二次元社群` — 动漫壁纸分享频道，附管理员与相关频道链接
+- **[【🏁】【アニメ】【ミーム】【レポ】【🇮🇱⃠】【🏳️‍🌈⃠】【🏳️‍⚧️⃠】](https://tglook.com/zh/listing/animemerepo/)** [@animemerepo](https://t.me/animemerepo) `频道 Channel · English · 二次元社群` — 英文动漫梗图日报频道
+- **[Manga's Corner 🎄](https://tglook.com/zh/listing/mangascorner/)** [@mangascorner](https://t.me/mangascorner) `频道 Channel · Italiano · 漫画` — 意大利语漫画与动漫新闻频道
+- **[J-POP Manga](https://tglook.com/zh/listing/wearemanga/)** [@wearemanga](https://t.me/wearemanga) `频道 Channel · Italiano · 漫画` — 意大利漫画出版社J-POP Manga官方频道
 - **[動漫遊戲Cosplay群組](https://tglook.com/zh/listing/cosplaysharegroup/)** [@cosplaysharegroup](https://t.me/cosplaysharegroup) `群组 Group · 中文 · 二次元社群` — 动漫游戏 Cosplay 中文群，分享作品与讨论角色。
+- **[Toriealis ✨ Cosplay](https://tglook.com/zh/listing/toriealis/)** [@toriealis](https://t.me/toriealis) `频道 Channel · English · 二次元社群` — Toriealis Cosplay个人频道
+- **[Genshin🇨🇳 原神·中国](https://tglook.com/zh/listing/GenshinCN/)** [@GenshinCN](https://t.me/GenshinCN) `频道 Channel · 中文 · 二次元社群` — 原神中文资讯攻略与美图频道
 - **[ACG萌](https://tglook.com/zh/listing/acg_moe/)** [@acg_moe](https://t.me/acg_moe) `群组 Group · 中文 · 二次元社群` — 中文 ACG 爱好者群，聊动漫、COS 与二次元话题，群规明确禁漏点图和政治撕逼。
+- **[°•°•Comic land°•°•](https://tglook.com/zh/listing/comics_manga_love/)** [@comics_manga_love](https://t.me/comics_manga_love) `频道 Channel · English · 漫画` — 英文漫画主题社区频道
+- **[Black™ Animeˢᶠʷ 🖤](https://tglook.com/zh/listing/BlackAnime/)** [@BlackAnime](https://t.me/BlackAnime) `频道 Channel · English · 二次元社群` — 暗黑可爱风动漫图片频道，每日更新
+- **[Anime Dynasty ™ \| EN](https://tglook.com/zh/listing/Anime_dynasty/)** [@Anime_dynasty](https://t.me/Anime_dynasty) `群组 Group · English · 二次元社群` — 英文动漫聊天群，关联游戏、漫画等多个子群
 - **[青桔ACG](https://tglook.com/zh/listing/qingjuacg_chat/)** [@qingjuacg_chat](https://t.me/qingjuacg_chat) `群组 Group · 中文 · 二次元社群` — 青桔 ACG 的附属交流群，配合其频道与网站聊动漫和二次元话题。
+- **[Anime art](https://tglook.com/zh/listing/animeart/)** [@animeart](https://t.me/animeart) `频道 Channel · English · 二次元社群` — 动漫艺术作品分享频道
+- **[𓆩𝑑𝑒𝑠𝑚𝑜𝑛𝑑 𝑒𝑚𝑝𝑖𝑟𝑒𓆪](https://tglook.com/zh/listing/DesmondChannell/)** [@DesmondChannell](https://t.me/DesmondChannell) `频道 Channel · English · 二次元社群` — AMV剪辑社区频道
 - **[Manga Bite](https://tglook.com/zh/listing/mangabite/)** [@mangabite](https://t.me/mangabite) `群组 Group · English · 漫画` — 漫画动漫交流群，网络频道配套群聊。
+- **[Konachan \[SFW\]](https://tglook.com/zh/listing/konachan_sfw/)** [@konachan_sfw](https://t.me/konachan_sfw) `频道 Channel · English · 二次元社群` — Konachan安全向动漫壁纸频道
+- **[二游图片集](https://tglook.com/zh/listing/genshinimpact_pic/)** [@genshinimpact_pic](https://t.me/genshinimpact_pic) `频道 Channel · 中文 · 二次元社群` — 原神崩坏方舟等二游精选图集
+- **[Anime Uploads Italia](https://tglook.com/zh/listing/animeuploaditalia/)** [@animeuploaditalia](https://t.me/animeuploaditalia) `频道 Channel · Italiano · 动漫资讯` — 意大利语动漫漫画新闻频道，白天更新
 - **[Ninja way I Naruto I Anime I Discipline](https://tglook.com/zh/listing/naruto/)** [@naruto](https://t.me/naruto) `频道 Channel · English · 动漫资讯` — 火影忍者主题频道，借鸣人的忍道聊自律、坚持和人生感悟。
+- **[Anime Nation](https://tglook.com/zh/listing/anime_nationx/)** [@anime_nationx](https://t.me/anime_nationx) `频道 Channel · English · 动漫资讯` — 动漫问答、推荐与讨论频道，英文内容
+- **[Anime Discussion](https://tglook.com/zh/listing/AnimeDiscussion/)** [@AnimeDiscussion](https://t.me/AnimeDiscussion) `频道 Channel · English · 二次元社群` — 英文动漫讨论与推荐频道
+- **[Cosplay Ukraine](https://tglook.com/zh/listing/Cosplay_Ukraine/)** [@Cosplay_Ukraine](https://t.me/Cosplay_Ukraine) `频道 Channel · Other · 二次元社群` — 乌克兰Cosplay社区频道
+- **[Anime Nation Discussion](https://tglook.com/zh/listing/Anime_Nation_Discussion/)** [@Anime_Nation_Discussion](https://t.me/Anime_Nation_Discussion) `群组 Group · English · 二次元社群` — Anime Nation英文讨论群
+- **[Anime/Manga News](https://tglook.com/zh/listing/animangatt/)** [@animangatt](https://t.me/animangatt) `频道 Channel · Русский · 动漫资讯` — 俄语动漫漫画每日资讯频道
 - **[One Piece Group](https://tglook.com/zh/listing/onepiecegroup/)** [@onepiecegroup](https://t.me/onepiecegroup) `群组 Group · English · 二次元社群` — 海贼王粉丝全球聊天群。
+- **[原神国际服 \| Genshin Impact Overseas](https://tglook.com/zh/listing/GenshinOverseas/)** [@GenshinOverseas](https://t.me/GenshinOverseas) `频道 Channel · 中文 · 二次元社群` — 原神国际服中文资讯与攻略频道，非官方
 - **[BILIBILI](https://tglook.com/zh/listing/bilibili/)** [@bilibili](https://t.me/bilibili) `群组 Group · 中文 · 二次元社群` — 非官方的 Bilibili 粉丝闲聊群，群规明确禁止 NSFW 和涉政内容，聊番剧、UP主和站内热点。
+- **[Anime GIFs Library](https://tglook.com/zh/listing/AnimeLibrary_GIFs/)** [@AnimeLibrary_GIFs](https://t.me/AnimeLibrary_GIFs) `频道 Channel · English · 二次元社群` — 高质量动漫GIF收藏频道，可保存分享表情动图
+- **[Anime News Network](https://tglook.com/zh/listing/animenewnetwork/)** [@animenewnetwork](https://t.me/animenewnetwork) `频道 Channel · English · 动漫资讯` — 动漫新作与预告广播频道
+- **[Pokemon GO PT Notícias](https://tglook.com/zh/listing/PoGoNoticias/)** [@PoGoNoticias](https://t.me/PoGoNoticias) `频道 Channel · Português · 二次元社群` — 葡萄牙语Pokemon GO新闻频道
+- **[Webtoon Official • IND](https://tglook.com/zh/listing/webtoonofficialind/)** [@webtoonofficialind](https://t.me/webtoonofficialind) `群组 Group · Bahasa Indonesia · 漫画` — 印尼语Webtoon粉丝交流群，入群先自我介绍
+- **[Pokemon-GO.Name ️️✨ News, Raids and Events Pokémon GO](https://tglook.com/zh/listing/pokemon_go_name/)** [@pokemon_go_name](https://t.me/pokemon_go_name) `频道 Channel · English · 二次元社群` — Pokémon GO新闻、团战与活动资讯频道，附攻略站
 - **[VOCALOID相关交流](https://tglook.com/zh/listing/vocaloidplus/)** [@vocaloidplus](https://t.me/vocaloidplus) `群组 Group · 中文 · 二次元社群` — VOCALOID 及歌声合成引擎交流群，聊本体、作品、角色和 P 主。
 - **[Bleach chat](https://tglook.com/zh/listing/BleachChat/)** [@BleachChat](https://t.me/BleachChat) `群组 Group · Русский · 二次元社群` — 俄语《死神》动漫聊天群，聊剧情和角色。
 
@@ -2328,19 +2710,59 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="cars-mobility"></a>
 
-## 汽车与出行 · Cars & Mobility (9)
+## 汽车与出行 · Cars & Mobility (49)
 
 汽车资讯、车友社群与出行工具。 Car news, car-owner communities and mobility tools. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/cars-mobility/)
 
 <details>
-<summary>展开 9 条 · Expand</summary>
+<summary>展开 49 条 · Expand</summary>
 
+- **[Тачки и Точка](https://tglook.com/zh/listing/tachki/)** [@tachki](https://t.me/tachki) `频道 Channel · Русский · 汽车资讯` — 俄语汽车行业资讯大频道
+- **[Автомания](https://tglook.com/zh/listing/auto_manya/)** [@auto_manya](https://t.me/auto_manya) `频道 Channel · Русский · 汽车资讯` — 俄语汽车媒体，聊一切会动的东西
 - **[Auto Life（汽车新闻）](https://tglook.com/zh/listing/revheadcrypto/)** [@revheadcrypto](https://t.me/revheadcrypto) `频道 Channel · English · 汽车资讯` — 英文汽车新闻频道，推送新车发布、电动车与经典车故事
+- **[INFO SIASAT TERKINI🇲🇾](https://tglook.com/zh/listing/istmsia/)** [@istmsia](https://t.me/istmsia) `频道 Channel · Other · 出行工具` — 马来西亚路况与即时资讯频道
+- **[PROавто](https://tglook.com/zh/listing/proautoruu/)** [@proautoruu](https://t.me/proautoruu) `频道 Channel · Русский · 汽车资讯` — 俄语汽车与零部件资讯频道
+- **[Geely Russia](https://tglook.com/zh/listing/geelyofficial/)** [@geelyofficial](https://t.me/geelyofficial) `频道 Channel · Русский · 汽车资讯` — 吉利汽车俄罗斯官方频道，发布品牌新闻与车型评测
+- **[ПОРШ&#33;](https://tglook.com/zh/listing/porshee_auto/)** [@porshee_auto](https://t.me/porshee_auto) `频道 Channel · Русский · 汽车资讯` — 俄语汽车频道，讲车简单有趣不绕弯
+- **[Авто Кайф \| Новости Обзоры](https://tglook.com/zh/listing/autotod/)** [@autotod](https://t.me/autotod) `频道 Channel · Русский · 汽车资讯` — 俄语汽车频道，分享汽车趋势、评测与法规新闻
 - **[SG MRT Updates](https://tglook.com/zh/listing/sgmrt/)** [@sgmrt](https://t.me/sgmrt) `频道 Channel · English · 出行工具` — 新加坡地铁延误与延长运营提醒，出行前看一眼。
+- **[Lamborghini](https://tglook.com/zh/listing/lamborghini/)** [@lamborghini](https://t.me/lamborghini) `频道 Channel · English · 汽车资讯` — 兰博基尼官方英文频道
+- **[⚠️🚧 SGRoad Blocks / Traffic News](https://tglook.com/zh/listing/SgRoad/)** [@SgRoad](https://t.me/SgRoad) `群组 Group · English · 出行工具` — 新加坡路况、路障与测速提醒群
 - **[全港交通消息](https://tglook.com/zh/listing/hk_traffic_news/)** [@hk_traffic_news](https://t.me/hk_traffic_news) `频道 Channel · 中文 · 出行工具` — 全港即时交通消息，事故、坏车、塞车龙尾实时播报。
 - **[LTASingapore](https://tglook.com/zh/listing/LTASingapore/)** [@LTASingapore](https://t.me/LTASingapore) `频道 Channel · English · 出行工具` — 新加坡陆路交通管理局官方频道，交通政策周报。
+- **[Гоночный Уикенд](https://tglook.com/zh/listing/racingweekend/)** [@racingweekend](https://t.me/racingweekend) `频道 Channel · Русский · 汽车资讯` — 俄语赛车周末资讯频道
+- **[🚨SG Rd Updates🚨](https://tglook.com/zh/listing/sgroadupdates/)** [@sgroadupdates](https://t.me/sgroadupdates) `频道 Channel · English · 出行工具` — 新加坡道路交通实时更新频道
 - **[Tesla News（非官方粉丝频道）](https://tglook.com/zh/listing/tesla_news/)** [@tesla_news](https://t.me/tesla_news) `频道 Channel · English · 汽车资讯` — 明确标注非官方的特斯拉粉丝新闻频道，车型、FSD、能源业务的每日动态汇总。
+- **[Зелёная Повестка \| Электромобили](https://tglook.com/zh/listing/greenagenda/)** [@greenagenda](https://t.me/greenagenda) `频道 Channel · Русский · 汽车资讯` — 俄语电动车与充电基础设施新闻频道
+- **[BYD Community](https://tglook.com/zh/listing/byd_ota/)** [@byd_ota](https://t.me/byd_ota) `群组 Group · English · 车友社群` — BYD车主社区，分享应用、固件与实用用车资料
+- **[EVOLUTE](https://tglook.com/zh/listing/evolute_electrocars/)** [@evolute_electrocars](https://t.me/evolute_electrocars) `频道 Channel · Русский · 汽车资讯` — EVOLUTE电动车品牌俄语官方频道
+- **[AUTO](https://tglook.com/zh/listing/automobile/)** [@automobile](https://t.me/automobile) `频道 Channel · English · 汽车资讯` — 名为AUTO的汽车频道，简介暂为空
+- **[Formula 1](https://tglook.com/zh/listing/fiaformula1/)** [@fiaformula1](https://t.me/fiaformula1) `频道 Channel · English · 汽车资讯` — 英文F1赛车资讯频道，附球迷聊天群
+- **[BYD Cambodia Official](https://tglook.com/zh/listing/bydcambodia/)** [@bydcambodia](https://t.me/bydcambodia) `频道 Channel · Other · 汽车资讯` — 比亚迪柬埔寨官方频道
+- **[🚨SG Road Chat 🚨](https://tglook.com/zh/listing/SGInformers/)** [@SGInformers](https://t.me/SGInformers) `群组 Group · English · 出行工具` — 新加坡道路聊天群，车友互报路况与出行信息
+- **[🚘 All about cars](https://tglook.com/zh/listing/carnewd/)** [@carnewd](https://t.me/carnewd) `频道 Channel · English · 汽车资讯` — 英文汽车新闻、事故与维修频道
+- **[Mercedes Benz®](https://tglook.com/zh/listing/mercedesbenzcompany/)** [@mercedesbenzcompany](https://t.me/mercedesbenzcompany) `频道 Channel · English · 汽车资讯` — 奔驰品牌粉丝资讯频道
+- **[Evolute Club \| Эволют Чат](https://tglook.com/zh/listing/evolutechat/)** [@evolutechat](https://t.me/evolutechat) `群组 Group · Русский · 车友社群` — Evolute电动车车主交流群
+- **[GetGo Carsharing Official](https://tglook.com/zh/listing/GetGoCarsharing/)** [@GetGoCarsharing](https://t.me/GetGoCarsharing) `频道 Channel · English · 出行工具` — GetGo共享汽车官方频道
+- **[JDM CARS🎌 \| WALLPAPERS](https://tglook.com/zh/listing/jdm_wallpaper/)** [@jdm_wallpaper](https://t.me/jdm_wallpaper) `频道 Channel · Русский · 车友社群` — JDM日系性能车壁纸社区
+- **[Auto Veteran](https://tglook.com/zh/listing/auto_veteran/)** [@auto_veteran](https://t.me/auto_veteran) `频道 Channel · English · 车友社群` — 英文汽车保养维修经验频道
+- **[Ryde (SG) Driver Official](https://tglook.com/zh/listing/rydedriverofficial/)** [@rydedriverofficial](https://t.me/rydedriverofficial) `频道 Channel · English · 出行工具` — 新加坡Ryde司机官方频道
+- **[BYD Owners Club](https://tglook.com/zh/listing/byduzbclub/)** [@byduzbclub](https://t.me/byduzbclub) `群组 Group · Русский · 车友社群` — 乌兹别克斯坦BYD车主俱乐部
+- **[Church of Internal Combustion](https://tglook.com/zh/listing/WitnessMeIAmAwaited/)** [@WitnessMeIAmAwaited](https://t.me/WitnessMeIAmAwaited) `频道 Channel · English · 车友社群` — 内燃机汽车文化频道
+- **[SG Cars](https://tglook.com/zh/listing/sgcarnews/)** [@sgcarnews](https://t.me/sgcarnews) `频道 Channel · English · 汽车资讯` — 新加坡汽车新闻与优惠频道
+- **[Motorist Community - Giveaways/Promotions/Announcements](https://tglook.com/zh/listing/motoristcommunity/)** [@motoristcommunity](https://t.me/motoristcommunity) `频道 Channel · English · 出行工具` — 新加坡Motorist车主社区，汇总路况与汽车资讯群
+- **[Top Gear](https://tglook.com/zh/listing/topgear/)** [@topgear](https://t.me/topgear) `频道 Channel · English · 汽车资讯` — Top Gear汽车与摩托评测资讯频道
+- **[Araba Edit Videoları \| Cars Edits Free](https://tglook.com/zh/listing/arabaeditvideolari/)** [@arabaeditvideolari](https://t.me/arabaeditvideolari) `频道 Channel · Other · 车友社群` — 土耳其汽车剪辑视频频道
+- **[🚗 Grab Drivers SG Official](https://tglook.com/zh/listing/grabdriverpartners/)** [@grabdriverpartners](https://t.me/grabdriverpartners) `频道 Channel · English · 出行工具` — Grab新加坡司机官方频道，发布司机端最新通知
+- **[Classic Car Voyage](https://tglook.com/zh/listing/classic_car_voyage/)** [@classic_car_voyage](https://t.me/classic_car_voyage) `频道 Channel · English · 车友社群` — 经典车文化粉丝频道
+- **[CDC - ComfortDelGro Driving Centre](https://tglook.com/zh/listing/comfortdelgrodrivingcentre/)** [@comfortdelgrodrivingcentre](https://t.me/comfortdelgrodrivingcentre) `频道 Channel · English · 出行工具` — 新加坡ComfortDelGro驾校官方频道
+- **[QUATTRO RUOTE](https://tglook.com/zh/listing/quattroruote_it/)** [@quattroruote_it](https://t.me/quattroruote_it) `频道 Channel · Italiano · 汽车资讯` — 意大利汽车杂志Quattroruote资讯与视频的非官方频道
+- **[CnEVPost](https://tglook.com/zh/listing/cnevpost/)** [@cnevpost](https://t.me/cnevpost) `频道 Channel · English · 汽车资讯` — 中国电动车英文新闻频道
+- **[Vehículos 🛴 y coches eléctricos 🚗](https://tglook.com/zh/listing/vehiculos_electricos/)** [@vehiculos_electricos](https://t.me/vehiculos_electricos) `频道 Channel · Español · 汽车资讯` — 西班牙语电动车与电动出行资讯
+- **[Quotidiano Motori](https://tglook.com/zh/listing/quotidianomotori/)** [@quotidianomotori](https://t.me/quotidianomotori) `频道 Channel · Italiano · 汽车资讯` — 意大利汽车摩托新闻，兼及飞行与航海
 - **[TeslaShare｜特斯拉 FSD 与 AI](https://tglook.com/zh/listing/Tesla_share/)** [@Tesla_share](https://t.me/Tesla_share) `频道 Channel · 中文 · 汽车资讯` — 独立中文特斯拉资讯频道，追踪 FSD 与交付动态。
+- **[Motor News](https://tglook.com/zh/listing/cyr_motornews/)** [@cyr_motornews](https://t.me/cyr_motornews) `频道 Channel · Español · 汽车资讯` — 西班牙语汽车资讯频道，含测速雷达与交通消息
+- **[🏳️‍🌈🏁 Shitbox Society 🏁🏳️‍🌈](https://tglook.com/zh/listing/shitboxsociety/)** [@shitboxsociety](https://t.me/shitboxsociety) `频道 Channel · English · 车友社群` — 破车项目车幽默车友社区
 - **[公共交通部落](https://tglook.com/zh/listing/fhs_publictransport_zone/)** [@fhs_publictransport_zone](https://t.me/fhs_publictransport_zone) `频道 Channel · 中文 · 出行工具` — 杭州公交地铁个人频道，分享票卡规则和出行避坑提醒。
 - **[Supercars](https://tglook.com/zh/listing/supercars/)** [@supercars](https://t.me/supercars) `频道 Channel · English · 汽车资讯` — Supercars 超跑频道，分享速度与奢华座驾。
 - **[Tesla 特斯拉｜小米 理想 蔚来 EV 交流群](https://tglook.com/zh/listing/tesla_chn/)** [@tesla_chn](https://t.me/tesla_chn) `群组 Group · 中文 · 车友社群` — 特斯拉、小米、理想、蔚来等新能源电动车交流群。
@@ -2349,12 +2771,12 @@ VPS 与云服务器、域名与主机、建站与站长圈子、网络工具信�
 
 <a id="telegram"></a>
 
-## Telegram本体 · Telegram (66)
+## Telegram本体 · Telegram (101)
 
 Telegram 官方账号、导航与搜索、贴纸与主题、使用技巧。 Official Telegram accounts, navigation and search, stickers and themes, and usage tips. [在 tglook.com 查看本分类 →](https://tglook.com/zh/category/telegram/)
 
 <details>
-<summary>展开 66 条 · Expand</summary>
+<summary>展开 101 条 · Expand</summary>
 
 - **[Spam Info Bot](https://tglook.com/zh/listing/SpamBot/)** [@SpamBot](https://t.me/SpamBot) `机器人 Bot · English · 官方账号` — Telegram 官方 Spam Info 机器人，账号被限制时帮你了解原因并恢复完整功能
 - **[Telegram Tips](https://tglook.com/zh/listing/TelegramTips/)** [@TelegramTips](https://t.me/TelegramTips) `频道 Channel · English · 使用技巧` — Telegram 官方技巧频道，讲隐私和各种好用功能，订阅量逾千万
@@ -2362,19 +2784,44 @@ Telegram 官方账号、导航与搜索、贴纸与主题、使用技巧。 Offi
 - **[Telegram News（官方）](https://tglook.com/zh/listing/telegram/)** [@telegram](https://t.me/telegram) `频道 Channel · English · 官方账号` — Telegram 官方新闻频道，新功能与版本大更新都在这里首发，平时不吵，有帖多半是重要变更。
 - **[BotFather](https://tglook.com/zh/listing/BotFather/)** [@BotFather](https://t.me/BotFather) `机器人 Bot · English · 官方账号` — 创建和管理 Telegram 机器人
 - **[Premium Bot](https://tglook.com/zh/listing/premiumbot/)** [@premiumbot](https://t.me/premiumbot) `机器人 Bot · English · 官方账号` — Telegram 官方 Premium 订阅机器人，可订阅或赠送会员。
+- **[Telegram Premium](https://tglook.com/zh/listing/premium/)** [@premium](https://t.me/premium) `频道 Channel · English · 官方账号` — Telegram Premium官方频道
+- **[نصائح تيليجرام](https://tglook.com/zh/listing/TelegramTipsAR/)** [@TelegramTipsAR](https://t.me/TelegramTipsAR) `频道 Channel · العربية · 使用技巧` — 阿拉伯语Telegram使用技巧频道
+- **[Tips de Telegram](https://tglook.com/zh/listing/TelegramTipsES/)** [@TelegramTipsES](https://t.me/TelegramTipsES) `频道 Channel · Español · 使用技巧` — 西班牙语Telegram使用技巧频道
+- **[Telegram Usernames](https://tglook.com/zh/listing/username/)** [@username](https://t.me/username) `频道 Channel · English · 官方账号` — Telegram官方用户名拍卖频道，发布拍卖更新
+- **[Best Premium Emoji \| Премиум Эмодзи](https://tglook.com/zh/listing/emoji1/)** [@emoji1](https://t.me/emoji1) `频道 Channel · Русский · 贴纸与主题` — Premium动态表情包频道
+- **[Стикеры \| Эмодзи](https://tglook.com/zh/listing/stikery4/)** [@stikery4](https://t.me/stikery4) `频道 Channel · Русский · 贴纸与主题` — 俄语贴纸与表情每日分享大频道
+- **[Павел Дуров](https://tglook.com/zh/listing/durov_russia/)** [@durov_russia](https://t.me/durov_russia) `频道 Channel · Русский · 官方账号` — Durov俄语频道，面向俄语读者更新
 - **[Plus Messenger（官方）](https://tglook.com/zh/listing/plusmsgr/)** [@plusmsgr](https://t.me/plusmsgr) `频道 Channel · English · 使用技巧` — 第三方 Telegram 客户端 Plus Messenger 的官方频道，版本更新和功能说明都在这里发。
+- **[Telegram Stickers \| Стикеры](https://tglook.com/zh/listing/TgSticker/)** [@TgSticker](https://t.me/TgSticker) `频道 Channel · Русский · 贴纸与主题` — Telegram贴纸目录频道
+- **[Темы для Тг \| Обои](https://tglook.com/zh/listing/sokhryb/)** [@sokhryb](https://t.me/sokhryb) `频道 Channel · Русский · 贴纸与主题` — Telegram主题与语言包频道
 - **[QuotLy](https://tglook.com/zh/listing/QuotLyBot/)** [@QuotLyBot](https://t.me/QuotLyBot) `机器人 Bot · English · 贴纸与主题` — 把群聊消息做成语录贴纸的机器人，月活六十多万，群里玩梗必备。
+- **[Dicas do Telegram](https://tglook.com/zh/listing/TelegramTipsBR/)** [@TelegramTipsBR](https://t.me/TelegramTipsBR) `频道 Channel · Português · 使用技巧` — 葡语Telegram使用技巧频道
 - **[Stickers Bot](https://tglook.com/zh/listing/Stickers/)** [@Stickers](https://t.me/Stickers) `机器人 Bot · English · 贴纸与主题` — 创建贴纸并查看使用统计
+- **[Astuces Telegram](https://tglook.com/zh/listing/TelegramTipsFR/)** [@TelegramTipsFR](https://t.me/TelegramTipsFR) `频道 Channel · Français · 使用技巧` — 法语Telegram使用技巧频道
+- **[قابلیت‌های تلگرام](https://tglook.com/zh/listing/TelegramTipsFA/)** [@TelegramTipsFA](https://t.me/TelegramTipsFA) `频道 Channel · فارسی · 使用技巧` — 波斯语Telegram功能介绍频道
 - **[fStik](https://tglook.com/zh/listing/fStikBot/)** [@fStikBot](https://t.me/fStikBot) `机器人 Bot · English · 贴纸与主题` — 照片/视频/GIF 做贴纸与表情，含贴纸目录搜索
 - **[iMe: Telegram AI Messenger](https://tglook.com/zh/listing/ime_en/)** [@ime_en](https://t.me/ime_en) `频道 Channel · English · 使用技巧` — iMe 的官方英文频道，这是一款内置 AI 模型的 Telegram 第三方客户端。
+- **[Tips Telegram](https://tglook.com/zh/listing/TelegramTipsID/)** [@TelegramTipsID](https://t.me/TelegramTipsID) `频道 Channel · Bahasa Indonesia · 使用技巧` — 印尼语Telegram使用技巧频道，介绍功能与隐私
+- **[Plus Messenger FAQ](https://tglook.com/zh/listing/plusmsgrfaq/)** [@plusmsgrfaq](https://t.me/plusmsgrfaq) `频道 Channel · English · 使用技巧` — Plus Messenger常见问题频道，第三方客户端答疑
+- **[Robots](https://tglook.com/zh/listing/robots/)** [@robots](https://t.me/robots) `频道 Channel · English · 导航与搜索` — Robots频道，推荐优质Telegram机器人并发布更新
+- **[Bots Directory](https://tglook.com/zh/listing/Bots_Directory/)** [@Bots_Directory](https://t.me/Bots_Directory) `频道 Channel · English · 导航与搜索` — 实用Telegram机器人目录频道
 - **[Telegram APKs for Android（官方）](https://tglook.com/zh/listing/TAndroidAPK/)** [@TAndroidAPK](https://t.me/TAndroidAPK) `频道 Channel · English · 官方账号` — Telegram 官方的 Android 安装包频道，每个版本 APK 直接发在这里，绕开应用商店也能更新。
 - **[X Plus Channel](https://tglook.com/zh/listing/XPlus_Channel/)** [@XPlus_Channel](https://t.me/XPlus_Channel) `频道 Channel · English · 使用技巧` — 第三方 Telegram 客户端 X Plus Messenger 的更新发布频道（非官方）。
 - **[Создать эмодзи премиум \| Стикеры](https://tglook.com/zh/listing/tgemodzibot/)** [@tgemodzibot](https://t.me/tgemodzibot) `机器人 Bot · Русский · 贴纸与主题` — 把照片/视频/GIF一键做成高级表情与贴纸的素材机器人
+- **[Telegram 中文频道 🅥](https://tglook.com/zh/listing/tgcnz/)** [@tgcnz](https://t.me/tgcnz) `频道 Channel · 中文 · 导航与搜索` — Telegram中文汉化与教程频道
+- **[Suggerimenti di Telegram](https://tglook.com/zh/listing/telegramtipsit/)** [@telegramtipsit](https://t.me/telegramtipsit) `频道 Channel · Italiano · 使用技巧` — 意语Telegram使用技巧频道
+- **[Noticias de Telegram](https://tglook.com/zh/listing/TelegramES/)** [@TelegramES](https://t.me/TelegramES) `频道 Channel · Español · 官方账号` — Telegram西班牙语官方新闻频道
 - **[GIF Search](https://tglook.com/zh/listing/gif/)** [@gif](https://t.me/gif) `机器人 Bot · English · 贴纸与主题` — 内联 GIF 搜索，任意聊天输入关键词找动图
+- **[Telegram 中文社群 🅥](https://tglook.com/zh/listing/tgcnx/)** [@tgcnx](https://t.me/tgcnx) `群组 Group · 中文 · 导航与搜索` — Telegram中文社群大群
+- **[Desktop Themes Channel](https://tglook.com/zh/listing/themes/)** [@themes](https://t.me/themes) `频道 Channel · English · 贴纸与主题` — Telegram桌面主题官方频道
+- **[频道索引&推荐](https://tglook.com/zh/listing/recommend3/)** [@recommend3](https://t.me/recommend3) `频道 Channel · 中文 · 导航与搜索` — 中文频道索引与推荐导航频道
+- **[Telegram Brasil](https://tglook.com/zh/listing/TelegramBR/)** [@TelegramBR](https://t.me/TelegramBR) `频道 Channel · Português · 官方账号` — Telegram巴西葡语官方资讯频道
 - **[Telegram Info（俄语）](https://tglook.com/zh/listing/tginfo/)** [@tginfo](https://t.me/tginfo) `频道 Channel · Русский · 官方账号` — 俄语的 Telegram 资讯频道，报道客户端更新、平台政策和生态动态，有英文与中文镜像。
 - **[Telegram Designers](https://tglook.com/zh/listing/designers/)** [@designers](https://t.me/designers) `频道 Channel · English · 使用技巧` — 全球设计师向 Telegram 提交功能建议与设计想法的社区频道。
+- **[Stickers Channel](https://tglook.com/zh/listing/stickersChannel/)** [@stickersChannel](https://t.me/stickersChannel) `频道 Channel · English · 贴纸与主题` — S4贴纸推荐频道
 - **[Telegraph](https://tglook.com/zh/listing/Telegraph/)** [@Telegraph](https://t.me/Telegraph) `机器人 Bot · English · 官方账号` — Telegra.ph 官方机器人，登录管理你的长文章并查看阅读量
 - **[Telegram Beta](https://tglook.com/zh/listing/tandroidbeta/)** [@tandroidbeta](https://t.me/tandroidbeta) `频道 Channel · English · 官方账号` — Telegram 安卓测试版官方频道。
+- **[Telegram Themes](https://tglook.com/zh/listing/TelegramThemes/)** [@TelegramThemes](https://t.me/TelegramThemes) `群组 Group · English · 贴纸与主题` — Telegram桌面主题讨论群
 - **[Trending Stickers 🍒](https://tglook.com/zh/listing/TrendingStickers/)** [@TrendingStickers](https://t.me/TrendingStickers) `频道 Channel · English · 贴纸与主题` — 热门贴纸素材频道，持续发可直接添加的贴纸包链接
 - **[Cherrygram 🍒](https://tglook.com/zh/listing/cherrygram/)** [@cherrygram](https://t.me/cherrygram) `频道 Channel · English · 使用技巧` — Cherrygram 第三方客户端官方频道。
 - **[Nekogram APKs（官方）](https://tglook.com/zh/listing/NekogramAPKs/)** [@NekogramAPKs](https://t.me/NekogramAPKs) `频道 Channel · English · 使用技巧` — 第三方客户端 Nekogram 的官方安装包频道，正式版 APK 在这里发布，另有新闻与讨论群入口。
@@ -2384,19 +2831,29 @@ Telegram 官方账号、导航与搜索、贴纸与主题、使用技巧。 Offi
 - **[Мои стики бот для создания стикеров и эмодзи](https://tglook.com/zh/listing/moistikibot/)** [@moistikibot](https://t.me/moistikibot) `机器人 Bot · Русский · 贴纸与主题` — 一键把照片/视频/GIF做成贴纸和高级表情的贴纸包素材机器人
 - **[Telegram Info English](https://tglook.com/zh/listing/tginfoen/)** [@tginfoen](https://t.me/tginfoen) `频道 Channel · English · 官方账号` — Telegram 功能、beta 与安全资讯（独立运营）
 - **[Telegram Stickers to WhatsApp Transfer](https://tglook.com/zh/listing/tgtowabot/)** [@tgtowabot](https://t.me/tgtowabot) `机器人 Bot · English · 贴纸与主题` — 把Telegram贴纸包转移到WhatsApp的贴纸素材转换机器人
+- **[Telegram Beta](https://tglook.com/zh/listing/tgbeta/)** [@tgbeta](https://t.me/tgbeta) `频道 Channel · English · 使用技巧` — Telegram Beta英文频道，主题与功能指南
 - **[Peach and Goma](https://tglook.com/zh/listing/peachandgoma/)** [@peachandgoma](https://t.me/peachandgoma) `频道 Channel · English · 贴纸与主题` — 蜜桃猫 Peach and Goma 的贴纸、表情和故事频道，作者 Bu Jue Xiao Xiao。
 - **[Beta Info](https://tglook.com/zh/listing/betainfo/)** [@betainfo](https://t.me/betainfo) `频道 Channel · Русский · 使用技巧` — 俄语Telegram测试版资讯频道，各平台Beta版新功能第一时间汇总，订阅量两万多。
 - **[TGCN索引](https://tglook.com/zh/listing/tgcn/)** [@tgcn](https://t.me/tgcn) `机器人 Bot · 中文 · 导航与搜索` — Telegram中文搜索机器人，发关键词可搜频道、群组、机器人、帖子、贴纸、音乐和视频。
+- **[Telegram Geeks](https://tglook.com/zh/listing/geeksChannel/)** [@geeksChannel](https://t.me/geeksChannel) `频道 Channel · English · 导航与搜索` — Telegram Geeks极客资讯频道，附社区与网站
 - **[表情包广场 \| 贴纸包广场](https://tglook.com/zh/listing/kysticker/)** [@kysticker](https://t.me/kysticker) `频道 Channel · 中文 · 贴纸与主题` — 每天随机推荐 10 个贴纸包的表情包素材频道，点链接即可添加。
+- **[Daily Channels](https://tglook.com/zh/listing/dailychannels/)** [@dailychannels](https://t.me/dailychannels) `频道 Channel · English · 导航与搜索` — 每日频道推荐导航频道
+- **[Telegram Android Themes](https://tglook.com/zh/listing/AndroidThemesGroup/)** [@AndroidThemesGroup](https://t.me/AndroidThemesGroup) `群组 Group · English · 贴纸与主题` — Telegram安卓主题讨论群
 - **[Nicegram Chat](https://tglook.com/zh/listing/nicegramchat/)** [@nicegramchat](https://t.me/nicegramchat) `群组 Group · English · 使用技巧` — 第三方 Telegram 客户端 Nicegram 的官方英文支持群。
+- **[Telegram Desktop Themes](https://tglook.com/zh/listing/desktopThemes/)** [@desktopThemes](https://t.me/desktopThemes) `频道 Channel · English · 贴纸与主题` — Telegram桌面主题分享频道
 - **[ISIS Watch（官方）](https://tglook.com/zh/listing/isiswatch/)** [@isiswatch](https://t.me/isiswatch) `频道 Channel · English · 官方账号` — Telegram 官方的涉恐内容封禁统计频道，每天公布被封禁的恐怖主义相关频道与机器人数量。
 - **[Stop Child Abuse（官方）](https://tglook.com/zh/listing/stopca/)** [@stopca](https://t.me/stopca) `频道 Channel · English · 官方账号` — Telegram 官方的儿童虐待相关内容封禁统计频道，每日公布封禁数量并附举报邮箱。
 - **[Кругляшок](https://tglook.com/zh/listing/VideoNoteBot/)** [@VideoNoteBot](https://t.me/VideoNoteBot) `机器人 Bot · Русский · 贴纸与主题` — 把视频或GIF做成Telegram圆形视频消息的机器人，俄语界面但操作简单。
 - **[Username Bot](https://tglook.com/zh/listing/username_bot/)** [@username_bot](https://t.me/username_bot) `机器人 Bot · English · 官方账号` — Telegram 官方用户名申领机器人。
 - **[Стикеры \| Языки \| Шрифты \| Темки 🔥](https://tglook.com/zh/listing/temkiyazikbot/)** [@temkiyazikbot](https://t.me/temkiyazikbot) `机器人 Bot · Русский · 贴纸与主题` — 集主题、壁纸、字体、贴纸与语言包于一体的装扮素材机器人
 - **[那些好看的Tg主题](https://tglook.com/zh/listing/beautifultgtheme/)** [@beautifultgtheme](https://t.me/beautifultgtheme) `频道 Channel · 中文 · 贴纸与主题` — 分享好看的 Telegram 主题和配套壁纸素材，多为安卓官方客户端主题。
+- **[Notizie da Telegram](https://tglook.com/zh/listing/TelegramIT/)** [@TelegramIT](https://t.me/TelegramIT) `频道 Channel · Italiano · 官方账号` — Telegram意大利语官方新闻频道
 - **[Unigram News（官方）](https://tglook.com/zh/listing/unigram/)** [@unigram](https://t.me/unigram) `频道 Channel · English · 使用技巧` — Windows 版 Telegram 客户端 Unigram 的官方新闻频道，版本更新和新功能预告为主。
+- **[Sticker~🇭🇰](https://tglook.com/zh/listing/sticker_freehk/)** [@sticker_freehk](https://t.me/sticker_freehk) `频道 Channel · 中文 · 贴纸与主题` — 香港贴纸频道，附Terriermon贴纸包链接
 - **[Beta Info English](https://tglook.com/zh/listing/betainfoen/)** [@betainfoen](https://t.me/betainfoen) `频道 Channel · English · 官方账号` — Telegram 测试版更新日志，附 beta 安装包
+- **[Telegram Themes](https://tglook.com/zh/listing/tgthemes/)** [@tgthemes](https://t.me/tgthemes) `频道 Channel · English · 贴纸与主题` — Telegram多平台主题频道，可投稿与搜索主题
+- **[64Gram Release](https://tglook.com/zh/listing/tg_x64/)** [@tg_x64](https://t.me/tg_x64) `频道 Channel · English · 官方账号` — 64Gram第三方桌面客户端发布频道
+- **[ACG Stickers](https://tglook.com/zh/listing/ACGStickers/)** [@ACGStickers](https://t.me/ACGStickers) `频道 Channel · 中文 · 贴纸与主题` — 动漫可爱贴纸与GIF频道
 - **[Fragment Monitor](https://tglook.com/zh/listing/Fragment_Monitor/)** [@Fragment_Monitor](https://t.me/Fragment_Monitor) `频道 Channel · English · 导航与搜索` — 监控 Fragment 平台用户名拍卖与出价动态的通知频道。
 - **[Telegram Info 中文镜像](https://tglook.com/zh/listing/tginfocn/)** [@tginfocn](https://t.me/tginfocn) `频道 Channel · 中文 · 官方账号` — Telegram Info 的中文镜像频道，平台动态和客户端更新的中文报道，CC-BY 授权转载。
 - **[Telegram Stable Releases](https://tglook.com/zh/listing/tgstable/)** [@tgstable](https://t.me/tgstable) `频道 Channel · English · 官方账号` — 汇总 Telegram 各官方客户端稳定版发布的社区频道，哪个平台更新了、版本号多少写得清清楚楚。
